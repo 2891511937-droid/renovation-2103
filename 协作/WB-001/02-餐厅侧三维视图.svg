@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1100" viewBox="0 0 1600 1100">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+<feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#102b28" flood-opacity="0.12"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="1600" height="1100" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="112" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="48" y="52" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="start" >WB-001｜餐厅侧三维视图（背视）</text>
+<text x="48" y="86" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="400" fill="#d8e5e1" text-anchor="start" >站位 X6650 Y4320｜目标 X4470 Y3510｜V3 原始画面加核对标注</text>
+<rect x="36" y="132" width="1030" height="902" rx="14" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" filter="url(#shadow)"/>
+<image x="52" y="148" width="998" height="870" preserveAspectRatio="xMidYMid meet" href="https://raw.githubusercontent.com/2891511937-droid/renovation-2103/165eb7b09414372c65e5086444c8fbfe3ab21d32/%E5%88%86%E5%8C%BA%E8%BF%91%E7%9C%8B/01-%E9%A4%90%E5%8E%85%E7%9C%8B%E5%B0%81%E6%9D%BF.png" />
+<rect x="1090" y="132" width="474" height="902" rx="14" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" filter="url(#shadow)"/>
+<text x="1114" y="170" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700" fill="#18312f" text-anchor="start" >图上核对</text>
+<circle cx="1130" cy="197" r="16" fill="#79513a" stroke="#ffffff" stroke-width="3" />
+<text x="1130" y="203" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle" >1</text>
+<text x="1160" y="205" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="700" fill="#18312f" text-anchor="start" >洗烘背板在东面</text>
+<text x="1160" y="235" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#64736f" text-anchor="start" >20 厚 × 700 宽 × 2300 高</text>
+<text x="1160" y="262" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#64736f" text-anchor="start" >胡桃木饰面，非洗烘机门</text>
+<circle cx="1130" cy="347" r="16" fill="#79513a" stroke="#ffffff" stroke-width="3" />
+<text x="1130" y="353" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle" >2</text>
+<text x="1160" y="355" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="700" fill="#18312f" text-anchor="start" >冰箱正面朝餐厅</text>
+<text x="1160" y="385" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#64736f" text-anchor="start" >模型法向 +X（东）</text>
+<text x="1160" y="412" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#64736f" text-anchor="start" >机身宽 795；净开口 800</text>
+<circle cx="1130" cy="497" r="16" fill="#79513a" stroke="#ffffff" stroke-width="3" />
+<text x="1130" y="503" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle" >3</text>
+<text x="1160" y="505" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="700" fill="#18312f" text-anchor="start" >中柜检修仍在餐厅侧</text>
+<text x="1160" y="535" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#64736f" text-anchor="start" >检修门 X4731，底高 902</text>
+<text x="1160" y="562" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#64736f" text-anchor="start" >高 595，覆盖 B/C 电源高度</text>
+<rect x="1114" y="815" width="426" height="176" rx="10" fill="#edf4f1" stroke="none" stroke-width="0" />
+<text x="1134" y="850" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#18312f" text-anchor="start" >方向：观察者由东向西看</text>
+<text x="1134" y="877" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#18312f" text-anchor="start" >封板外侧 X4740；15c X5110</text>
+<text x="1134" y="904" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#18312f" text-anchor="start" >15c 位于封板东侧 370</text>
+<text x="1134" y="931" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#18312f" text-anchor="start" >画面比例不可作为现场量尺</text>
+<line x1="48" y1="1052" x2="1552" y2="1052" stroke="#cbd4d0" stroke-width="1"/>
+<text x="48" y="1080" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#64736f" text-anchor="start" >WB-001｜基线 165eb7b｜仅新增核对成果，不用于施工放样或设备下单</text>
+</svg>
