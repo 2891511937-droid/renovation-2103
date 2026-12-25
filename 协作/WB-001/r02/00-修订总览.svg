@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="980" viewBox="0 0 1600 980">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="980" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="104" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="42" y="46" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="start">00-修订总览</text>
+<text x="42" y="82" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#d8e5e1" text-anchor="start">R02 唯一新版入口见 核对.md｜本页为修订与图纸索引</text>
+<rect x="36" y="128" width="1528" height="770" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">R02 修订总览｜对应 R01–R04 与图纸索引</text>
+<text x="66" y="196" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">R01｜05A 点位与路径分离：修正 B/C 与 S 共轴 (4120,3280)、W (7670,4340)、补 R (7670,4440) 与 L/M；补中柜/茶吧放大、侧剖、点心偏差表。</text>
+<text x="66" y="234" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">R02｜04A/04B/04C：统一中柜底部方向、双地漏 100×100 与 120×120、两套基准 20 差值、正立面与侧剖分离、补 A 常电与 2020/1963 差。</text>
+<text x="66" y="272" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">R03｜01/02/03/05B：补站位与梁投影、750 间距、双向立面与定位编号、灯位比较与 S06/S04 墙厚关系；不改实际灯位与接口。</text>
+<text x="66" y="310" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">R04｜仅新增 r02/，SVG 离线可读，删除外部图片链接；原图以仓库相对路径单列，自检区分本地与远端。</text>
+<rect x="66" y="380" width="710" height="490" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="88" y="416" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">图纸索引（全部已上传）</text>
+<text x="92" y="430" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">01-平面方向与站位.svg          R03</text>
+<text x="92" y="464" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">02-餐厅侧视角定位.svg          R03</text>
+<text x="92" y="498" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">03-干区侧视角与正交立面.svg    R03</text>
+<text x="92" y="532" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">04A-中柜底部与双基准.svg       R02</text>
+<text x="92" y="566" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">04B-中柜正立面与侧剖.svg       R02</text>
+<text x="92" y="600" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">04C-冰箱常电与顶柜.svg         R02</text>
+<text x="92" y="634" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">05A-水电点位与路径分离图.svg   R01</text>
+<text x="92" y="668" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">05A-侧剖与竖段示意.svg         R01</text>
+<text x="92" y="702" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">05B-灯位与梁开关比较.svg       R03</text>
+<text x="92" y="736" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">05B-开关与墙厚定位.svg         R03</text>
+<rect x="806" y="380" width="728" height="490" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="828" y="416" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">原件页码索引（仓库相对路径）</text>
+<text x="832" y="430" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">图纸/全屋水电图集-V7-含厨下串联详图.pdf</text>
+<text x="832" y="462" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第27页 冰箱与洗烘柜（旧餐厅视角）</text>
+<text x="832" y="494" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第28页 中柜展开 S/B/C/A 与双地漏</text>
+<text x="832" y="526" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第29页 冰箱顶柜与中柜底部</text>
+<text x="832" y="558" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第67–69页 茶吧 W/R 与一进双排</text>
+<text x="832" y="590" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第71页 洗烘中柜详图</text>
+<text x="832" y="622" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">图纸/2103-米家智能照明施工图集-V4-开关优化版.pdf</text>
+<text x="832" y="654" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第11页 洗烘柜与次卫干区（旧朝向文字）</text>
+<text x="832" y="686" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   第22页 开关定位 S04/S06</text>
+<text x="832" y="718" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">分区近看/01-餐厅看封板.png、02-干区看洗烘.png</text>
+<text x="832" y="750" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">2103-可导入初始方案.json、清单/*.csv</text>
+<line x1="42" y1="936" x2="1558" y2="936" stroke="#cbd4d0" stroke-width="1"/>
+<text x="42" y="964" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#5f6f6b" text-anchor="start">WB-001-R02｜基线 165eb7b｜复审起点 92186378｜仅核对协调，不用于施工放样、断管或设备下单</text>
+</svg>
