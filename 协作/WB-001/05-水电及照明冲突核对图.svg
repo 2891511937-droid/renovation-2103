@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1240" viewBox="0 0 1600 1240">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+<feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#102b28" flood-opacity="0.12"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="1600" height="1240" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="112" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="48" y="52" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="start" >WB-001｜水电及照明冲突核对图</text>
+<text x="48" y="86" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="400" fill="#d8e5e1" text-anchor="start" >V7 第27–29页 / V4 第11页 / V3 初始模型交叉投影｜坐标与标高直接标注</text>
+<rect x="35" y="132" width="755" height="770" rx="14" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" filter="url(#shadow)"/>
+<text x="59" y="170" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700" fill="#18312f" text-anchor="start" >A｜水电：点位与三维路径</text>
+<rect x="108.4" y="259.0" width="96.0" height="128.0" rx="0" fill="#eef0ef" stroke="#18312f" stroke-width="2" />
+<text x="156.4" y="323.0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="600" fill="#18312f" text-anchor="middle" >冰箱</text>
+<rect x="108.4" y="387.0" width="96.0" height="41.60000000000002" rx="0" fill="#dfd7c9" stroke="#79513a" stroke-width="2" />
+<text x="156.4" y="407.8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="600" fill="#18312f" text-anchor="middle" >中柜</text>
+<rect x="97.2" y="437.0" width="95.99999999999999" height="95.20000000000005" rx="0" fill="#e8eeee" stroke="#16766f" stroke-width="2" />
+<text x="145.2" y="484.6" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="600" fill="#18312f" text-anchor="middle" >洗烘</text>
+<line x1="226.8" y1="364.6" x2="87.6" y2="364.6" stroke="#246b9a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="87.6" y1="364.6" x2="87.6" y2="383.8" stroke="#246b9a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="87.6" y1="383.8" x2="183.60000000000002" y2="383.8" stroke="#246b9a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="183.60000000000002" y1="383.8" x2="183.60000000000002" y2="372.6" stroke="#246b9a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="183.60000000000002" y1="372.6" x2="657.2" y2="372.6" stroke="#246b9a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="657.2" y1="372.6" x2="657.2" y2="577.4000000000001" stroke="#246b9a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="673.2" y1="593.4000000000001" x2="622.0" y2="593.4000000000001" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="622.0" y1="593.4000000000001" x2="615.6" y2="587.0" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="615.6" y1="587.0" x2="615.6" y2="398.20000000000005" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="615.6" y1="398.20000000000005" x2="609.2" y2="391.8" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="609.2" y1="391.8" x2="135.6" y2="391.8" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="135.6" y1="391.8" x2="129.2" y2="398.20000000000005" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="129.2" y1="398.20000000000005" x2="129.2" y2="404.44" stroke="#16766f" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="105.2" cy="407.8" r="8" fill="#246b9a" stroke="#ffffff" stroke-width="3" />
+<text x="115.2" y="397.8" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="start" >S</text>
+<circle cx="105.2" cy="422.20000000000005" r="8" fill="#b36a13" stroke="#ffffff" stroke-width="3" />
+<text x="115.2" y="412.20000000000005" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b36a13" text-anchor="start" >B/C</text>
+<circle cx="129.2" cy="404.44" r="8" fill="#16766f" stroke="#ffffff" stroke-width="3" />
+<text x="139.2" y="394.44" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="start" >L</text>
+<circle cx="169.2" cy="404.44" r="8" fill="#16766f" stroke="#ffffff" stroke-width="3" />
+<text x="179.2" y="394.44" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="start" >M</text>
+<circle cx="657.2" cy="577.4000000000001" r="8" fill="#246b9a" stroke="#ffffff" stroke-width="3" />
+<text x="667.2" y="567.4000000000001" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="start" >W</text>
+<line x1="87.6" y1="383.8" x2="105.2" y2="407.8" stroke="#b7463c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="70" y="810" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="600" fill="#18312f" text-anchor="start" >S H630；B H1190；C H1330</text>
+<text x="70" y="836" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start" >L—M 中心距 250；L 距后墙 150，M 距后墙 400</text>
+<text x="70" y="862" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start" >S 一进二出：一路洗衣、一路茶吧；L/M 分别排水</text>
+<text x="70" y="888" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#b7463c" text-anchor="start" >红线：路径端点与 S 投影差 +110/+150</text>
+<rect x="810" y="132" width="755" height="770" rx="14" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" filter="url(#shadow)"/>
+<text x="834" y="170" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700" fill="#18312f" text-anchor="start" >B｜照明：V4 第11页映射到 V3</text>
+<line x1="939.0" y1="230" x2="939.0" y2="935.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="939.0" y="220" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="middle" >X3000</text>
+<line x1="1174.0" y1="230" x2="1174.0" y2="935.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="1174.0" y="220" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="middle" >X4000</text>
+<line x1="1409.0" y1="230" x2="1409.0" y2="935.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="1409.0" y="220" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="middle" >X5000</text>
+<line x1="1644.0" y1="230" x2="1644.0" y2="935.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="1644.0" y="220" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="middle" >X6000</text>
+<line x1="1879.0" y1="230" x2="1879.0" y2="935.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="1879.0" y="220" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="middle" >X7000</text>
+<line x1="845" y1="206.5" x2="1879.0" y2="206.5" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="211.5" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y2000</text>
+<line x1="845" y1="324.0" x2="1879.0" y2="324.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="329.0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y2500</text>
+<line x1="845" y1="441.5" x2="1879.0" y2="441.5" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="446.5" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y3000</text>
+<line x1="845" y1="559.0" x2="1879.0" y2="559.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="564.0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y3500</text>
+<line x1="845" y1="676.5" x2="1879.0" y2="676.5" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="681.5" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y4000</text>
+<line x1="845" y1="794.0" x2="1879.0" y2="794.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="799.0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y4500</text>
+<line x1="845" y1="911.5" x2="1879.0" y2="911.5" stroke="#e7ece9" stroke-width="1"/>
+<text x="835" y="916.5" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="end" >Y5000</text>
+<text x="869" y="270" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#18312f" text-anchor="start" >北 N｜Y−</text>
+<line x1="890" y1="330" x2="890" y2="280" stroke="#18312f" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="923" y="302" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#64736f" text-anchor="start" >西 X−</text>
+<text x="923" y="326" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#64736f" text-anchor="start" >东 X+ →</text>
+<rect x="1206.9" y="288.75" width="141.0" height="188.0" rx="2" fill="#eef0ef" stroke="#18312f" stroke-width="2" />
+<text x="1277.4" y="388.75" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.86" font-weight="600" fill="#18312f" text-anchor="middle" >冰箱</text>
+<rect x="1206.9" y="476.75" width="141.0" height="61.09999999999991" rx="2" fill="#dfd7c9" stroke="#79513a" stroke-width="2" />
+<text x="1277.4" y="513.3" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.86" font-weight="600" fill="#18312f" text-anchor="middle" >中柜</text>
+<rect x="1190.45" y="550.1875" width="141.0" height="139.82500000000005" rx="2" fill="#e8eeee" stroke="#16766f" stroke-width="2" />
+<text x="1260.95" y="626.1" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.86" font-weight="600" fill="#18312f" text-anchor="middle" >洗烘</text>
+<rect x="1190.45" y="537.8499999999999" width="152.75" height="164.5" rx="2" fill="none" stroke="#16766f" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="1343.2" y="537.8499999999999" width="4.7000000000000455" height="164.5" rx="2" fill="#79513a" stroke="#79513a" stroke-width="2" />
+<rect x="896.7" y="526.0999999999999" width="117.5" height="176.25" rx="2" fill="#e5eef2" stroke="#246b9a" stroke-width="2" />
+<text x="955.45" y="620.2249999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.86" font-weight="600" fill="#18312f" text-anchor="middle" >次卫洗手台</text>
+<rect x="1190.45" y="696.4749999999999" width="152.75" height="5.875" rx="2" fill="#d9c9b8" stroke="#79513a" stroke-width="2" />
+<circle cx="1218.65" cy="702.3499999999999" r="8" fill="#16766f" stroke="#ffffff" stroke-width="3" />
+<text x="1212.65" y="728.3499999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="end" >S06</text>
+<circle cx="1246.85" cy="702.3499999999999" r="8" fill="#b36a13" stroke="#ffffff" stroke-width="3" />
+<text x="1252.85" y="728.3499999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b36a13" text-anchor="start" >S04</text>
+<text x="1232.75" y="747.0" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#64736f" text-anchor="middle" >南端面：S06 西 / S04 东，中心距 120</text>
+<line x1="1209.485" y1="620.0999999999999" x2="1150.735" y2="620.0999999999999" stroke="#16766f" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1333.3300000000002" y1="382.75" x2="1382.68" y2="382.75" stroke="#246b9a" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="1345.7849999999999" cy="507.3" r="7" fill="#b36a13" stroke="#ffffff" stroke-width="3" />
+<circle cx="1089.4" cy="614.2249999999999" r="10" fill="#16766f" stroke="#ffffff" stroke-width="3" />
+<text x="1104.4" y="602.2249999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#16766f" text-anchor="start" >15a</text>
+<circle cx="1089.4" cy="798.6999999999999" r="10" fill="#16766f" stroke="#ffffff" stroke-width="3" />
+<text x="1104.4" y="786.6999999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#16766f" text-anchor="start" >15b</text>
+<circle cx="1434.85" cy="554.3" r="10" fill="#b7463c" stroke="#ffffff" stroke-width="3" />
+<text x="1449.85" y="542.3" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#b7463c" text-anchor="start" >15c</text>
+<circle cx="981.3" cy="614.2249999999999" r="10" fill="#246b9a" stroke="#ffffff" stroke-width="3" />
+<text x="996.3" y="602.2249999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#246b9a" text-anchor="start" >16</text>
+<line x1="1089.4" y1="656.2249999999999" x2="1193.0349999999999" y2="662.0999999999999" stroke="#16766f" stroke-width="2"/>
+<line x1="1084.4" y1="651.2249999999999" x2="1094.4" y2="661.2249999999999" stroke="#16766f" stroke-width="2"/>
+<line x1="1188.0349999999999" y1="657.0999999999999" x2="1198.0349999999999" y2="667.0999999999999" stroke="#16766f" stroke-width="2"/>
+<text x="1141.2175" y="681.1624999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="600" fill="#16766f" text-anchor="middle" >
+</text>
+<text x="1089.4" y="682.2249999999999" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="middle" >西侧约441 / Y差25</text>
+<line x1="1347.9" y1="518.3" x2="1434.85" y2="518.3" stroke="#b7463c" stroke-width="2"/>
+<line x1="1342.9" y1="513.3" x2="1352.9" y2="523.3" stroke="#b7463c" stroke-width="2"/>
+<line x1="1429.85" y1="513.3" x2="1439.85" y2="523.3" stroke="#b7463c" stroke-width="2"/>
+<text x="1391.375" y="508.29999999999995" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="600" fill="#b7463c" text-anchor="middle" >15c 在封板东侧 370</text>
+<rect x="35" y="930" width="1530" height="240" rx="14" fill="#fff8ef" stroke="#cbd4d0" stroke-width="1" filter="url(#shadow)"/>
+<text x="59" y="968" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700" fill="#18312f" text-anchor="start" >差异与影响</text>
+<text x="65" y="990" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#18312f" text-anchor="start" >① V4 第11页仍写“向右为洗烘机门方向”“洗烘柜门朝餐区开”；V3 已确认朝西，属于旧朝向文字。</text>
+<text x="65" y="1025" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#18312f" text-anchor="start" >② 15c X5110 Y3480 位于封板外侧东侧 370，不再补照机门；15a 位于机门西侧约 441，可作为复核起点。</text>
+<text x="65" y="1060" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#18312f" text-anchor="start" >③ S06 控 15a/15b/15c + 16；S04 控 10/11/12。S06 在西、S04 在东，中心距 120，与模型链接一致。</text>
+<text x="65" y="1095" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#18312f" text-anchor="start" >④ V7-51/52 的路径端点未与 S 点位投影闭合，M 排水软管未建三维路径；属于示意缺段，不得按图断管。</text>
+<line x1="48" y1="1192" x2="1552" y2="1192" stroke="#cbd4d0" stroke-width="1"/>
+<text x="48" y="1220" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="400" fill="#64736f" text-anchor="start" >WB-001｜基线 165eb7b｜仅新增核对成果，不用于施工放样或设备下单</text>
+</svg>
