@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1140" viewBox="0 0 1600 1140">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1140" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="104" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="42" y="46" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="start">04A-中柜底部与双基准</text>
+<text x="42" y="82" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#d8e5e1" text-anchor="start">R02｜统一局部方向、双地漏占位与两套基准差值 20 核对</text>
+<rect x="36" y="128" width="860" height="700" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">A｜中柜底部俯视（统一方向：上背墙、下柜门、左洗烘、右冰箱）</text>
+<text x="170" y="182" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#5f6f6b" text-anchor="start">后墙 / 背墙（Y 小）</text>
+<rect x="170.0" y="215.0" width="239.20000000000002" height="552.0" rx="0" fill="#f7f9f7" stroke="#79513a" stroke-width="3" />
+<rect x="170.0" y="215.0" width="55.2" height="552.0" rx="0" fill="#dfd4c6" stroke="#79513a" stroke-width="2" />
+<text x="197.6" y="491.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#79513a" text-anchor="middle">侧坎 60</text>
+<rect x="392.64" y="215.0" width="16.560000000000002" height="552.0" rx="0" fill="#d9c9b8" stroke="#79513a" stroke-width="2" />
+<text x="400.92" y="491.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#79513a" text-anchor="middle">右板 18</text>
+<text x="289.6" y="790.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="middle">柜门侧（下）</text>
+<text x="158.0" y="229.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="end">左洗烘</text>
+<text x="421.20000000000005" y="229.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="start">右冰箱</text>
+<line x1="225.2" y1="730.2" x2="392.64" y2="730.2" stroke="#18312f" stroke-width="1.6"/>
+<line x1="220.2" y1="725.2" x2="230.2" y2="735.2" stroke="#18312f" stroke-width="1.6"/>
+<line x1="387.64" y1="725.2" x2="397.64" y2="735.2" stroke="#18312f" stroke-width="1.6"/>
+<text x="308.91999999999996" y="752.2" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="600" fill="#18312f" text-anchor="middle">净宽 182</text>
+<line x1="170.0" y1="813.0" x2="409.20000000000005" y2="813.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="165.0" y1="808.0" x2="175.0" y2="818.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="404.20000000000005" y1="808.0" x2="414.20000000000005" y2="818.0" stroke="#18312f" stroke-width="1.6"/>
+<text x="289.6" y="837.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="600" fill="#18312f" text-anchor="middle">总宽 260</text>
+<rect x="262.92" y="307.0" width="92.0" height="92.0" rx="0" fill="none" stroke="#16766f" stroke-width="2.4" />
+<rect x="253.72000000000003" y="297.8" width="110.4" height="110.4" rx="0" fill="none" stroke="#16766f" stroke-width="1.8" stroke-dasharray="7 5"/>
+<circle cx="308.92" cy="353.0" r="4" fill="#16766f" stroke="#ffffff" stroke-width="2" />
+<text x="374.92" y="358.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="start">L/RO</text>
+<rect x="262.92" y="537.0" width="92.0" height="92.0" rx="0" fill="none" stroke="#246b9a" stroke-width="2.4" />
+<rect x="253.72000000000003" y="527.8" width="110.4" height="110.4" rx="0" fill="none" stroke="#246b9a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<circle cx="308.92" cy="583.0" r="4" fill="#246b9a" stroke="#ffffff" stroke-width="2" />
+<text x="374.92" y="588.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="start">M/洗衣</text>
+<line x1="170.0" y1="353.0" x2="308.92" y2="353.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="165.0" y1="348.0" x2="175.0" y2="358.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="303.92" y1="348.0" x2="313.92" y2="358.0" stroke="#18312f" stroke-width="1.6"/>
+<text x="239.46" y="339.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="middle">151</text>
+<line x1="392.64" y1="353.0" x2="409.20000000000005" y2="353.0" stroke="#5f6f6b" stroke-width="1.6"/>
+<line x1="387.64" y1="348.0" x2="397.64" y2="358.0" stroke="#5f6f6b" stroke-width="1.6"/>
+<line x1="404.20000000000005" y1="348.0" x2="414.20000000000005" y2="358.0" stroke="#5f6f6b" stroke-width="1.6"/>
+<text x="400.92" y="319.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" fill="#5f6f6b" text-anchor="middle">109</text>
+<line x1="308.92" y1="215.0" x2="308.92" y2="353.0" stroke="#16766f" stroke-width="1.6"/>
+<line x1="303.92" y1="210.0" x2="313.92" y2="220.0" stroke="#16766f" stroke-width="1.6"/>
+<line x1="303.92" y1="348.0" x2="313.92" y2="358.0" stroke="#16766f" stroke-width="1.6"/>
+<text x="308.92" y="274.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#16766f" text-anchor="middle">150</text>
+<line x1="308.92" y1="353.0" x2="308.92" y2="583.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="303.92" y1="348.0" x2="313.92" y2="358.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="303.92" y1="578.0" x2="313.92" y2="588.0" stroke="#18312f" stroke-width="1.6"/>
+<text x="308.92" y="476.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="middle">250</text>
+<line x1="308.92" y1="583.0" x2="308.92" y2="767.0" stroke="#246b9a" stroke-width="1.6"/>
+<line x1="303.92" y1="578.0" x2="313.92" y2="588.0" stroke="#246b9a" stroke-width="1.6"/>
+<line x1="303.92" y1="762.0" x2="313.92" y2="772.0" stroke="#246b9a" stroke-width="1.6"/>
+<text x="308.92" y="665.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#246b9a" text-anchor="middle">200</text>
+<line x1="170.0" y1="583.0" x2="308.92" y2="583.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="165.0" y1="578.0" x2="175.0" y2="588.0" stroke="#18312f" stroke-width="1.6"/>
+<line x1="303.92" y1="578.0" x2="313.92" y2="588.0" stroke="#18312f" stroke-width="1.6"/>
+<text x="239.46" y="569.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="middle">151</text>
+<text x="470" y="255" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="start">实线 100×100＝V7 第29/71页占位</text>
+<text x="470" y="285" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="start">虚线 120×120＝structs E05L/M</text>
+<text x="470" y="325" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">净宽 182 内单侧余量：</text>
+<text x="470" y="353" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">41（实线）或 31（虚线）</text>
+<text x="470" y="381" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b7463c" text-anchor="start">两种均为占位，非产品外框</text>
+<rect x="918" y="128" width="646" height="700" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="940" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">B｜两套基准与局部墙端</text>
+<text x="944" y="190" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">① 接口索引基准（V7 第28、29、71页）</text>
+<text x="944" y="216" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   中柜左外边 X4120 起算：L/M 距左 151；</text>
+<text x="944" y="242" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   距背墙 150 / 400；中心距 250。</text>
+<text x="944" y="268" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="944" y="294" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">② V3 模型几何基准</text>
+<text x="944" y="320" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   中柜中心 X4440、深 600 → 西边 X4140；</text>
+<text x="944" y="346" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   按柜西边量 L/M 距背墙 130 / 380，</text>
+<text x="944" y="372" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   较索引 150 / 400 各少 20。</text>
+<text x="944" y="398" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="944" y="424" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">③ 墙段与安装基层</text>
+<text x="944" y="450" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   次卫东侧轻质隔墙：轴 X4105、厚 70，</text>
+<text x="944" y="476" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   即 X4070–4140，Y2075→3260 结束；</text>
+<text x="944" y="502" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">   S 在 (4120,3280)，越出短墙端 20。</text>
+<rect x="944" y="620" width="594" height="180" rx="8" fill="#fff8ef" stroke="none" stroke-width="0" />
+<text x="962" y="652" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#b7463c" text-anchor="start">核 20 差值、收口与短墙端部：</text>
+<text x="962" y="680" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#b7463c" text-anchor="start">不得认定柜边 X4140＝背墙，也不得挪动接口。</text>
+<text x="962" y="708" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#b7463c" text-anchor="start">柜板是否在坎内另落地、背坎是否凸入 650，</text>
+<text x="962" y="736" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#b7463c" text-anchor="start">须按实际基层与柜体详图复尺后闭合。</text>
+<rect x="36" y="850" width="1528" height="230" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="886" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">C｜待补产品数据（占位不能替代实机）</text>
+<text x="64" y="905" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">产品外框尺寸与地漏格栅外形｜落管中心相对面板中心的偏心量｜存水弯高度与清掏空间｜双地漏同时排水能力与防倒虹吸｜</text>
+<text x="64" y="937" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#18312f" text-anchor="start">止水坎与侧板实际完成面、柜体可拆底板及格栅开孔｜如止水坎凸入 650，底部有效深度试算为 590（不得与 60 重复扣减）</text>
+<text x="64" y="1040" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">基准来源：清单/水电照明与感应索引.csv E05L/E05M；2103-可导入初始方案.json structs E05L/M；V7 第28、29、71页。</text>
+<line x1="42" y1="1096" x2="1558" y2="1096" stroke="#cbd4d0" stroke-width="1"/>
+<text x="42" y="1124" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#5f6f6b" text-anchor="start">WB-001-R02｜基线 165eb7b｜复审起点 92186378｜仅核对协调，不用于施工放样、断管或设备下单</text>
+</svg>
