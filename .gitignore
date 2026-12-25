@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+Thumbs.db
+.DS_Store
+/源文件/home.html
+/work/mi4/逐页图/
+/work/mi4/pg*.png
+/work/mi4/*V4*.pdf
+/outputs/*V4*.pdf
+/outputs/*V4*.zip
+/outputs/*V4*.png

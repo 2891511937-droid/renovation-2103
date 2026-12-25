@@ -1,0 +1,6944 @@
+{
+  "version": 2,
+  "name": "万科金色梦想 2103 · 中古住宅 V3",
+  "height": 2700,
+  "phase": "renovate",
+  "nodes": [
+    {
+      "id": "udvfbvyf",
+      "x": 3890,
+      "y": -120
+    },
+    {
+      "id": "lrfw4188",
+      "x": 7790,
+      "y": -120
+    },
+    {
+      "id": "1e0dk58x",
+      "x": 7790,
+      "y": 9400
+    },
+    {
+      "id": "a5c9pjsk",
+      "x": 7085,
+      "y": 9400
+    },
+    {
+      "id": "ladpluao",
+      "x": 7085,
+      "y": 11630
+    },
+    {
+      "id": "e3wyehqn",
+      "x": 4710,
+      "y": 11630
+    },
+    {
+      "id": "o4syhhlc",
+      "x": 4710,
+      "y": 9400
+    },
+    {
+      "id": "3c3nrjrv",
+      "x": 4710,
+      "y": 12070
+    },
+    {
+      "id": "o2ncak77",
+      "x": -120,
+      "y": 12070
+    },
+    {
+      "id": "g42zsoyn",
+      "x": -120,
+      "y": 8030
+    },
+    {
+      "id": "94wr7jwt",
+      "x": 1025,
+      "y": 8030
+    },
+    {
+      "id": "lkt5ha6b",
+      "x": 1025,
+      "y": 5115
+    },
+    {
+      "id": "y9uoloz8",
+      "x": 350,
+      "y": 5175
+    },
+    {
+      "id": "yei7efqr",
+      "x": 1025,
+      "y": 5175
+    },
+    {
+      "id": "mcq95gju",
+      "x": 350,
+      "y": 2550
+    },
+    {
+      "id": "mbmdlw2t",
+      "x": 2700,
+      "y": 2550
+    },
+    {
+      "id": "4mm47jgc",
+      "x": 2700,
+      "y": 1210
+    },
+    {
+      "id": "1b9k0y62",
+      "x": 3890,
+      "y": 1210
+    },
+    {
+      "id": "rn5ovf5d",
+      "x": 3890,
+      "y": 2075
+    },
+    {
+      "id": "sin5gbup",
+      "x": 4720,
+      "y": 2075
+    },
+    {
+      "id": "f1ni2ye6",
+      "x": 4295,
+      "y": 5975
+    },
+    {
+      "id": "jejp49qd",
+      "x": 4295,
+      "y": 8145
+    },
+    {
+      "id": "w030k31j",
+      "x": 3065,
+      "y": 9400
+    },
+    {
+      "id": "hpyr7m5j",
+      "x": 3065,
+      "y": 12070
+    },
+    {
+      "id": "je8k9zfp",
+      "x": 350,
+      "y": 12070
+    },
+    {
+      "id": "kpwvfmg1",
+      "x": 350,
+      "y": 12730
+    },
+    {
+      "id": "rem6jt3s",
+      "x": 2140,
+      "y": 12730
+    },
+    {
+      "id": "livmfoav",
+      "x": 2140,
+      "y": 12070
+    },
+    {
+      "id": "p4iooxai",
+      "x": 3610,
+      "y": 5115
+    },
+    {
+      "id": "t4va6vtt",
+      "x": 2700,
+      "y": 5115
+    },
+    {
+      "id": "yov8y1z6",
+      "x": 4105,
+      "y": 2075
+    },
+    {
+      "id": "0dtquo28",
+      "x": 4105,
+      "y": 3260
+    },
+    {
+      "id": "w6sk11rs",
+      "x": 2700,
+      "y": 3260
+    },
+    {
+      "id": "n824sfpj",
+      "x": 4070,
+      "y": 4170
+    },
+    {
+      "id": "1s5fpjqc",
+      "x": 4740,
+      "y": 4170
+    },
+    {
+      "id": "5nzmhbu5",
+      "x": 6185,
+      "y": -120
+    },
+    {
+      "id": "cvji6uzg",
+      "x": 6185,
+      "y": 600
+    },
+    {
+      "id": "d3dakd6a",
+      "x": 3610,
+      "y": 5975
+    },
+    {
+      "id": "cedtew9s",
+      "x": 4680,
+      "y": 5115
+    },
+    {
+      "id": "d4429var",
+      "x": 4680,
+      "y": 5975
+    },
+    {
+      "id": "rxxe8075",
+      "x": 3030,
+      "y": 7940
+    },
+    {
+      "id": "n6p6smdf",
+      "x": 4295,
+      "y": 7940
+    },
+    {
+      "id": "31xayvjn",
+      "x": 3030,
+      "y": 8605
+    },
+    {
+      "id": "6mcbcuox",
+      "x": 4295,
+      "y": 9400
+    }
+  ],
+  "walls": [
+    {
+      "id": "xsnsrleg",
+      "a": "udvfbvyf",
+      "b": "5nzmhbu5",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "jp3io9no",
+      "a": "lrfw4188",
+      "b": "1e0dk58x",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "cf4zygsc",
+      "a": "a5c9pjsk",
+      "b": "1e0dk58x",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "6s2044jl",
+      "a": "a5c9pjsk",
+      "b": "ladpluao",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "3h0d1eo4",
+      "a": "e3wyehqn",
+      "b": "ladpluao",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "7lq1bl1y",
+      "a": "o4syhhlc",
+      "b": "e3wyehqn",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "2l7ttv0t",
+      "a": "e3wyehqn",
+      "b": "3c3nrjrv",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "fop59q99",
+      "a": "o2ncak77",
+      "b": "je8k9zfp",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "xmdgeu98",
+      "a": "g42zsoyn",
+      "b": "o2ncak77",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "ye3hrxbo",
+      "a": "g42zsoyn",
+      "b": "94wr7jwt",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "l88rklt2",
+      "a": "lkt5ha6b",
+      "b": "yei7efqr",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "t57iymzc",
+      "a": "yei7efqr",
+      "b": "94wr7jwt",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "2cu0dftu",
+      "a": "y9uoloz8",
+      "b": "yei7efqr",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "gqju6g5r",
+      "a": "mcq95gju",
+      "b": "y9uoloz8",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "3fh3e38h",
+      "a": "mcq95gju",
+      "b": "mbmdlw2t",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "hsyp1oz5",
+      "a": "4mm47jgc",
+      "b": "mbmdlw2t",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "9i2bpchc",
+      "a": "4mm47jgc",
+      "b": "1b9k0y62",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "jda6099k",
+      "a": "udvfbvyf",
+      "b": "1b9k0y62",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "dulma0g3",
+      "a": "1b9k0y62",
+      "b": "rn5ovf5d",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "2w9w2arv",
+      "a": "rn5ovf5d",
+      "b": "yov8y1z6",
+      "t": 250,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "ja2cyq7n",
+      "a": "f1ni2ye6",
+      "b": "n6p6smdf",
+      "t": 210,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "zcpt1hcw",
+      "a": "hpyr7m5j",
+      "b": "3c3nrjrv",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "4rw8u4ud",
+      "a": "w030k31j",
+      "b": "hpyr7m5j",
+      "t": 130,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "j5zh07wt",
+      "a": "w030k31j",
+      "b": "6mcbcuox",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "yg3f9u4n",
+      "a": "je8k9zfp",
+      "b": "livmfoav",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "rzda4wvl",
+      "a": "je8k9zfp",
+      "b": "kpwvfmg1",
+      "t": 150,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "x00287n2",
+      "a": "kpwvfmg1",
+      "b": "rem6jt3s",
+      "t": 150,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "54z9iwgw",
+      "a": "livmfoav",
+      "b": "hpyr7m5j",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "f7v4apm1",
+      "a": "livmfoav",
+      "b": "rem6jt3s",
+      "t": 50,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "umarrh6w",
+      "a": "lkt5ha6b",
+      "b": "t4va6vtt",
+      "t": 120,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "k3wyqagw",
+      "a": "t4va6vtt",
+      "b": "p4iooxai",
+      "t": 120,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "gklgkpul",
+      "a": "mbmdlw2t",
+      "b": "w6sk11rs",
+      "t": 180,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing",
+      "align": -1
+    },
+    {
+      "id": "t2vkl08p",
+      "a": "yov8y1z6",
+      "b": "sin5gbup",
+      "t": 250,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "v9hvb5bl",
+      "a": "yov8y1z6",
+      "b": "0dtquo28",
+      "t": 70,
+      "bearing": false,
+      "status": "new",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "kfo5dk9o",
+      "a": "w6sk11rs",
+      "b": "t4va6vtt",
+      "t": 180,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing",
+      "align": -1
+    },
+    {
+      "id": "45gwzkrm",
+      "a": "w6sk11rs",
+      "b": "0dtquo28",
+      "t": 120,
+      "bearing": false,
+      "status": "new",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "wby6jbtb",
+      "a": "n824sfpj",
+      "b": "1s5fpjqc",
+      "t": 120,
+      "bearing": false,
+      "status": "new",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "0zdfjhax",
+      "a": "5nzmhbu5",
+      "b": "lrfw4188",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "inferred"
+    },
+    {
+      "id": "oryxyqdw",
+      "a": "5nzmhbu5",
+      "b": "cvji6uzg",
+      "t": 150,
+      "bearing": false,
+      "status": "new",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "gpj3mxbb",
+      "a": "p4iooxai",
+      "b": "d3dakd6a",
+      "t": 40,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "2fqltbnz",
+      "a": "p4iooxai",
+      "b": "cedtew9s",
+      "t": 40,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "3ltqiqcp",
+      "a": "cedtew9s",
+      "b": "d4429var",
+      "t": 40,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "lol1vej2",
+      "a": "d3dakd6a",
+      "b": "f1ni2ye6",
+      "t": 40,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "914x4w1i",
+      "a": "f1ni2ye6",
+      "b": "d4429var",
+      "t": 40,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "zetbu6qo",
+      "a": "n6p6smdf",
+      "b": "jejp49qd",
+      "t": 210,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "wx13ba5x",
+      "a": "rxxe8075",
+      "b": "n6p6smdf",
+      "t": 120,
+      "bearing": false,
+      "status": "new",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "j5w1ijdo",
+      "a": "rxxe8075",
+      "b": "31xayvjn",
+      "t": 60,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "3tf4l4ki",
+      "a": "6mcbcuox",
+      "b": "o4syhhlc",
+      "t": 240,
+      "bearing": true,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    },
+    {
+      "id": "006kg6ke",
+      "a": "jejp49qd",
+      "b": "6mcbcuox",
+      "t": 120,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing",
+      "align": -1
+    },
+    {
+      "id": "bc5a5u0c",
+      "a": "o4syhhlc",
+      "b": "a5c9pjsk",
+      "t": 240,
+      "bearing": false,
+      "status": "existing",
+      "bearingFrom": "drawing"
+    }
+  ],
+  "openings": [
+    {
+      "id": "9x9gr6ng",
+      "wall": "0zdfjhax",
+      "type": "door",
+      "pos": 932.5,
+      "width": 815,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 0,
+      "side": -1,
+      "entry": true,
+      "name": "入户门"
+    },
+    {
+      "id": "nckzuysd",
+      "wall": "6s2044jl",
+      "type": "window",
+      "pos": 1515,
+      "width": 1190,
+      "sill": 1545,
+      "head": 2465,
+      "hinge": 0,
+      "side": 1,
+      "name": "阳台东窗"
+    },
+    {
+      "id": "yciz8x95",
+      "wall": "3h0d1eo4",
+      "type": "window",
+      "pos": 1187.5,
+      "width": 2135,
+      "sill": 160,
+      "head": 2490,
+      "hinge": 0,
+      "side": 1,
+      "name": "阳台南侧长窗"
+    },
+    {
+      "id": "nb7rj38w",
+      "wall": "zcpt1hcw",
+      "type": "window",
+      "pos": 615,
+      "width": 500,
+      "sill": 985,
+      "head": 2085,
+      "hinge": 0,
+      "side": 1,
+      "name": "卫生间南窗"
+    },
+    {
+      "id": "jbavop0g",
+      "wall": "yg3f9u4n",
+      "type": "hole",
+      "pos": 930,
+      "width": 1720,
+      "sill": 500,
+      "head": 2100,
+      "hinge": 0,
+      "side": 1,
+      "name": "凸窗内侧开口"
+    },
+    {
+      "id": "rhkuu5vc",
+      "wall": "t57iymzc",
+      "type": "window",
+      "pos": 1347.5,
+      "width": 1445,
+      "sill": 940,
+      "head": 2365,
+      "hinge": 0,
+      "side": 1,
+      "name": "更衣区西窗"
+    },
+    {
+      "id": "2esxmnbw",
+      "wall": "gqju6g5r",
+      "type": "window",
+      "pos": 1365,
+      "width": 1140,
+      "sill": 940,
+      "head": 2365,
+      "hinge": 0,
+      "side": 1,
+      "name": "左侧小房间西窗"
+    },
+    {
+      "id": "ijq1itzy",
+      "wall": "hsyp1oz5",
+      "type": "window",
+      "pos": 455,
+      "width": 510,
+      "sill": 960,
+      "head": 2075,
+      "hinge": 0,
+      "side": 1,
+      "name": "家政区西窗"
+    },
+    {
+      "id": "s523boi5",
+      "wall": "jda6099k",
+      "type": "window",
+      "pos": 850,
+      "width": 600,
+      "sill": 850,
+      "head": 1960,
+      "hinge": 0,
+      "side": 1,
+      "name": "厨房西窗"
+    },
+    {
+      "id": "suesa8ar",
+      "wall": "j5zh07wt",
+      "type": "door",
+      "pos": 485,
+      "width": 700,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 0,
+      "side": 1,
+      "name": "卫生间门"
+    },
+    {
+      "id": "vizphqan",
+      "wall": "rzda4wvl",
+      "type": "window",
+      "pos": 357.5,
+      "width": 455,
+      "sill": 500,
+      "head": 2100,
+      "hinge": 0,
+      "side": 1,
+      "name": "凸窗左侧玻璃"
+    },
+    {
+      "id": "a29q8riw",
+      "wall": "x00287n2",
+      "type": "window",
+      "pos": 920,
+      "width": 1700,
+      "sill": 500,
+      "head": 2100,
+      "hinge": 0,
+      "side": 1,
+      "name": "凸窗正面玻璃"
+    },
+    {
+      "id": "oghm7we5",
+      "wall": "k3wyqagw",
+      "type": "door",
+      "pos": 500,
+      "width": 780,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 1,
+      "side": 1,
+      "name": "套间入口"
+    },
+    {
+      "id": "xg8z4vzs",
+      "wall": "kfo5dk9o",
+      "type": "hole",
+      "pos": 145,
+      "width": 1490,
+      "sill": 0,
+      "head": 2250,
+      "hinge": 0,
+      "side": 1,
+      "name": "梁下开放段"
+    },
+    {
+      "id": "6idqa0je",
+      "wall": "kfo5dk9o",
+      "type": "door",
+      "pos": 1270,
+      "width": 720,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 1,
+      "side": 1,
+      "name": "电竞房门"
+    },
+    {
+      "id": "i4fmdi85",
+      "wall": "45gwzkrm",
+      "type": "door",
+      "pos": 1020,
+      "width": 700,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 1,
+      "side": -1,
+      "name": "次卫内开门"
+    },
+    {
+      "id": "ycbi6xny",
+      "wall": "2fqltbnz",
+      "type": "door",
+      "pos": 435,
+      "width": 510,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 0,
+      "side": -1,
+      "name": "800 库柜门"
+    },
+    {
+      "id": "x1y9iig6",
+      "wall": "j5w1ijdo",
+      "type": "hole",
+      "pos": 332.5,
+      "width": 665,
+      "sill": 1100,
+      "head": 2700,
+      "hinge": 0,
+      "side": 1,
+      "name": "半墙以上通透"
+    },
+    {
+      "id": "o58nfwvq",
+      "wall": "006kg6ke",
+      "type": "door",
+      "pos": 730,
+      "width": 730,
+      "sill": 0,
+      "head": 2100,
+      "hinge": 0,
+      "side": 1,
+      "name": "隐藏门·门轴暂拟"
+    },
+    {
+      "id": "gdbfyqe6",
+      "wall": "bc5a5u0c",
+      "type": "hole",
+      "pos": 1247.5,
+      "width": 2015,
+      "sill": 0,
+      "head": 2200,
+      "hinge": 0,
+      "side": 1,
+      "name": "阳台梁下无门"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "itdu5fnn",
+      "key": "freePlatform",
+      "type": "free",
+      "name": "阳台整铺地台 +120",
+      "w": 2135,
+      "d": 1965,
+      "h": 120,
+      "color": "#a57552",
+      "x": 5897.5,
+      "y": 10527.5,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "floor": true,
+        "oak2103": "oak"
+      }
+    },
+    {
+      "id": "6yy4c12d",
+      "key": "freePlatform",
+      "type": "free",
+      "name": "主卧转角飘窗台 +500",
+      "w": 1700,
+      "d": 710,
+      "h": 500,
+      "color": "#9f7454",
+      "x": 1265,
+      "y": 12300,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "floor": true
+      }
+    },
+    {
+      "id": "nwwa0cqp",
+      "key": "freeGlassScreen",
+      "type": "free",
+      "name": "镜后墙顶透光带·与门套复核",
+      "w": 1060,
+      "d": 22,
+      "h": 200,
+      "color": "#c3d9d6",
+      "x": 4415,
+      "y": 8730,
+      "rot": 90,
+      "z": 2100,
+      "opt": {
+        "shape": "box",
+        "mat": "frosted"
+      }
+    },
+    {
+      "id": "hc5yfzhk",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "客餐西侧边吊",
+      "w": 350,
+      "d": 5950,
+      "h": 320,
+      "color": "#f4eee6",
+      "x": 4575,
+      "y": 5175,
+      "rot": 0,
+      "z": 2380,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "r99cx8xv",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "客餐东侧边吊",
+      "w": 350,
+      "d": 6300,
+      "h": 320,
+      "color": "#f4eee6",
+      "x": 7495,
+      "y": 5350,
+      "rot": 0,
+      "z": 2380,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "urgu5ywp",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "餐区北侧边吊",
+      "w": 2570,
+      "d": 350,
+      "h": 320,
+      "color": "#f4eee6",
+      "x": 6035,
+      "y": 2375,
+      "rot": 0,
+      "z": 2380,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "1djxkqef",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "客厅南侧边吊",
+      "w": 2570,
+      "d": 350,
+      "h": 320,
+      "color": "#f4eee6",
+      "x": 6035,
+      "y": 8325,
+      "rot": 0,
+      "z": 2380,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "ftkm69is",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "厨房顶面",
+      "w": 2150,
+      "d": 1950,
+      "h": 250,
+      "color": "#f4eee6",
+      "x": 5085,
+      "y": 975,
+      "rot": 0,
+      "z": 2450,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "orgrqi6f",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "玄关顶面",
+      "w": 1410,
+      "d": 1970,
+      "h": 370,
+      "color": "#f4eee6",
+      "x": 6965,
+      "y": 985,
+      "rot": 0,
+      "z": 2330,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "og29d875",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "次卫干区与过道顶面",
+      "w": 1240,
+      "d": 1690,
+      "h": 400,
+      "color": "#f4eee6",
+      "x": 3420,
+      "y": 4175,
+      "rot": 0,
+      "z": 2300,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "nfypznqp",
+      "key": "ceilZone",
+      "type": "free",
+      "name": "窗帘盒内沿",
+      "w": 2135,
+      "d": 50,
+      "h": 170,
+      "color": "#f4eee6",
+      "x": 5897.5,
+      "y": 9205,
+      "rot": 0,
+      "z": 2530,
+      "opt": {
+        "shape": "extrude",
+        "mat": "paint",
+        "zone": true
+      }
+    },
+    {
+      "id": "8u6xma3h",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "玄关 · 鞋柜与置物台",
+      "w": 945,
+      "d": 350,
+      "h": 900,
+      "color": "#704b37",
+      "x": 6435,
+      "y": 472.5,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "door",
+          "mixed"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "fq3fklw3",
+      "key": "cabWall",
+      "type": "cabinet",
+      "name": "玄关 · 屏后上柜",
+      "w": 945,
+      "d": 350,
+      "h": 755,
+      "color": "#704b37",
+      "x": 6435,
+      "y": 472.5,
+      "rot": 270,
+      "z": 1575,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "wall",
+        "door": "swing",
+        "cols": [
+          "door",
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "rxyxc6d0",
+      "key": "freeBox",
+      "type": "free",
+      "name": "玄关 · 灯带驱动可拆检修板",
+      "w": 20,
+      "d": 945,
+      "h": 175,
+      "color": "#704b37",
+      "x": 6600,
+      "y": 472.5,
+      "rot": 0,
+      "z": 1400,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "v4bemnmn",
+      "key": "freeBox",
+      "type": "free",
+      "name": "玄关 · 透明展示层",
+      "w": 343,
+      "d": 935,
+      "h": 140,
+      "color": "#b9d5d3",
+      "x": 6435,
+      "y": 472.5,
+      "rot": 0,
+      "z": 1260,
+      "opt": {
+        "shape": "box",
+        "mat": "glass",
+        "op": 0.26
+      }
+    },
+    {
+      "id": "i3g06vg2",
+      "key": "freeBox",
+      "type": "free",
+      "name": "入户 · 洞洞板",
+      "w": 30,
+      "d": 905,
+      "h": 1450,
+      "color": "#ae8660",
+      "x": 7655,
+      "y": 540,
+      "rot": 0,
+      "z": 730,
+      "opt": {
+        "shape": "box",
+        "mat": "wood"
+      }
+    },
+    {
+      "id": "h66fjwu5",
+      "key": "mirror",
+      "type": "mirror",
+      "name": "玄关 · 穿衣镜",
+      "w": 750,
+      "d": 40,
+      "h": 1830,
+      "color": "#b88c53",
+      "x": 7649,
+      "y": 1520,
+      "rot": 90,
+      "z": 110
+    },
+    {
+      "id": "6vrot3uz",
+      "key": "counter",
+      "type": "counter",
+      "name": "北墙 · 备餐及米家烟灶",
+      "w": 1850,
+      "d": 600,
+      "h": 900,
+      "color": "#704b37",
+      "x": 5185,
+      "y": 300,
+      "rot": 0,
+      "z": 0,
+      "kit": {
+        "shape": "I",
+        "depth": 600,
+        "sink": false,
+        "hob": {
+          "leg": 0,
+          "at": 1110,
+          "w": 780,
+          "burners": 2
+        },
+        "wall": true,
+        "wallH": 830,
+        "wallD": 335,
+        "wallZ": 1500,
+        "hood": true,
+        "top": "#e6e6e3",
+        "thick": 20
+      },
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "firddy2f",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "厨房 · 管位前转角柜",
+      "w": 250,
+      "d": 350,
+      "h": 900,
+      "color": "#704b37",
+      "x": 4135,
+      "y": 425,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "xdqdfwm8",
+      "key": "counter",
+      "type": "counter",
+      "name": "西墙 · 8349a 台中盆 830 × 490",
+      "w": 1350,
+      "d": 700,
+      "h": 900,
+      "color": "#704b37",
+      "x": 4360,
+      "y": 1275,
+      "rot": 270,
+      "z": 0,
+      "kit": {
+        "shape": "I",
+        "depth": 700,
+        "sink": {
+          "leg": 0,
+          "at": 525,
+          "w": 830,
+          "bowls": 1
+        },
+        "hob": false,
+        "wall": false,
+        "hood": false,
+        "top": "#e6e6e3",
+        "thick": 20
+      },
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "ej8c0p5t",
+      "key": "dishwasher",
+      "type": "dishwasher",
+      "name": "盆下 · HTD-B2 Pro-66 暂按净位",
+      "w": 560,
+      "d": 540,
+      "h": 605,
+      "color": "#aeb1b2",
+      "x": 4445,
+      "y": 1590,
+      "rot": 270,
+      "z": 95
+    },
+    {
+      "id": "l8gfe15g",
+      "key": "gasHeater",
+      "type": "gasHeater",
+      "name": "厨房 · 燃气热水器",
+      "w": 360,
+      "d": 190,
+      "h": 570,
+      "color": "#eee4d2",
+      "x": 4370,
+      "y": 1855,
+      "rot": 180,
+      "z": 1430
+    },
+    {
+      "id": "44wc8zzw",
+      "key": "freeCyl",
+      "type": "free",
+      "name": "盆下 · 大白瓶占位",
+      "w": 215,
+      "d": 215,
+      "h": 575,
+      "color": "#e5e5df",
+      "x": 4560,
+      "y": 1090,
+      "rot": 0,
+      "z": 90,
+      "opt": {
+        "shape": "cyl",
+        "mat": "paint"
+      }
+    },
+    {
+      "id": "gl5r98rl",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "转角 · 软水机占位",
+      "w": 350,
+      "d": 400,
+      "h": 640,
+      "color": "#cbcccc",
+      "x": 4260,
+      "y": 820,
+      "rot": 0,
+      "z": 80,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "paint",
+        "r": 38
+      }
+    },
+    {
+      "id": "ctki7g0r",
+      "key": "kitchenIsland",
+      "type": "kitchenIsland",
+      "name": "岛台 · 厨房侧开门",
+      "w": 1400,
+      "d": 600,
+      "h": 900,
+      "color": "#704b37",
+      "x": 6260,
+      "y": 1650,
+      "rot": 90,
+      "z": 0,
+      "opt": {
+        "sink": false,
+        "hob": false,
+        "seat": 0,
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "2m7x2df9",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "岛台 · 蒸烘烤炸一体机面板",
+      "w": 28,
+      "d": 580,
+      "h": 460,
+      "color": "#262929",
+      "x": 5948,
+      "y": 1250,
+      "rot": 0,
+      "z": 255,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "black",
+        "r": 9
+      }
+    },
+    {
+      "id": "8ll0hoel",
+      "key": "freeBox",
+      "type": "free",
+      "name": "岛台 · 一体机横拉手",
+      "w": 34,
+      "d": 455,
+      "h": 17,
+      "color": "#b6aaa0",
+      "x": 5920,
+      "y": 1250,
+      "rot": 0,
+      "z": 651,
+      "opt": {
+        "shape": "box",
+        "mat": "metal"
+      }
+    },
+    {
+      "id": "hvcal8q9",
+      "key": "freeBox",
+      "type": "free",
+      "name": "岛台 · 低背板",
+      "w": 18,
+      "d": 1400,
+      "h": 280,
+      "color": "#704b37",
+      "x": 6331,
+      "y": 1650,
+      "rot": 0,
+      "z": 900,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "g43u7l3d",
+      "key": "freeBox",
+      "type": "free",
+      "name": "岛台 · 二层通长台板",
+      "w": 238,
+      "d": 1400,
+      "h": 20,
+      "color": "#704b37",
+      "x": 6441,
+      "y": 1650,
+      "rot": 0,
+      "z": 1180,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "y35ilso4",
+      "key": "freeBox",
+      "type": "free",
+      "name": "岛台 · 开放格端板1",
+      "w": 220,
+      "d": 20,
+      "h": 280,
+      "color": "#704b37",
+      "x": 6450,
+      "y": 960,
+      "rot": 0,
+      "z": 900,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "9e2bdzli",
+      "key": "freeBox",
+      "type": "free",
+      "name": "岛台 · 开放格端板2",
+      "w": 220,
+      "d": 20,
+      "h": 280,
+      "color": "#704b37",
+      "x": 6450,
+      "y": 2340,
+      "rot": 0,
+      "z": 900,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "n13pn1ys",
+      "key": "freeBox",
+      "type": "free",
+      "name": "岛台 · 厨房侧电源轨道",
+      "w": 16,
+      "d": 1000,
+      "h": 60,
+      "color": "#343331",
+      "x": 6314,
+      "y": 1650,
+      "rot": 0,
+      "z": 1040,
+      "opt": {
+        "shape": "box",
+        "mat": "black"
+      }
+    },
+    {
+      "id": "1dp3v78i",
+      "key": "fridgeFrench",
+      "type": "fridge",
+      "name": "餐厨 · 795 宽冰箱",
+      "w": 795,
+      "d": 600,
+      "h": 1925,
+      "color": "#eeeef0",
+      "x": 4440,
+      "y": 2750,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "home3": true
+      }
+    },
+    {
+      "id": "v07i19ux",
+      "key": "cabWall",
+      "type": "cabinet",
+      "name": "冰箱顶柜 · 后侧预留常电检修空间",
+      "w": 800,
+      "d": 424,
+      "h": 355,
+      "color": "#704b37",
+      "x": 4528,
+      "y": 2750,
+      "rot": 270,
+      "z": 1945,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "wall",
+        "door": "swing",
+        "cols": [
+          "door",
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "6fv2au2b",
+      "key": "wallPanel",
+      "type": "wallPanel",
+      "name": "冰箱顶柜 · 中段背衬，向南留插座检修",
+      "w": 420,
+      "d": 80,
+      "h": 330,
+      "color": "#704b37",
+      "x": 4276,
+      "y": 2700,
+      "rot": 270,
+      "z": 1965,
+      "opt": {
+        "style": "flat",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "4cuwmhh6",
+      "key": "freeBox",
+      "type": "free",
+      "name": "冰箱顶柜 · 线槽底板",
+      "w": 176,
+      "d": 800,
+      "h": 18,
+      "color": "#704b37",
+      "x": 4228,
+      "y": 2750,
+      "rot": 0,
+      "z": 1945,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "15nz9rhf",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "洗烘 · 中柜下层水路格",
+      "w": 260,
+      "d": 600,
+      "h": 900,
+      "color": "#704b37",
+      "x": 4440,
+      "y": 3280,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "7dluw1il",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "洗烘 · 中柜上层",
+      "w": 260,
+      "d": 600,
+      "h": 800,
+      "color": "#704b37",
+      "x": 4440,
+      "y": 3280,
+      "rot": 270,
+      "z": 1500,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "044hev7j",
+      "key": "freeBox",
+      "type": "free",
+      "name": "洗烘 · 中柜电源检修门",
+      "w": 18,
+      "d": 260,
+      "h": 595,
+      "color": "#704b37",
+      "x": 4731,
+      "y": 3280,
+      "rot": 0,
+      "z": 902,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "kzzzl8sh",
+      "key": "washerTower",
+      "type": "washerTower",
+      "name": "洗烘 · 美的可爱多叠放",
+      "w": 595,
+      "d": 600,
+      "h": 1704,
+      "color": "#e4e7e9",
+      "x": 4370,
+      "y": 3760,
+      "rot": 90,
+      "z": 0,
+      "opt": {
+        "home3": true
+      }
+    },
+    {
+      "id": "i07pjurc",
+      "key": "cabWall",
+      "type": "cabinet",
+      "name": "洗烘 · 侧板支承顶柜",
+      "w": 700,
+      "d": 650,
+      "h": 550,
+      "color": "#704b37",
+      "x": 4395,
+      "y": 3760,
+      "rot": 90,
+      "z": 1750,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "wall",
+        "door": "swing",
+        "cols": [
+          "door",
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "aoqu9ndq",
+      "key": "freeBox",
+      "type": "free",
+      "name": "洗烘 · 餐厅侧胡桃木饰面封板",
+      "w": 20,
+      "d": 700,
+      "h": 2300,
+      "color": "#704b37",
+      "x": 4730,
+      "y": 3760,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true,
+        "laundrySkin2103": true
+      }
+    },
+    {
+      "id": "0dr97gl4",
+      "key": "freeBox",
+      "type": "free",
+      "name": "洗烘 · 靠过道支撑侧板",
+      "w": 650,
+      "d": 25,
+      "h": 1750,
+      "color": "#704b37",
+      "x": 4395,
+      "y": 4097.5,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "c5gyljmd",
+      "key": "freeBox",
+      "type": "free",
+      "name": "洗烘 · 中柜侧支撑板",
+      "w": 650,
+      "d": 25,
+      "h": 1750,
+      "color": "#704b37",
+      "x": 4395,
+      "y": 3422.5,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "tk1wmaqk",
+      "key": "roundTable",
+      "type": "roundTable",
+      "name": "餐厅 · 圆桌",
+      "w": 900,
+      "d": 900,
+      "h": 750,
+      "color": "#dedad3",
+      "x": 6035,
+      "y": 2900,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "style": "nordic",
+        "home3": true
+      }
+    },
+    {
+      "id": "oqdulol4",
+      "key": "chair",
+      "type": "chair",
+      "name": "餐厅 · 餐椅一",
+      "w": 445,
+      "d": 460,
+      "h": 815,
+      "color": "#7b4933",
+      "x": 5890,
+      "y": 3550,
+      "rot": 195,
+      "z": 0,
+      "opt": {
+        "style": "nordic"
+      }
+    },
+    {
+      "id": "xdffqzk2",
+      "key": "chair",
+      "type": "chair",
+      "name": "餐厅 · 餐椅二",
+      "w": 445,
+      "d": 460,
+      "h": 815,
+      "color": "#7b4933",
+      "x": 6640,
+      "y": 3300,
+      "rot": 124,
+      "z": 0,
+      "opt": {
+        "style": "nordic"
+      }
+    },
+    {
+      "id": "qxtw6jho",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "客餐厅 · 茶吧水侧柜",
+      "w": 630,
+      "d": 450,
+      "h": 880,
+      "color": "#704b37",
+      "x": 7445,
+      "y": 4505,
+      "rot": 90,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "door"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "vqot5vr5",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "客餐厅 · 茶吧电侧柜及背后检修区",
+      "w": 770,
+      "d": 260,
+      "h": 880,
+      "color": "#704b37",
+      "x": 7350,
+      "y": 5205,
+      "rot": 90,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "door",
+          "mixed"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "v8jvjrjm",
+      "key": "freeBox",
+      "type": "free",
+      "name": "茶吧 · 通长台面",
+      "w": 450,
+      "d": 1400,
+      "h": 20,
+      "color": "#e3e4e3",
+      "x": 7445,
+      "y": 4890,
+      "rot": 0,
+      "z": 880,
+      "opt": {
+        "shape": "box",
+        "mat": "stone"
+      }
+    },
+    {
+      "id": "h0xzuici",
+      "key": "purifier",
+      "type": "purifier",
+      "name": "茶吧 · RO 主机",
+      "w": 360,
+      "d": 250,
+      "h": 460,
+      "color": "#eee4d2",
+      "x": 7420,
+      "y": 4500,
+      "rot": 90,
+      "z": 90
+    },
+    {
+      "id": "ddhvfpoq",
+      "key": "freeBox",
+      "type": "free",
+      "name": "茶吧 · 洞洞板基层",
+      "w": 30,
+      "d": 1400,
+      "h": 1100,
+      "color": "#704b37",
+      "x": 7655,
+      "y": 4890,
+      "rot": 0,
+      "z": 900,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "fzdfn59t",
+      "key": "waterDispenser",
+      "type": "waterDispenser",
+      "name": "茶吧 · 壁挂管线机",
+      "w": 300,
+      "d": 200,
+      "h": 410,
+      "color": "#e7e5dc",
+      "x": 7540,
+      "y": 4770,
+      "rot": 90,
+      "z": 1130
+    },
+    {
+      "id": "1mat4dzq",
+      "key": "freeBox",
+      "type": "free",
+      "name": "茶吧 · 上层板",
+      "w": 220,
+      "d": 1250,
+      "h": 26,
+      "color": "#704b37",
+      "x": 7530,
+      "y": 4890,
+      "rot": 0,
+      "z": 1780,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "k07nswfy",
+      "key": "sofa",
+      "type": "sofa",
+      "name": "客厅 · 大三人位沙发床",
+      "w": 2600,
+      "d": 1020,
+      "h": 880,
+      "color": "#373432",
+      "x": 7160,
+      "y": 7200,
+      "rot": 90,
+      "z": 0,
+      "opt": {}
+    },
+    {
+      "id": "yc2wtu1l",
+      "key": "mobileDisplay",
+      "type": "mobileDisplay",
+      "name": "客厅 · 75 英寸移动电视",
+      "w": 1680,
+      "d": 710,
+      "h": 1600,
+      "color": "#1d2328",
+      "x": 4785,
+      "y": 7155,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "home3": true
+      }
+    },
+    {
+      "id": "4uo6r4lj",
+      "key": "kitchenTrolley",
+      "type": "shelfRack",
+      "name": "客厅 · 折叠茶几推车",
+      "w": 500,
+      "d": 300,
+      "h": 540,
+      "color": "#ae8660",
+      "x": 7040,
+      "y": 8780,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "90qj9uds",
+      "key": "floorLamp",
+      "type": "floorLamp",
+      "name": "客厅 · 落地灯",
+      "w": 400,
+      "d": 400,
+      "h": 1600,
+      "color": "#b88c53",
+      "x": 7460,
+      "y": 8780,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "gkhx4if5",
+      "key": "curtain",
+      "type": "curtain",
+      "name": "客厅 · 阳台内侧电动帘",
+      "w": 2950,
+      "d": 135,
+      "h": 2480,
+      "color": "#d5d2cf",
+      "x": 6180,
+      "y": 9160,
+      "rot": 180,
+      "z": 0
+    },
+    {
+      "id": "74fwcsoa",
+      "key": "showerSet",
+      "type": "showerSet",
+      "name": "次卫 · 淋浴花洒",
+      "w": 660,
+      "d": 100,
+      "h": 1000,
+      "color": "#e4dbcc",
+      "x": 3710,
+      "y": 1755,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "u15cr809",
+      "key": "showerScreen",
+      "type": "showerScreen",
+      "name": "次卫 · 淋浴短玻璃",
+      "w": 350,
+      "d": 24,
+      "h": 2000,
+      "color": "#c4d5d0",
+      "x": 2995,
+      "y": 2200,
+      "rot": 0,
+      "z": 0
+    },
+    {
+      "id": "6i5s8day",
+      "key": "squatToilet",
+      "type": "squat",
+      "name": "次卫 · 原图低位蹲便待核",
+      "w": 415,
+      "d": 535,
+      "h": 38,
+      "color": "#f4f3ea",
+      "x": 3320,
+      "y": 2850,
+      "rot": 270,
+      "z": 0
+    },
+    {
+      "id": "egxs21kd",
+      "key": "litterBox",
+      "type": "litterBox",
+      "name": "次卫 · 猫砂盆原图小格",
+      "w": 320,
+      "d": 290,
+      "h": 220,
+      "color": "#b1a692",
+      "x": 3875,
+      "y": 2360,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "hk2qphvi",
+      "key": "bathHeater",
+      "type": "bathHeater",
+      "name": "次卫 · 浴霸暂定位",
+      "w": 480,
+      "d": 305,
+      "h": 120,
+      "color": "#f5f5f4",
+      "x": 3280,
+      "y": 2320,
+      "rot": 0,
+      "z": 0
+    },
+    {
+      "id": "5t5z7mtb",
+      "key": "vanity",
+      "type": "vanity",
+      "name": "次卫 · 悬空洗手台",
+      "w": 750,
+      "d": 500,
+      "h": 800,
+      "color": "#704b37",
+      "x": 3070,
+      "y": 3735,
+      "rot": 270,
+      "z": 100,
+      "opt": {
+        "hang": true,
+        "mirror": false,
+        "basins": 1,
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "oumsffa6",
+      "key": "ledMirror",
+      "type": "ledMirror",
+      "name": "次卫 · 智能镜",
+      "w": 500,
+      "d": 40,
+      "h": 750,
+      "color": "#b88c53",
+      "x": 2840,
+      "y": 3735,
+      "rot": 270,
+      "z": 1100
+    },
+    {
+      "id": "fq3h82dn",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "次卫 · 低矮扫地机基站",
+      "w": 420,
+      "d": 360,
+      "h": 340,
+      "color": "#e6dfd4",
+      "x": 3040,
+      "y": 3780,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "paint",
+        "r": 35
+      }
+    },
+    {
+      "id": "emm6ql03",
+      "key": "freeCyl",
+      "type": "free",
+      "name": "次卫 · 扫地机",
+      "w": 340,
+      "d": 340,
+      "h": 68,
+      "color": "#f8f7f3",
+      "x": 3260,
+      "y": 3780,
+      "rot": 0,
+      "z": 20,
+      "opt": {
+        "shape": "cyl",
+        "mat": "paint"
+      }
+    },
+    {
+      "id": "on2fi7p6",
+      "key": "deskBench2",
+      "type": "trainingTable",
+      "name": "电竞房 · 双人桌",
+      "w": 2100,
+      "d": 650,
+      "h": 750,
+      "color": "#794f36",
+      "x": 1520,
+      "y": 2995,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "home3": true
+      }
+    },
+    {
+      "id": "fpu3k2yi",
+      "key": "gamingChair",
+      "type": "officeChair",
+      "name": "电竞房 · 电竞椅 1",
+      "w": 625,
+      "d": 590,
+      "h": 1150,
+      "color": "#444345",
+      "x": 1175,
+      "y": 3630,
+      "rot": 180,
+      "z": 0
+    },
+    {
+      "id": "hojfcip0",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "电竞房 · 屏幕 1",
+      "w": 580,
+      "d": 36,
+      "h": 338,
+      "color": "#20252b",
+      "x": 1175,
+      "y": 2825,
+      "rot": 0,
+      "z": 868,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "black",
+        "r": 12
+      }
+    },
+    {
+      "id": "rtj92rk8",
+      "key": "freeBox",
+      "type": "free",
+      "name": "电竞房 · 屏架 1",
+      "w": 50,
+      "d": 35,
+      "h": 118,
+      "color": "#343331",
+      "x": 1175,
+      "y": 2825,
+      "rot": 0,
+      "z": 750,
+      "opt": {
+        "shape": "box",
+        "mat": "metal"
+      }
+    },
+    {
+      "id": "rk5taeav",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "电竞房 · 键盘 1",
+      "w": 385,
+      "d": 140,
+      "h": 19,
+      "color": "#545050",
+      "x": 1175,
+      "y": 3125,
+      "rot": 0,
+      "z": 750,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "metal",
+        "r": 8
+      }
+    },
+    {
+      "id": "imzasbfc",
+      "key": "gamingChair",
+      "type": "officeChair",
+      "name": "电竞房 · 电竞椅 2",
+      "w": 625,
+      "d": 590,
+      "h": 1150,
+      "color": "#444345",
+      "x": 2145,
+      "y": 3630,
+      "rot": 180,
+      "z": 0
+    },
+    {
+      "id": "lpdy5fau",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "电竞房 · 屏幕 2",
+      "w": 580,
+      "d": 36,
+      "h": 338,
+      "color": "#20252b",
+      "x": 2145,
+      "y": 2825,
+      "rot": 0,
+      "z": 868,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "black",
+        "r": 12
+      }
+    },
+    {
+      "id": "15xixx3h",
+      "key": "freeBox",
+      "type": "free",
+      "name": "电竞房 · 屏架 2",
+      "w": 50,
+      "d": 35,
+      "h": 118,
+      "color": "#343331",
+      "x": 2145,
+      "y": 2825,
+      "rot": 0,
+      "z": 750,
+      "opt": {
+        "shape": "box",
+        "mat": "metal"
+      }
+    },
+    {
+      "id": "szjzdm2k",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "电竞房 · 键盘 2",
+      "w": 385,
+      "d": 140,
+      "h": 19,
+      "color": "#545050",
+      "x": 2145,
+      "y": 3125,
+      "rot": 0,
+      "z": 750,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "metal",
+        "r": 8
+      }
+    },
+    {
+      "id": "0tc5aukz",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "电竞房 · 左主机",
+      "w": 220,
+      "d": 450,
+      "h": 460,
+      "color": "#545052",
+      "x": 686,
+      "y": 3015,
+      "rot": 0,
+      "z": 15,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "metal",
+        "r": 18
+      }
+    },
+    {
+      "id": "7wnhjg1i",
+      "key": "mobileDisplay",
+      "type": "mobileDisplay",
+      "name": "电竞房 · 55 英寸移动电视",
+      "w": 1240,
+      "d": 380,
+      "h": 1370,
+      "color": "#1d2328",
+      "x": 665,
+      "y": 3980,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "home3": true
+      }
+    },
+    {
+      "id": "lkiummht",
+      "key": "freeBox",
+      "type": "free",
+      "name": "电竞房 · 移动架收纳层",
+      "w": 322,
+      "d": 600,
+      "h": 24,
+      "color": "#855e45",
+      "x": 736,
+      "y": 3980,
+      "rot": 0,
+      "z": 320,
+      "opt": {
+        "shape": "box",
+        "mat": "wood"
+      }
+    },
+    {
+      "id": "u4jiku41",
+      "key": "freeBox",
+      "type": "free",
+      "name": "电竞房 · PS 主机",
+      "w": 225,
+      "d": 265,
+      "h": 73,
+      "color": "#eee4d2",
+      "x": 749,
+      "y": 3850,
+      "rot": 0,
+      "z": 344,
+      "opt": {
+        "shape": "box",
+        "mat": "paint"
+      }
+    },
+    {
+      "id": "ad5bqj9d",
+      "key": "freeBox",
+      "type": "free",
+      "name": "电竞房 · Switch 底座",
+      "w": 86,
+      "d": 172,
+      "h": 104,
+      "color": "#373737",
+      "x": 770,
+      "y": 4125,
+      "rot": 0,
+      "z": 344,
+      "opt": {
+        "shape": "box",
+        "mat": "black"
+      }
+    },
+    {
+      "id": "2ayp5zd7",
+      "key": "loveseat",
+      "type": "sofa",
+      "name": "电竞房 · 双人小沙发",
+      "w": 1000,
+      "d": 625,
+      "h": 760,
+      "color": "#887971",
+      "x": 1395,
+      "y": 4740,
+      "rot": 180,
+      "z": 0
+    },
+    {
+      "id": "anbqeh2v",
+      "key": "blinds",
+      "type": "blinds",
+      "name": "电竞房 · 西窗内装帘",
+      "w": 1135,
+      "d": 36,
+      "h": 240,
+      "color": "#ebece9",
+      "x": 490,
+      "y": 3915,
+      "rot": 270,
+      "z": 2040
+    },
+    {
+      "id": "r82ty05h",
+      "key": "cabTall",
+      "type": "cabinet",
+      "name": "800 库 · 左侧开放柜",
+      "w": 555,
+      "d": 150,
+      "h": 2140,
+      "color": "#704b37",
+      "x": 3715,
+      "y": 5660,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "tall",
+        "door": "swing",
+        "cols": [
+          "open"
+        ],
+        "handle": "hidden",
+        "top": 0
+      }
+    },
+    {
+      "id": "0eyzoa5f",
+      "key": "freeBox",
+      "type": "free",
+      "name": "800 库 · 门边开关固定侧板",
+      "w": 20,
+      "d": 230,
+      "h": 2140,
+      "color": "#704b37",
+      "x": 3780,
+      "y": 5250,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "k4kzkzl8",
+      "key": "cabTall",
+      "type": "cabinet",
+      "name": "800 库 · 右侧设备柜下段",
+      "w": 710,
+      "d": 345,
+      "h": 1325,
+      "color": "#704b37",
+      "x": 4480,
+      "y": 5500,
+      "rot": 90,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "tall",
+        "door": "swing",
+        "cols": [
+          "open"
+        ],
+        "handle": "hidden",
+        "top": 0
+      }
+    },
+    {
+      "id": "gkg7f6nb",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "800 库 · 右柜上层",
+      "w": 710,
+      "d": 345,
+      "h": 545,
+      "color": "#704b37",
+      "x": 4480,
+      "y": 5500,
+      "rot": 90,
+      "z": 1745,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "open"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "oryp2dvm",
+      "key": "freeBox",
+      "type": "free",
+      "name": "800 库 · 网络设备层",
+      "w": 340,
+      "d": 790,
+      "h": 20,
+      "color": "#704b37",
+      "x": 4480,
+      "y": 5530,
+      "rot": 0,
+      "z": 1330,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "cgkoiz1w",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "800 库 · 光猫",
+      "w": 200,
+      "d": 130,
+      "h": 36,
+      "color": "#eee4d2",
+      "x": 4450,
+      "y": 5290,
+      "rot": 0,
+      "z": 1350,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "paint",
+        "r": 9
+      }
+    },
+    {
+      "id": "2dbx8j37",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "800 库 · 路由器",
+      "w": 215,
+      "d": 205,
+      "h": 48,
+      "color": "#eee4d2",
+      "x": 4450,
+      "y": 5535,
+      "rot": 0,
+      "z": 1350,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "paint",
+        "r": 9
+      }
+    },
+    {
+      "id": "ds0l6v6y",
+      "key": "freeRoundBox",
+      "type": "free",
+      "name": "800 库 · 中枢网关",
+      "w": 110,
+      "d": 110,
+      "h": 36,
+      "color": "#eee4d2",
+      "x": 4450,
+      "y": 5790,
+      "rot": 0,
+      "z": 1350,
+      "opt": {
+        "shape": "roundBox",
+        "mat": "paint",
+        "r": 9
+      }
+    },
+    {
+      "id": "ulffgdxq",
+      "key": "cabWardrobe",
+      "type": "cabinet",
+      "name": "衣帽间 · 北侧衣柜",
+      "w": 1490,
+      "d": 600,
+      "h": 2140,
+      "color": "#704b37",
+      "x": 1890,
+      "y": 5475,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "tall",
+        "door": "swing",
+        "cols": [
+          "hang",
+          "mixed",
+          "hang"
+        ],
+        "top": 280,
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "pqnwds0n",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 北柜开关侧板",
+      "w": 20,
+      "d": 600,
+      "h": 2140,
+      "color": "#704b37",
+      "x": 2800,
+      "y": 5475,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "06eg94ik",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 端部小层板 0",
+      "w": 155,
+      "d": 600,
+      "h": 20,
+      "color": "#704b37",
+      "x": 2712.5,
+      "y": 5475,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "1qsnkacw",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 端部小层板 720",
+      "w": 155,
+      "d": 600,
+      "h": 20,
+      "color": "#704b37",
+      "x": 2712.5,
+      "y": 5475,
+      "rot": 0,
+      "z": 720,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "gl3c6jcn",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 端部小层板 1510",
+      "w": 155,
+      "d": 600,
+      "h": 20,
+      "color": "#704b37",
+      "x": 2712.5,
+      "y": 5475,
+      "rot": 0,
+      "z": 1510,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "ilynjmp8",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 端部小层板 2120",
+      "w": 155,
+      "d": 600,
+      "h": 20,
+      "color": "#704b37",
+      "x": 2712.5,
+      "y": 5475,
+      "rot": 0,
+      "z": 2120,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "0p2w6dc0",
+      "key": "dresser",
+      "type": "dresser",
+      "name": "衣帽间 · 临窗梳妆桌",
+      "w": 1450,
+      "d": 550,
+      "h": 750,
+      "color": "#704b37",
+      "x": 1420,
+      "y": 6535,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "oi7qx730",
+      "key": "stool",
+      "type": "stool",
+      "name": "衣帽间 · 梳妆凳",
+      "w": 390,
+      "d": 390,
+      "h": 435,
+      "color": "#bb9c7b",
+      "x": 1950,
+      "y": 6510,
+      "rot": 270,
+      "z": 0
+    },
+    {
+      "id": "y3kio8d4",
+      "key": "blinds",
+      "type": "blinds",
+      "name": "衣帽间 · 电动卷帘",
+      "w": 1438,
+      "d": 36,
+      "h": 260,
+      "color": "#ebece9",
+      "x": 1164,
+      "y": 6522,
+      "rot": 270,
+      "z": 2105
+    },
+    {
+      "id": "bg76omp9",
+      "key": "cabBase",
+      "type": "cabinet",
+      "name": "衣帽间 · 西侧短柜下段",
+      "w": 610,
+      "d": 550,
+      "h": 415,
+      "color": "#704b37",
+      "x": 1420,
+      "y": 7570,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "base",
+        "door": "swing",
+        "cols": [
+          "drawer"
+        ],
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "v2xx141h",
+      "key": "cabTall",
+      "type": "cabinet",
+      "name": "衣帽间 · 西侧短柜上段",
+      "w": 610,
+      "d": 550,
+      "h": 1250,
+      "color": "#704b37",
+      "x": 1420,
+      "y": 7570,
+      "rot": 270,
+      "z": 1030,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "tall",
+        "door": "swing",
+        "cols": [
+          "door"
+        ],
+        "handle": "hidden",
+        "top": 325
+      }
+    },
+    {
+      "id": "px63qxa4",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 梳妆台电源柜侧板",
+      "w": 550,
+      "d": 20,
+      "h": 595,
+      "color": "#704b37",
+      "x": 1420,
+      "y": 7275,
+      "rot": 0,
+      "z": 435,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "oso9o3g2",
+      "key": "freeBox",
+      "type": "free",
+      "name": "衣帽间 · 西柜活动检修门",
+      "w": 20,
+      "d": 610,
+      "h": 595,
+      "color": "#704b37",
+      "x": 1685,
+      "y": 7570,
+      "rot": 0,
+      "z": 415,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "fwmvnyua",
+      "key": "cabWardrobe",
+      "type": "cabinet",
+      "name": "衣帽间 · 货架挂衣区",
+      "w": 1880,
+      "d": 600,
+      "h": 2360,
+      "color": "#ae8660",
+      "x": 3890,
+      "y": 6940,
+      "rot": 90,
+      "z": 0,
+      "cab": {
+        "kind": "tall",
+        "door": "swing",
+        "cols": [
+          "hangOpen",
+          "drawer",
+          "hangOpen"
+        ],
+        "top": 260,
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "jkpjfc75",
+      "key": "curtain",
+      "type": "curtain",
+      "name": "衣帽间 · 货架遮帘",
+      "w": 1850,
+      "d": 70,
+      "h": 2340,
+      "color": "#d5d2cf",
+      "x": 3400,
+      "y": 6940,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "qqem9c8h",
+      "key": "cabWardrobe",
+      "type": "cabinet",
+      "name": "主卧 · 次净衣区",
+      "w": 1750,
+      "d": 600,
+      "h": 2500,
+      "color": "#704b37",
+      "x": 875,
+      "y": 8450,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      },
+      "cab": {
+        "kind": "tall",
+        "door": "swing",
+        "cols": [
+          "hang",
+          "hangOpen",
+          "mixed"
+        ],
+        "top": 390,
+        "handle": "hidden"
+      }
+    },
+    {
+      "id": "znw9rbwb",
+      "key": "bed18",
+      "type": "bed",
+      "name": "主卧 · 1800 × 2000 床垫",
+      "w": 1800,
+      "d": 2000,
+      "h": 970,
+      "color": "#e6e3dd",
+      "x": 1000,
+      "y": 10355,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "home3": true
+      }
+    },
+    {
+      "id": "svgw0vy7",
+      "key": "freeBox",
+      "type": "free",
+      "name": "主卧 · 床头外宽 1900",
+      "w": 64,
+      "d": 1900,
+      "h": 1020,
+      "color": "#674630",
+      "x": 32,
+      "y": 10355,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "shape": "box",
+        "mat": "wood"
+      }
+    },
+    {
+      "id": "2g7nwmx3",
+      "key": "nightstand",
+      "type": "nightstand",
+      "name": "主卧 · 北侧床头柜",
+      "w": 400,
+      "d": 400,
+      "h": 500,
+      "color": "#704b37",
+      "x": 200,
+      "y": 9155,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "8zise1gx",
+      "key": "nightstand",
+      "type": "nightstand",
+      "name": "主卧 · 窗侧床头柜",
+      "w": 400,
+      "d": 400,
+      "h": 500,
+      "color": "#704b37",
+      "x": 200,
+      "y": 11555,
+      "rot": 270,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "v57drpmn",
+      "key": "chest",
+      "type": "chest",
+      "name": "主卧 · 投影墙斗柜",
+      "w": 1200,
+      "d": 350,
+      "h": 800,
+      "color": "#704b37",
+      "x": 2775,
+      "y": 10625,
+      "rot": 90,
+      "z": 0,
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "fv4gto1q",
+      "key": "projector",
+      "type": "projector",
+      "name": "主卧 · 短吊架投影",
+      "w": 360,
+      "d": 310,
+      "h": 130,
+      "color": "#eee4d2",
+      "x": 245,
+      "y": 10625,
+      "rot": 270,
+      "z": 2385
+    },
+    {
+      "id": "7nxa2lfv",
+      "key": "blinds",
+      "type": "blinds",
+      "name": "主卧 · 日夜蜂巢帘长边",
+      "w": 1615,
+      "d": 40,
+      "h": 155,
+      "color": "#ebece9",
+      "x": 1300,
+      "y": 12627,
+      "rot": 180,
+      "z": 1940
+    },
+    {
+      "id": "qwjzzi0z",
+      "key": "blinds",
+      "type": "blinds",
+      "name": "主卧 · 日夜蜂巢帘短边",
+      "w": 630,
+      "d": 40,
+      "h": 155,
+      "color": "#ebece9",
+      "x": 452,
+      "y": 12320,
+      "rot": 270,
+      "z": 1940
+    },
+    {
+      "id": "b15abed6",
+      "key": "ottoman",
+      "type": "ottoman",
+      "name": "飘窗 · 圆座垫 1",
+      "w": 490,
+      "d": 480,
+      "h": 100,
+      "color": "#bb9d74",
+      "x": 715,
+      "y": 12304,
+      "rot": 180,
+      "z": 500
+    },
+    {
+      "id": "ghk3yqp6",
+      "key": "ottoman",
+      "type": "ottoman",
+      "name": "飘窗 · 圆座垫 2",
+      "w": 490,
+      "d": 480,
+      "h": 100,
+      "color": "#bb9d74",
+      "x": 1835,
+      "y": 12304,
+      "rot": 180,
+      "z": 500
+    },
+    {
+      "id": "4dqfh550",
+      "key": "roundCoffee",
+      "type": "roundTable",
+      "name": "飘窗 · 小圆几",
+      "w": 315,
+      "d": 315,
+      "h": 270,
+      "color": "#855e45",
+      "x": 1275,
+      "y": 12348,
+      "rot": 180,
+      "z": 500
+    },
+    {
+      "id": "fzcjc2fh",
+      "key": "vanity",
+      "type": "vanity",
+      "name": "主卫 · 外置台盆",
+      "w": 1000,
+      "d": 500,
+      "h": 820,
+      "color": "#704b37",
+      "x": 3680,
+      "y": 8250,
+      "rot": 0,
+      "z": 80,
+      "opt": {
+        "hang": true,
+        "basins": 1,
+        "mirror": false,
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "w02hczui",
+      "key": "mirrorCabinet",
+      "type": "mirrorCabinet",
+      "name": "主卫 · 镜柜",
+      "w": 1000,
+      "d": 150,
+      "h": 745,
+      "color": "#704b37",
+      "x": 3680,
+      "y": 8075,
+      "rot": 0,
+      "z": 1100,
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "1hf5xuur",
+      "key": "smartToilet",
+      "type": "toilet",
+      "name": "主卫 · 智能马桶",
+      "w": 380,
+      "d": 700,
+      "h": 540,
+      "color": "#f0f0ed",
+      "x": 4240,
+      "y": 9995,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "d4gi8mri",
+      "key": "showerSet",
+      "type": "showerSet",
+      "name": "主卫 · 花洒",
+      "w": 675,
+      "d": 110,
+      "h": 1050,
+      "color": "#e4dbcc",
+      "x": 4535,
+      "y": 10680,
+      "rot": 90,
+      "z": 0
+    },
+    {
+      "id": "37axo0b7",
+      "key": "bathtub",
+      "type": "bathtub",
+      "name": "主卫 · 窗下砌浴缸暂估",
+      "w": 1080,
+      "d": 770,
+      "h": 590,
+      "color": "#f1f1ef",
+      "x": 3680,
+      "y": 11500,
+      "rot": 0,
+      "z": 0,
+      "opt": {
+        "tub2103": true
+      }
+    },
+    {
+      "id": "v684fb61",
+      "key": "bathHeater",
+      "type": "bathHeater",
+      "name": "主卫 · 浴霸暂定位",
+      "w": 360,
+      "d": 305,
+      "h": 120,
+      "color": "#f5f5f4",
+      "x": 4010,
+      "y": 10335,
+      "rot": 0,
+      "z": 0
+    },
+    {
+      "id": "x6xzcdzr",
+      "key": "armchair",
+      "type": "armchair",
+      "name": "阳台 · 单人沙发",
+      "w": 800,
+      "d": 755,
+      "h": 850,
+      "color": "#926048",
+      "x": 5270,
+      "y": 10980,
+      "rot": 270,
+      "z": 120,
+      "opt": {
+        "style": "nordic"
+      }
+    },
+    {
+      "id": "s2sixe7w",
+      "key": "roundCoffee",
+      "type": "roundTable",
+      "name": "阳台 · 小圆几",
+      "w": 385,
+      "d": 385,
+      "h": 495,
+      "color": "#855e45",
+      "x": 5960,
+      "y": 11010,
+      "rot": 270,
+      "z": 120
+    },
+    {
+      "id": "znc3xbkd",
+      "key": "chest",
+      "type": "chest",
+      "name": "阳台 · 临窗斗柜",
+      "w": 1200,
+      "d": 400,
+      "h": 835,
+      "color": "#704b37",
+      "x": 6765,
+      "y": 10750,
+      "rot": 90,
+      "z": 120,
+      "opt": {
+        "walnut2103": true
+      }
+    },
+    {
+      "id": "3q2ke3ok",
+      "key": "plant",
+      "type": "plant",
+      "name": "阳台 · 绿植",
+      "w": 390,
+      "d": 390,
+      "h": 910,
+      "color": "#72865b",
+      "x": 5075,
+      "y": 9820,
+      "rot": 0,
+      "z": 120
+    },
+    {
+      "id": "7t91jiid",
+      "key": "blinds",
+      "type": "blinds",
+      "name": "阳台 · 外窗电动百叶",
+      "w": 2110,
+      "d": 40,
+      "h": 240,
+      "color": "#ebece9",
+      "x": 5897.5,
+      "y": 11480,
+      "rot": 180,
+      "z": 2240
+    },
+    {
+      "id": "5kzke5fi",
+      "key": "freeBox",
+      "type": "free",
+      "name": "电竞房 · 双人桌后洞洞板与浅层架（尺寸暂估）",
+      "w": 2048,
+      "d": 120,
+      "h": 1040,
+      "color": "#56534d",
+      "x": 1520,
+      "y": 2730,
+      "rot": 0,
+      "z": 820,
+      "opt": {
+        "shape": "box",
+        "mat": "metal",
+        "peg2103": true
+      }
+    },
+    {
+      "id": "lmiywdgj",
+      "key": "freeBox",
+      "type": "free",
+      "name": "床头装饰画 · 软装试配",
+      "w": 560,
+      "d": 30,
+      "h": 670,
+      "color": "#734c37",
+      "x": 15,
+      "y": 10355,
+      "rot": 270,
+      "z": 1280,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "art3": "bed"
+      }
+    },
+    {
+      "id": "hr6ffocz",
+      "key": "freeBox",
+      "type": "free",
+      "name": "沙发背景画组 · 软装试配",
+      "w": 1480,
+      "d": 30,
+      "h": 635,
+      "color": "#734c37",
+      "x": 7655,
+      "y": 7200,
+      "rot": 90,
+      "z": 1230,
+      "opt": {
+        "shape": "box",
+        "mat": "wood",
+        "art3": "living"
+      }
+    }
+  ],
+  "structs": [
+    {
+      "id": "w85af3tk",
+      "kind": "shaft",
+      "x": 4135,
+      "y": 125,
+      "w": 250,
+      "d": 250,
+      "rot": 0
+    },
+    {
+      "id": "arln6juc",
+      "ref2103": "E05L",
+      "kind": "drain",
+      "x": 4270,
+      "y": 3259,
+      "w": 120,
+      "d": 120,
+      "rot": 0
+    },
+    {
+      "id": "eit531o0",
+      "ref2103": "E05M",
+      "kind": "drain",
+      "x": 4520,
+      "y": 3259,
+      "w": 120,
+      "d": 120,
+      "rot": 0
+    },
+    {
+      "id": "5r3ijg1p",
+      "ref2103": "E15F1",
+      "kind": "drain",
+      "x": 4345,
+      "y": 10075,
+      "w": 120,
+      "d": 120,
+      "rot": 0
+    },
+    {
+      "id": "nz5euvuc",
+      "ref2103": "E15F2",
+      "kind": "drain",
+      "x": 4510,
+      "y": 10965,
+      "w": 120,
+      "d": 120,
+      "rot": 0
+    },
+    {
+      "id": "lzwh6hez",
+      "ref2103": "E15F3",
+      "kind": "drain",
+      "x": 4230,
+      "y": 11525,
+      "w": 120,
+      "d": 120,
+      "rot": 0
+    },
+    {
+      "id": "e8cg7qdo",
+      "ref2103": "E14D",
+      "kind": "sewer",
+      "x": 4285,
+      "y": 9995,
+      "w": 160,
+      "d": 160,
+      "rot": 0
+    },
+    {
+      "id": "w87y79s1",
+      "kind": "sewer",
+      "x": 3320,
+      "y": 2850,
+      "w": 160,
+      "d": 160,
+      "rot": 0
+    },
+    {
+      "id": "z8g1ape6",
+      "kind": "drain",
+      "x": 3650,
+      "y": 1730,
+      "w": 120,
+      "d": 120,
+      "rot": 0
+    }
+  ],
+  "beams": [
+    {
+      "id": "pnn7bi3c",
+      "a": {
+        "x": 4720,
+        "y": 2075
+      },
+      "b": {
+        "x": 7670,
+        "y": 2075
+      },
+      "w": 200,
+      "depth": 450
+    },
+    {
+      "id": "v51cnahv",
+      "a": {
+        "x": 2700,
+        "y": 2550
+      },
+      "b": {
+        "x": 2700,
+        "y": 5115
+      },
+      "w": 200,
+      "depth": 450
+    },
+    {
+      "id": "3o3jnlbm",
+      "a": {
+        "x": 4710,
+        "y": 9420
+      },
+      "b": {
+        "x": 7085,
+        "y": 9420
+      },
+      "w": 200,
+      "depth": 500
+    },
+    {
+      "id": "iylzq8jr",
+      "a": {
+        "x": 3890,
+        "y": -120
+      },
+      "b": {
+        "x": 5955,
+        "y": -120
+      },
+      "w": 200,
+      "depth": 400
+    },
+    {
+      "id": "qortftpw",
+      "a": {
+        "x": 6270,
+        "y": -120
+      },
+      "b": {
+        "x": 7790,
+        "y": -120
+      },
+      "w": 200,
+      "depth": 500
+    },
+    {
+      "id": "0hc16tcw",
+      "a": {
+        "x": 4295,
+        "y": 2075
+      },
+      "b": {
+        "x": 4295,
+        "y": 5175
+      },
+      "w": 200,
+      "depth": 400
+    },
+    {
+      "id": "0nsq1d1n",
+      "a": {
+        "x": 2700,
+        "y": 3910
+      },
+      "b": {
+        "x": 4295,
+        "y": 3910
+      },
+      "w": 200,
+      "depth": 400
+    },
+    {
+      "id": "rewulc4p",
+      "a": {
+        "x": 1025,
+        "y": 5175
+      },
+      "b": {
+        "x": 4295,
+        "y": 5175
+      },
+      "w": 200,
+      "depth": 550
+    },
+    {
+      "id": "02mja9zr",
+      "a": {
+        "x": 1025,
+        "y": 8030
+      },
+      "b": {
+        "x": 4295,
+        "y": 8030
+      },
+      "w": 200,
+      "depth": 550
+    },
+    {
+      "id": "8xjadakf",
+      "a": {
+        "x": 3065,
+        "y": 8030
+      },
+      "b": {
+        "x": 3065,
+        "y": 9420
+      },
+      "w": 200,
+      "depth": 400
+    },
+    {
+      "id": "i9kqgm2o",
+      "a": {
+        "x": 4295,
+        "y": 8030
+      },
+      "b": {
+        "x": 4295,
+        "y": 9420
+      },
+      "w": 200,
+      "depth": 400
+    },
+    {
+      "id": "d601vjla",
+      "a": {
+        "x": 3065,
+        "y": 9420
+      },
+      "b": {
+        "x": 4710,
+        "y": 9420
+      },
+      "w": 200,
+      "depth": 450
+    }
+  ],
+  "rooms": [
+    {
+      "id": "j0ceq7s0",
+      "x": 5960,
+      "y": 5520,
+      "name": "客餐厅",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "f928l68w",
+      "x": 5240,
+      "y": 1340,
+      "name": "厨房",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "wk2l4cfo",
+      "x": 7070,
+      "y": 1830,
+      "name": "玄关",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "6nb5g72j",
+      "x": 3640,
+      "y": 4610,
+      "name": "过道",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "oc9rf3fv",
+      "x": 1320,
+      "y": 4090,
+      "name": "电竞房",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "pc0r6odh",
+      "x": 3270,
+      "y": 2460,
+      "name": "次卫",
+      "mat": "bath",
+      "wallMat": "wallTile",
+      "ceil": {
+        "type": "alu",
+        "drop": 450,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "pje9ayo4",
+      "x": 4040,
+      "y": 5490,
+      "name": "800 库",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "87c6urrf",
+      "x": 2450,
+      "y": 6750,
+      "name": "衣帽间",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "j564x6d1",
+      "x": 2060,
+      "y": 9250,
+      "name": "主卧",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "jy7t4omr",
+      "x": 3740,
+      "y": 10530,
+      "name": "主卫",
+      "mat": "bath",
+      "wallMat": "wallTile",
+      "ceil": {
+        "type": "alu",
+        "drop": 450,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "7e4elz24",
+      "x": 6090,
+      "y": 10180,
+      "name": "阳台",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    },
+    {
+      "id": "3hbi2zkn",
+      "x": 1330,
+      "y": 12390,
+      "name": "飘窗",
+      "mat": "oak",
+      "wallMat": "latexWarm",
+      "ceil": {
+        "type": "none",
+        "drop": 0,
+        "edgeW": 400,
+        "cove": false
+      }
+    }
+  ],
+  "measures": [],
+  "elec": [
+    {
+      "id": "egrk7hgp",
+      "ref2103": "uJDB",
+      "kind": "panel",
+      "x": 6150,
+      "y": 295,
+      "rot": 90,
+      "h": 1980
+    },
+    {
+      "id": "2lfws339",
+      "ref2103": "uP01V",
+      "kind": "waterIn",
+      "x": 4375,
+      "y": 690,
+      "rot": 270,
+      "h": 300
+    },
+    {
+      "id": "mess1dcc",
+      "ref2103": "uE01A",
+      "kind": "socketUSB",
+      "x": 6395,
+      "y": 0,
+      "rot": 0,
+      "h": 1093
+    },
+    {
+      "id": "kq12grnl",
+      "ref2103": "uE01B",
+      "kind": "socket",
+      "x": 6495,
+      "y": 0,
+      "rot": 0,
+      "h": 1093
+    },
+    {
+      "id": "d3r6ittc",
+      "ref2103": "uE01L1",
+      "kind": "socket",
+      "x": 6330,
+      "y": 0,
+      "rot": 0,
+      "h": 1500
+    },
+    {
+      "id": "eobu17pp",
+      "ref2103": "uE02A",
+      "kind": "socket",
+      "x": 6110,
+      "y": 960,
+      "rot": 0,
+      "h": 493
+    },
+    {
+      "id": "beu243k7",
+      "ref2103": "uE02B",
+      "kind": "socket",
+      "x": 6110,
+      "y": 960,
+      "rot": 0,
+      "h": 150
+    },
+    {
+      "id": "87wn0jau",
+      "ref2103": "uE02C",
+      "kind": "socket",
+      "x": 5960,
+      "y": 1160,
+      "rot": 90,
+      "h": 1070
+    },
+    {
+      "id": "jtu6dogn",
+      "ref2103": "uE03A",
+      "kind": "socket",
+      "x": 4610,
+      "y": 0,
+      "rot": 0,
+      "h": 1143
+    },
+    {
+      "id": "yy2rmcxb",
+      "ref2103": "uE03B",
+      "kind": "socketHood",
+      "x": 4610,
+      "y": 0,
+      "rot": 0,
+      "h": 2143
+    },
+    {
+      "id": "3p8ttebf",
+      "ref2103": "uE03L1",
+      "kind": "socket",
+      "x": 4610,
+      "y": 0,
+      "rot": 0,
+      "h": 1800
+    },
+    {
+      "id": "vf6d9qy6",
+      "ref2103": "uE03D",
+      "kind": "smoke",
+      "x": 4460,
+      "y": 1050,
+      "rot": 0,
+      "h": 2330
+    },
+    {
+      "id": "2p9p7pk2",
+      "ref2103": "uE04A",
+      "kind": "socket",
+      "x": 4210,
+      "y": 1950,
+      "rot": 180,
+      "h": 1793
+    },
+    {
+      "id": "7xlou98m",
+      "ref2103": "uE04B",
+      "kind": "socket",
+      "x": 4010,
+      "y": 820,
+      "rot": 270,
+      "h": 500
+    },
+    {
+      "id": "aq8ommye",
+      "ref2103": "uE04C",
+      "kind": "socket",
+      "x": 4010,
+      "y": 820,
+      "rot": 270,
+      "h": 620
+    },
+    {
+      "id": "hp5xxjmj",
+      "ref2103": "uP011",
+      "kind": "hot",
+      "x": 4010,
+      "y": 1240,
+      "rot": 270,
+      "h": 575
+    },
+    {
+      "id": "xks6pr0o",
+      "ref2103": "uP012",
+      "kind": "cold",
+      "x": 4010,
+      "y": 985,
+      "rot": 270,
+      "h": 575
+    },
+    {
+      "id": "8578sq38",
+      "ref2103": "uP013",
+      "kind": "cold",
+      "x": 4010,
+      "y": 1240,
+      "rot": 270,
+      "h": 420
+    },
+    {
+      "id": "b3biebbe",
+      "ref2103": "uP014",
+      "kind": "waste",
+      "x": 4010,
+      "y": 1120,
+      "rot": 270,
+      "h": 240
+    },
+    {
+      "id": "3tzk3v5e",
+      "ref2103": "uP015",
+      "kind": "cold",
+      "x": 4010,
+      "y": 1240,
+      "rot": 270,
+      "h": 165
+    },
+    {
+      "id": "ap7tablr",
+      "ref2103": "uP016",
+      "kind": "cold",
+      "x": 4010,
+      "y": 975,
+      "rot": 270,
+      "h": 165
+    },
+    {
+      "id": "16ws7h8z",
+      "ref2103": "uP017",
+      "kind": "cold",
+      "x": 4010,
+      "y": 610,
+      "rot": 270,
+      "h": 775
+    },
+    {
+      "id": "q1rp6sx6",
+      "ref2103": "uP018",
+      "kind": "cold",
+      "x": 4010,
+      "y": 460,
+      "rot": 270,
+      "h": 775
+    },
+    {
+      "id": "bu9f9rgs",
+      "ref2103": "uP01R",
+      "kind": "waste",
+      "x": 4665,
+      "y": 530,
+      "rot": 90,
+      "h": 100
+    },
+    {
+      "id": "q9a8mrtk",
+      "ref2103": "uP01HC",
+      "kind": "cold",
+      "x": 4200,
+      "y": 1720,
+      "rot": 180,
+      "h": 1300
+    },
+    {
+      "id": "f8dfi9e4",
+      "ref2103": "uP01HH",
+      "kind": "hot",
+      "x": 4210,
+      "y": 1720,
+      "rot": 180,
+      "h": 1300
+    },
+    {
+      "id": "47kbjn3b",
+      "ref2103": "uE05A",
+      "kind": "socket",
+      "x": 4120,
+      "y": 3000,
+      "rot": 270,
+      "h": 2150
+    },
+    {
+      "id": "i5kdx9jp",
+      "ref2103": "uE05B",
+      "kind": "socket",
+      "x": 4120,
+      "y": 3280,
+      "rot": 270,
+      "h": 1190
+    },
+    {
+      "id": "dzvhf5lr",
+      "ref2103": "uE05C",
+      "kind": "socket",
+      "x": 4120,
+      "y": 3280,
+      "rot": 270,
+      "h": 1330
+    },
+    {
+      "id": "p2jvnttu",
+      "ref2103": "uE05S",
+      "kind": "cold",
+      "x": 4120,
+      "y": 3280,
+      "rot": 270,
+      "h": 630
+    },
+    {
+      "id": "uf68j0k3",
+      "ref2103": "uE06A",
+      "kind": "socket",
+      "x": 2820,
+      "y": 3735,
+      "rot": 270,
+      "h": 1500
+    },
+    {
+      "id": "iptqtmxu",
+      "ref2103": "uE06B",
+      "kind": "socketW",
+      "x": 2820,
+      "y": 3470,
+      "rot": 270,
+      "h": 620
+    },
+    {
+      "id": "bps05uu7",
+      "ref2103": "uE06C",
+      "kind": "socketW",
+      "x": 3120,
+      "y": 3360,
+      "rot": 0,
+      "h": 1293
+    },
+    {
+      "id": "x557gpdp",
+      "ref2103": "uE06H",
+      "kind": "hot",
+      "x": 2820,
+      "y": 3835,
+      "rot": 270,
+      "h": 620
+    },
+    {
+      "id": "s993ni4f",
+      "ref2103": "uE06W",
+      "kind": "cold",
+      "x": 2820,
+      "y": 3635,
+      "rot": 270,
+      "h": 620
+    },
+    {
+      "id": "vf1jl8yr",
+      "ref2103": "uE06D",
+      "kind": "waste",
+      "x": 2820,
+      "y": 3735,
+      "rot": 270,
+      "h": 500
+    },
+    {
+      "id": "k9knrq9s",
+      "ref2103": "uE06R",
+      "kind": "waste",
+      "x": 2820,
+      "y": 4020,
+      "rot": 270,
+      "h": 150
+    },
+    {
+      "id": "903l92kf",
+      "ref2103": "uE07A",
+      "kind": "socket",
+      "x": 890,
+      "y": 2670,
+      "rot": 0,
+      "h": 560
+    },
+    {
+      "id": "j342y45v",
+      "ref2103": "uE07B",
+      "kind": "socket",
+      "x": 1010,
+      "y": 2670,
+      "rot": 0,
+      "h": 560
+    },
+    {
+      "id": "osd0l2rl",
+      "ref2103": "uE07N",
+      "kind": "net",
+      "x": 1350,
+      "y": 2670,
+      "rot": 0,
+      "h": 560
+    },
+    {
+      "id": "sbor93ut",
+      "ref2103": "uE07C",
+      "kind": "socket",
+      "x": 1860,
+      "y": 2670,
+      "rot": 0,
+      "h": 560
+    },
+    {
+      "id": "4tepryew",
+      "ref2103": "uE07D",
+      "kind": "socket",
+      "x": 2610,
+      "y": 3070,
+      "rot": 90,
+      "h": 350
+    },
+    {
+      "id": "2kla5490",
+      "ref2103": "uE08A",
+      "kind": "socket",
+      "x": 620,
+      "y": 5055,
+      "rot": 180,
+      "h": 300
+    },
+    {
+      "id": "frazfxo2",
+      "ref2103": "uE08B",
+      "kind": "socket",
+      "x": 1845,
+      "y": 5055,
+      "rot": 180,
+      "h": 300
+    },
+    {
+      "id": "dcxb5z0y",
+      "ref2103": "uE08M",
+      "kind": "socket",
+      "x": 470,
+      "y": 3345,
+      "rot": 270,
+      "h": 2315
+    },
+    {
+      "id": "x2w9lm40",
+      "ref2103": "uE09A",
+      "kind": "socket",
+      "x": 1275,
+      "y": 7260,
+      "rot": 180,
+      "h": 900
+    },
+    {
+      "id": "pt5hg5xz",
+      "ref2103": "uE09B",
+      "kind": "socket",
+      "x": 1555,
+      "y": 7260,
+      "rot": 180,
+      "h": 900
+    },
+    {
+      "id": "35q8bb87",
+      "ref2103": "uE09C",
+      "kind": "socket",
+      "x": 1145,
+      "y": 6160,
+      "rot": 270,
+      "h": 300
+    },
+    {
+      "id": "nlvwx7vm",
+      "ref2103": "uE09P",
+      "kind": "socket",
+      "x": 1145,
+      "y": 7410,
+      "rot": 270,
+      "h": 550
+    },
+    {
+      "id": "75u0kr5j",
+      "ref2103": "uE09M",
+      "kind": "socket",
+      "x": 1145,
+      "y": 7245,
+      "rot": 270,
+      "h": 2315
+    },
+    {
+      "id": "tt3zh8lw",
+      "ref2103": "uE10A",
+      "kind": "socketUSB",
+      "x": 0,
+      "y": 11555,
+      "rot": 270,
+      "h": 660
+    },
+    {
+      "id": "1b0ekxud",
+      "ref2103": "uE10B",
+      "kind": "socketUSB",
+      "x": 0,
+      "y": 9155,
+      "rot": 270,
+      "h": 660
+    },
+    {
+      "id": "nlvnn3hh",
+      "ref2103": "uE10C",
+      "kind": "socket",
+      "x": 0,
+      "y": 11005,
+      "rot": 270,
+      "h": 300
+    },
+    {
+      "id": "8hy94lfz",
+      "ref2103": "uE10H",
+      "kind": "tv",
+      "x": 0,
+      "y": 11735,
+      "rot": 270,
+      "h": 660
+    },
+    {
+      "id": "c375v2hr",
+      "ref2103": "uE10P",
+      "kind": "socket",
+      "x": 0,
+      "y": 10685,
+      "rot": 270,
+      "h": 2500
+    },
+    {
+      "id": "kz0ltqlb",
+      "ref2103": "uE10H2",
+      "kind": "tv",
+      "x": 0,
+      "y": 10565,
+      "rot": 270,
+      "h": 2500
+    },
+    {
+      "id": "sajsbgzo",
+      "ref2103": "uE11M",
+      "kind": "socket",
+      "x": 2120,
+      "y": 11950,
+      "rot": 180,
+      "h": 2650
+    },
+    {
+      "id": "7sugqs4n",
+      "ref2103": "uE12A",
+      "kind": "socket",
+      "x": 3000,
+      "y": 9550,
+      "rot": 90,
+      "h": 300
+    },
+    {
+      "id": "zca0jq3g",
+      "ref2103": "uE12P",
+      "kind": "socket",
+      "x": 3000,
+      "y": 11000,
+      "rot": 90,
+      "h": 300
+    },
+    {
+      "id": "nd7l0rcf",
+      "ref2103": "uE13A",
+      "kind": "socketUSB",
+      "x": 4190,
+      "y": 8300,
+      "rot": 90,
+      "h": 1300
+    },
+    {
+      "id": "l4a3f2c0",
+      "ref2103": "uE13H",
+      "kind": "hot",
+      "x": 3430,
+      "y": 8000,
+      "rot": 0,
+      "h": 1100
+    },
+    {
+      "id": "uzvn3jvq",
+      "ref2103": "uE13W",
+      "kind": "cold",
+      "x": 3560,
+      "y": 8000,
+      "rot": 0,
+      "h": 1100
+    },
+    {
+      "id": "mfldbswt",
+      "ref2103": "uE14P",
+      "kind": "socketW",
+      "x": 4590,
+      "y": 9695,
+      "rot": 90,
+      "h": 300
+    },
+    {
+      "id": "ktyp1j3x",
+      "ref2103": "uE14W",
+      "kind": "cold",
+      "x": 4590,
+      "y": 10295,
+      "rot": 90,
+      "h": 200
+    },
+    {
+      "id": "7424whp9",
+      "ref2103": "uE15SH",
+      "kind": "hot",
+      "x": 4480,
+      "y": 10620,
+      "rot": 90,
+      "h": 1100
+    },
+    {
+      "id": "mevrhbuf",
+      "ref2103": "uE15SC",
+      "kind": "cold",
+      "x": 4480,
+      "y": 10780,
+      "rot": 90,
+      "h": 1100
+    },
+    {
+      "id": "dcz4pxbs",
+      "ref2103": "uE15BH",
+      "kind": "hot",
+      "x": 4150,
+      "y": 11220,
+      "rot": 90,
+      "h": 650
+    },
+    {
+      "id": "tken117z",
+      "ref2103": "uE15BC",
+      "kind": "cold",
+      "x": 4100,
+      "y": 11400,
+      "rot": 90,
+      "h": 650
+    },
+    {
+      "id": "rqe1m4wo",
+      "ref2103": "uE16F",
+      "kind": "weak",
+      "x": 4700,
+      "y": 5175,
+      "rot": 90,
+      "h": 1550
+    },
+    {
+      "id": "q48bn9rj",
+      "ref2103": "uE16N",
+      "kind": "net",
+      "x": 4700,
+      "y": 5295,
+      "rot": 90,
+      "h": 1550
+    },
+    {
+      "id": "58qdddhh",
+      "ref2103": "uE16P",
+      "kind": "socket",
+      "x": 4295,
+      "y": 5975,
+      "rot": 180,
+      "h": 1550
+    },
+    {
+      "id": "0m99qv96",
+      "ref2103": "uE17A",
+      "kind": "socket",
+      "x": 7670,
+      "y": 500,
+      "rot": 90,
+      "h": 1200
+    },
+    {
+      "id": "evau780b",
+      "ref2103": "uE17B",
+      "kind": "socket",
+      "x": 7670,
+      "y": 500,
+      "rot": 90,
+      "h": 300
+    },
+    {
+      "id": "bweklhqt",
+      "ref2103": "uE17C",
+      "kind": "socket",
+      "x": 7670,
+      "y": 2700,
+      "rot": 90,
+      "h": 300
+    },
+    {
+      "id": "m1n34on7",
+      "ref2103": "uE17D1",
+      "kind": "socket",
+      "x": 7670,
+      "y": 5000,
+      "rot": 90,
+      "h": 550
+    },
+    {
+      "id": "kymhp7qf",
+      "ref2103": "uE17D2",
+      "kind": "socket",
+      "x": 7670,
+      "y": 5190,
+      "rot": 90,
+      "h": 1450
+    },
+    {
+      "id": "1gsjxk3u",
+      "ref2103": "uE17W",
+      "kind": "cold",
+      "x": 7670,
+      "y": 4340,
+      "rot": 90,
+      "h": 450
+    },
+    {
+      "id": "ml86iym7",
+      "ref2103": "uE17R",
+      "kind": "waste",
+      "x": 7670,
+      "y": 4440,
+      "rot": 90,
+      "h": 250
+    },
+    {
+      "id": "roul5a8m",
+      "ref2103": "uE17J",
+      "kind": "cold",
+      "x": 7670,
+      "y": 4770,
+      "rot": 90,
+      "h": 1270
+    },
+    {
+      "id": "2ao8kwps",
+      "ref2103": "uE17E",
+      "kind": "socketUSB",
+      "x": 7670,
+      "y": 6010,
+      "rot": 90,
+      "h": 1000
+    },
+    {
+      "id": "fepvsiyd",
+      "ref2103": "uE17F",
+      "kind": "socketUSB",
+      "x": 7670,
+      "y": 8780,
+      "rot": 90,
+      "h": 1000
+    },
+    {
+      "id": "jn35izv1",
+      "ref2103": "uE17G",
+      "kind": "socket",
+      "x": 7670,
+      "y": 8780,
+      "rot": 90,
+      "h": 300
+    },
+    {
+      "id": "9tkwyi4r",
+      "ref2103": "uE18A",
+      "kind": "socket",
+      "x": 4400,
+      "y": 7945,
+      "rot": 270,
+      "h": 350
+    },
+    {
+      "id": "i5peyok0",
+      "ref2103": "uE18B",
+      "kind": "socket",
+      "x": 4400,
+      "y": 7825,
+      "rot": 270,
+      "h": 350
+    },
+    {
+      "id": "mxu5lyg8",
+      "ref2103": "uE18C",
+      "kind": "socket",
+      "x": 4550,
+      "y": 5975,
+      "rot": 0,
+      "h": 350
+    },
+    {
+      "id": "1k6g0cef",
+      "ref2103": "uE19A",
+      "kind": "socket",
+      "x": 4830,
+      "y": 11310,
+      "rot": 270,
+      "h": 470
+    },
+    {
+      "id": "pa9zpc2n",
+      "ref2103": "uE19B",
+      "kind": "socket",
+      "x": 4830,
+      "y": 10260,
+      "rot": 270,
+      "h": 470
+    },
+    {
+      "id": "3v453dks",
+      "ref2103": "uE19C",
+      "kind": "socket",
+      "x": 6965,
+      "y": 10210,
+      "rot": 90,
+      "h": 470
+    },
+    {
+      "id": "iwccp933",
+      "ref2103": "uE19M",
+      "kind": "socket",
+      "x": 4930,
+      "y": 9160,
+      "rot": 270,
+      "h": 2280
+    },
+    {
+      "id": "ouut7t7r",
+      "ref2103": "uE19N",
+      "kind": "socket",
+      "x": 4830,
+      "y": 11450,
+      "rot": 270,
+      "h": 2440
+    },
+    {
+      "id": "a8njfhwp",
+      "ref2103": "V4-01a",
+      "kind": "downlight",
+      "x": 7080,
+      "y": 650,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "8rylkaun",
+      "ref2103": "V4-01b",
+      "kind": "downlight",
+      "x": 7080,
+      "y": 1250,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "nn9cnzkr",
+      "ref2103": "V4-01c",
+      "kind": "downlight",
+      "x": 7495,
+      "y": 3030,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "zi68z0sz",
+      "ref2103": "V4-02",
+      "kind": "strip",
+      "x": 6480,
+      "y": 475,
+      "rot": 0,
+      "h": 1380,
+      "pts": [
+        {
+          "x": 6480,
+          "y": 50
+        },
+        {
+          "x": 6480,
+          "y": 900
+        }
+      ],
+      "cct": 3000,
+      "w": 15
+    },
+    {
+      "id": "jjifzhgt",
+      "ref2103": "V4-03a",
+      "kind": "downlight",
+      "x": 5335,
+      "y": 900,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "6pfibnsm",
+      "ref2103": "V4-03b",
+      "kind": "downlight",
+      "x": 5335,
+      "y": 1800,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "t4s6mgxo",
+      "ref2103": "V4-04a",
+      "kind": "downlight",
+      "x": 4560,
+      "y": 750,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "sdpmw2lp",
+      "ref2103": "V4-04b",
+      "kind": "downlight",
+      "x": 4560,
+      "y": 1550,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "yhw3pjk6",
+      "ref2103": "V4-05a",
+      "kind": "downlight",
+      "x": 6190,
+      "y": 1250,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "dha78zog",
+      "ref2103": "V4-05b",
+      "kind": "downlight",
+      "x": 6190,
+      "y": 1800,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "nqzcll4t",
+      "ref2103": "V4-06",
+      "kind": "strip",
+      "x": 4590,
+      "y": 290,
+      "rot": 0,
+      "h": 1500,
+      "pts": [
+        {
+          "x": 4310,
+          "y": 290
+        },
+        {
+          "x": 4870,
+          "y": 290
+        }
+      ],
+      "cct": 3500,
+      "w": 15
+    },
+    {
+      "id": "t1ka0ol0",
+      "ref2103": "V4-07",
+      "kind": "pendant",
+      "x": 6035,
+      "y": 2900,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "e1mpr3bq",
+      "ref2103": "V4-08",
+      "kind": "light",
+      "x": 6035,
+      "y": 4500,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "5lwiki1n",
+      "ref2103": "V4-09",
+      "kind": "strip",
+      "x": 7500,
+      "y": 4890,
+      "rot": 0,
+      "h": 1500,
+      "pts": [
+        {
+          "x": 7500,
+          "y": 4290
+        },
+        {
+          "x": 7500,
+          "y": 5490
+        }
+      ],
+      "cct": 3000,
+      "w": 15
+    },
+    {
+      "id": "1wemi5hw",
+      "ref2103": "V4-10",
+      "kind": "light",
+      "x": 6035,
+      "y": 7200,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "sk8u7vq8",
+      "ref2103": "V4-11a",
+      "kind": "downlight",
+      "x": 4575,
+      "y": 6630,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "azxezur9",
+      "ref2103": "V4-11b",
+      "kind": "downlight",
+      "x": 4575,
+      "y": 7830,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "hw02y9iy",
+      "ref2103": "V4-12a",
+      "kind": "downlight",
+      "x": 7495,
+      "y": 5430,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "wsrhu8n1",
+      "ref2103": "V4-12b",
+      "kind": "downlight",
+      "x": 7495,
+      "y": 6630,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "f6cwwh2b",
+      "ref2103": "V4-12c",
+      "kind": "downlight",
+      "x": 7495,
+      "y": 7830,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "xm7pdmqz",
+      "ref2103": "V4-13",
+      "kind": "light",
+      "x": 5897.5,
+      "y": 10527.5,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "4r1egzsg",
+      "ref2103": "V4-14",
+      "kind": "strip",
+      "x": 5900,
+      "y": 9410,
+      "rot": 0,
+      "h": 80,
+      "pts": [
+        {
+          "x": 4950,
+          "y": 9410
+        },
+        {
+          "x": 6850,
+          "y": 9410
+        }
+      ],
+      "cct": 2700,
+      "w": 15
+    },
+    {
+      "id": "2qn5kvib",
+      "ref2103": "V4-15a",
+      "kind": "downlight",
+      "x": 3640,
+      "y": 3735,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "hs4ssx1w",
+      "ref2103": "V4-15b",
+      "kind": "downlight",
+      "x": 3640,
+      "y": 4520,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "fjp1175i",
+      "ref2103": "V4-15c",
+      "kind": "downlight",
+      "x": 5110,
+      "y": 3480,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "ircmrf7g",
+      "ref2103": "V4-16",
+      "kind": "downlight",
+      "x": 3180,
+      "y": 3735,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "jauet2ng",
+      "ref2103": "V4-17",
+      "kind": "strip",
+      "x": 3270,
+      "y": 3735,
+      "rot": 0,
+      "h": 400,
+      "pts": [
+        {
+          "x": 3270,
+          "y": 3440
+        },
+        {
+          "x": 3270,
+          "y": 4030
+        }
+      ],
+      "cct": 2700,
+      "w": 15
+    },
+    {
+      "id": "6abczsq3",
+      "ref2103": "V4-18a",
+      "kind": "downlight",
+      "x": 3290,
+      "y": 1760,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "aeixf0rz",
+      "ref2103": "V4-18b",
+      "kind": "downlight",
+      "x": 3590,
+      "y": 2850,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "s32lcz0e",
+      "ref2103": "V4-19",
+      "kind": "light",
+      "x": 1540,
+      "y": 3900,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "6jexkw96",
+      "ref2103": "V4-20a",
+      "kind": "downlight",
+      "x": 2150,
+      "y": 6200,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "n19latu3",
+      "ref2103": "V4-20b",
+      "kind": "downlight",
+      "x": 3200,
+      "y": 6200,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "t09kmzxf",
+      "ref2103": "V4-20c",
+      "kind": "downlight",
+      "x": 2150,
+      "y": 7400,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "m3rlnzam",
+      "ref2103": "V4-20d",
+      "kind": "downlight",
+      "x": 3200,
+      "y": 7400,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "tzo70m6h",
+      "ref2103": "V4-21",
+      "kind": "light",
+      "x": 4040,
+      "y": 5500,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "wb5cfv7g",
+      "ref2103": "V4-22",
+      "kind": "light",
+      "x": 1000,
+      "y": 10355,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "7kntuz5z",
+      "ref2103": "V4-23a",
+      "kind": "strip",
+      "x": 1050,
+      "y": 9600,
+      "rot": 0,
+      "h": 150,
+      "pts": [
+        {
+          "x": 250,
+          "y": 9600
+        },
+        {
+          "x": 1850,
+          "y": 9600
+        }
+      ],
+      "cct": 2400,
+      "w": 15
+    },
+    {
+      "id": "ns1p2tkd",
+      "ref2103": "V4-23b",
+      "kind": "strip",
+      "x": 1050,
+      "y": 11110,
+      "rot": 0,
+      "h": 150,
+      "pts": [
+        {
+          "x": 250,
+          "y": 11110
+        },
+        {
+          "x": 1850,
+          "y": 11110
+        }
+      ],
+      "cct": 2400,
+      "w": 15
+    },
+    {
+      "id": "zzmcne9m",
+      "ref2103": "V4-24a",
+      "kind": "downlight",
+      "x": 3680,
+      "y": 8340,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "hhquld5x",
+      "ref2103": "V4-24b",
+      "kind": "downlight",
+      "x": 3680,
+      "y": 8900,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "hyftjtv1",
+      "ref2103": "V4-25",
+      "kind": "strip",
+      "x": 3680,
+      "y": 8430,
+      "rot": 0,
+      "h": 250,
+      "pts": [
+        {
+          "x": 3280,
+          "y": 8430
+        },
+        {
+          "x": 4080,
+          "y": 8430
+        }
+      ],
+      "cct": 2700,
+      "w": 15
+    },
+    {
+      "id": "mx3khwyk",
+      "ref2103": "V4-26a",
+      "kind": "downlight",
+      "x": 3800,
+      "y": 9990,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "1r89138g",
+      "ref2103": "V4-26b",
+      "kind": "downlight",
+      "x": 3800,
+      "y": 10680,
+      "rot": 0,
+      "h": 0
+    },
+    {
+      "id": "iv90avbj",
+      "ref2103": "V4-28a",
+      "kind": "strip",
+      "x": 4750,
+      "y": 2550,
+      "rot": 0,
+      "h": 0,
+      "pts": [
+        {
+          "x": 6035,
+          "y": 2550
+        },
+        {
+          "x": 4750,
+          "y": 2550
+        },
+        {
+          "x": 4750,
+          "y": 5350
+        }
+      ],
+      "cct": 3000,
+      "w": 15
+    },
+    {
+      "id": "dnj0dbnf",
+      "ref2103": "V4-28b",
+      "kind": "strip",
+      "x": 7320,
+      "y": 2550,
+      "rot": 0,
+      "h": 0,
+      "pts": [
+        {
+          "x": 6035,
+          "y": 2550
+        },
+        {
+          "x": 7320,
+          "y": 2550
+        },
+        {
+          "x": 7320,
+          "y": 5350
+        }
+      ],
+      "cct": 3000,
+      "w": 15
+    },
+    {
+      "id": "yua5om48",
+      "ref2103": "V4-28c",
+      "kind": "strip",
+      "x": 7320,
+      "y": 8150,
+      "rot": 0,
+      "h": 0,
+      "pts": [
+        {
+          "x": 6035,
+          "y": 8150
+        },
+        {
+          "x": 7320,
+          "y": 8150
+        },
+        {
+          "x": 7320,
+          "y": 5350
+        }
+      ],
+      "cct": 3000,
+      "w": 15
+    },
+    {
+      "id": "54shjhgc",
+      "ref2103": "V4-28d",
+      "kind": "strip",
+      "x": 4750,
+      "y": 8150,
+      "rot": 0,
+      "h": 0,
+      "pts": [
+        {
+          "x": 6035,
+          "y": 8150
+        },
+        {
+          "x": 4750,
+          "y": 8150
+        },
+        {
+          "x": 4750,
+          "y": 5350
+        }
+      ],
+      "cct": 3000,
+      "w": 15
+    },
+    {
+      "id": "h5i99cy1",
+      "ref2103": "V4-29a",
+      "kind": "strip",
+      "x": 2780,
+      "y": 5480,
+      "rot": 0,
+      "h": 100,
+      "pts": [
+        {
+          "x": 2780,
+          "y": 5250
+        },
+        {
+          "x": 2780,
+          "y": 5710
+        }
+      ],
+      "cct": 2700,
+      "w": 15
+    },
+    {
+      "id": "7t00uy8k",
+      "ref2103": "V4-29b",
+      "kind": "strip",
+      "x": 3610,
+      "y": 6930,
+      "rot": 0,
+      "h": 100,
+      "pts": [
+        {
+          "x": 3610,
+          "y": 6100
+        },
+        {
+          "x": 3610,
+          "y": 7760
+        }
+      ],
+      "cct": 2700,
+      "w": 15
+    },
+    {
+      "id": "my5rml3w",
+      "ref2103": "V4-S01",
+      "kind": "switch2",
+      "x": 7670,
+      "y": 380,
+      "rot": 90,
+      "h": 1300,
+      "links": [
+        "a8njfhwp",
+        "8rylkaun",
+        "nn9cnzkr",
+        "zi68z0sz"
+      ]
+    },
+    {
+      "id": "uibqwmyu",
+      "ref2103": "V4-S02",
+      "kind": "switch3",
+      "x": 4720,
+      "y": 2075,
+      "rot": 270,
+      "h": 1300,
+      "links": [
+        "jjifzhgt",
+        "6pfibnsm",
+        "t4s6mgxo",
+        "sdpmw2lp",
+        "yhw3pjk6",
+        "dha78zog"
+      ]
+    },
+    {
+      "id": "8k32l3ka",
+      "ref2103": "V4-S03",
+      "kind": "switch3",
+      "x": 7670,
+      "y": 2500,
+      "rot": 90,
+      "h": 1300,
+      "links": [
+        "t1ka0ol0",
+        "e1mpr3bq",
+        "iv90avbj",
+        "dnj0dbnf",
+        "yua5om48",
+        "54shjhgc"
+      ]
+    },
+    {
+      "id": "m44c511e",
+      "ref2103": "V4-S04",
+      "kind": "switch3",
+      "x": 4310,
+      "y": 4110,
+      "rot": 0,
+      "h": 1300,
+      "links": [
+        "1wemi5hw",
+        "sk8u7vq8",
+        "azxezur9",
+        "hw02y9iy",
+        "wsrhu8n1",
+        "f6cwwh2b"
+      ]
+    },
+    {
+      "id": "43hnxp8q",
+      "ref2103": "V4-S05",
+      "kind": "switch2",
+      "x": 7670,
+      "y": 8800,
+      "rot": 90,
+      "h": 1300,
+      "links": [
+        "xm7pdmqz",
+        "4r1egzsg"
+      ]
+    },
+    {
+      "id": "lw5mea0c",
+      "ref2103": "V4-S06",
+      "kind": "switch2",
+      "x": 4190,
+      "y": 4110,
+      "rot": 0,
+      "h": 1300,
+      "links": [
+        "2qn5kvib",
+        "hs4ssx1w",
+        "fjp1175i",
+        "ircmrf7g"
+      ]
+    },
+    {
+      "id": "0pn6j04a",
+      "ref2103": "V4-S07",
+      "kind": "switch2",
+      "x": 3250,
+      "y": 3230,
+      "rot": 0,
+      "h": 1300,
+      "links": [
+        "6abczsq3",
+        "aeixf0rz",
+        "jauet2ng"
+      ]
+    },
+    {
+      "id": "0rw4f25y",
+      "ref2103": "V4-S08",
+      "kind": "switch1",
+      "x": 2610,
+      "y": 3950,
+      "rot": 90,
+      "h": 1300,
+      "links": [
+        "s32lcz0e"
+      ]
+    },
+    {
+      "id": "q5qyl3td",
+      "ref2103": "V4-S09",
+      "kind": "switch2",
+      "x": 2810,
+      "y": 5450,
+      "rot": 270,
+      "h": 1300,
+      "links": [
+        "6jexkw96",
+        "n19latu3",
+        "t09kmzxf",
+        "m3rlnzam",
+        "h5i99cy1",
+        "7t00uy8k"
+      ]
+    },
+    {
+      "id": "xrmu9khj",
+      "ref2103": "V4-S10",
+      "kind": "switch3",
+      "x": 3150,
+      "y": 7880,
+      "rot": 180,
+      "h": 1300,
+      "links": [
+        "wb5cfv7g",
+        "zzmcne9m",
+        "hhquld5x",
+        "6jexkw96",
+        "n19latu3",
+        "t09kmzxf",
+        "m3rlnzam"
+      ]
+    },
+    {
+      "id": "6ohdg8qd",
+      "ref2103": "V4-S11",
+      "kind": "switch2",
+      "x": 0,
+      "y": 11435,
+      "rot": 270,
+      "h": 660,
+      "links": [
+        "wb5cfv7g",
+        "7kntuz5z",
+        "ns1p2tkd"
+      ]
+    },
+    {
+      "id": "xn3vrcec",
+      "ref2103": "V4-S12",
+      "kind": "switch2",
+      "x": 4040,
+      "y": 9300,
+      "rot": 180,
+      "h": 1300,
+      "links": [
+        "mx3khwyk",
+        "1r89138g",
+        "hyftjtv1"
+      ]
+    },
+    {
+      "id": "ytzf01rd",
+      "ref2103": "V4-S13",
+      "kind": "switch1",
+      "x": 3800,
+      "y": 5210,
+      "rot": 270,
+      "h": 1150,
+      "links": [
+        "tzo70m6h"
+      ]
+    },
+    {
+      "id": "rz5e22ti",
+      "ref2103": "V4-K",
+      "kind": "switch1",
+      "x": 4840,
+      "y": 280,
+      "rot": 0,
+      "h": 1500,
+      "links": [
+        "nqzcll4t"
+      ]
+    },
+    {
+      "id": "rydqmpjr",
+      "ref2103": "V4-T",
+      "kind": "switch1",
+      "x": 7500,
+      "y": 5390,
+      "rot": 90,
+      "h": 1500,
+      "links": [
+        "5lwiki1n"
+      ]
+    }
+  ],
+  "prices": {},
+  "mep": {
+    "only2103": true,
+    "power": "floor",
+    "water": "floor",
+    "floorStyle": "ortho",
+    "custom": [
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 6150,
+            "y": 300
+          },
+          {
+            "x": 5720,
+            "y": 300
+          },
+          {
+            "x": 5720,
+            "y": 2260
+          },
+          {
+            "x": 5330,
+            "y": 2260
+          },
+          {
+            "x": 5330,
+            "y": 9000
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-01",
+        "label": "V7-01 · 图集预排",
+        "id": "oizs5sur"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 6150,
+            "y": 300
+          },
+          {
+            "x": 6410,
+            "y": 300
+          },
+          {
+            "x": 6410,
+            "y": 0
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-02",
+        "label": "V7-02 · 图集预排",
+        "id": "s4bv4o9s"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5720,
+            "y": 300
+          },
+          {
+            "x": 4610,
+            "y": 300
+          },
+          {
+            "x": 4610,
+            "y": 0
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-03",
+        "label": "V7-03 · 图集预排",
+        "id": "wlt4r8un"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 4610,
+            "y": 300
+          },
+          {
+            "x": 4130,
+            "y": 300
+          },
+          {
+            "x": 4130,
+            "y": 820
+          },
+          {
+            "x": 4010,
+            "y": 820
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-04",
+        "label": "V7-04 · 图集预排",
+        "id": "8b4q074r"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 4610,
+            "y": 300
+          },
+          {
+            "x": 4690,
+            "y": 300
+          },
+          {
+            "x": 4690,
+            "y": 1050
+          },
+          {
+            "x": 4460,
+            "y": 1050
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-05",
+        "label": "V7-05 · 图集预排",
+        "id": "143lrku4"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5720,
+            "y": 880
+          },
+          {
+            "x": 6110,
+            "y": 880
+          },
+          {
+            "x": 6110,
+            "y": 960
+          },
+          {
+            "x": 5960,
+            "y": 960
+          },
+          {
+            "x": 5960,
+            "y": 1160
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-06",
+        "label": "V7-06 · 图集预排",
+        "id": "ycjosrcj"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5720,
+            "y": 1890
+          },
+          {
+            "x": 4210,
+            "y": 1890
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-07",
+        "label": "V7-07 · 图集预排",
+        "id": "6c6tttf6"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 2520
+          },
+          {
+            "x": 4120,
+            "y": 2520
+          },
+          {
+            "x": 4120,
+            "y": 3000
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-08",
+        "label": "V7-08 · 图集预排",
+        "id": "qi1je91k"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 2810
+          },
+          {
+            "x": 4510,
+            "y": 2810
+          },
+          {
+            "x": 4510,
+            "y": 3280
+          },
+          {
+            "x": 4120,
+            "y": 3280
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-09",
+        "label": "V7-09 · 图集预排",
+        "id": "padmq92w"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 4020
+          },
+          {
+            "x": 3220,
+            "y": 4020
+          },
+          {
+            "x": 3220,
+            "y": 3620
+          },
+          {
+            "x": 2820,
+            "y": 3620
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-10",
+        "label": "V7-10 · 图集预排",
+        "id": "49ibxbd0"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 4580
+          },
+          {
+            "x": 2090,
+            "y": 4580
+          },
+          {
+            "x": 2090,
+            "y": 2780
+          },
+          {
+            "x": 890,
+            "y": 2780
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-11",
+        "label": "V7-11 · 图集预排",
+        "id": "ev64ujxy"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 2090,
+            "y": 4580
+          },
+          {
+            "x": 620,
+            "y": 4580
+          },
+          {
+            "x": 620,
+            "y": 5055
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-12",
+        "label": "V7-12 · 图集预排",
+        "id": "s99dv8jg"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 1845,
+            "y": 4580
+          },
+          {
+            "x": 1845,
+            "y": 5055
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-13",
+        "label": "V7-13 · 图集预排",
+        "id": "zmcunipb"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 2090,
+            "y": 3070
+          },
+          {
+            "x": 2610,
+            "y": 3070
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-14",
+        "label": "V7-14 · 图集预排",
+        "id": "r5yw3dll"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 890,
+            "y": 2780
+          },
+          {
+            "x": 600,
+            "y": 2780
+          },
+          {
+            "x": 600,
+            "y": 3345
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-15",
+        "label": "V7-15 · 图集预排",
+        "id": "s6bojyzj"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 3020,
+            "y": 4580
+          },
+          {
+            "x": 3020,
+            "y": 5500
+          },
+          {
+            "x": 1770,
+            "y": 5500
+          },
+          {
+            "x": 1770,
+            "y": 7250
+          },
+          {
+            "x": 1145,
+            "y": 7250
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-16",
+        "label": "V7-16 · 图集预排",
+        "id": "vc0meq6f"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 3020,
+            "y": 5500
+          },
+          {
+            "x": 2420,
+            "y": 5500
+          },
+          {
+            "x": 2420,
+            "y": 8600
+          },
+          {
+            "x": 540,
+            "y": 8600
+          },
+          {
+            "x": 540,
+            "y": 11440
+          },
+          {
+            "x": 0,
+            "y": 11440
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-17",
+        "label": "V7-17 · 图集预排",
+        "id": "ebvlvn3v"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 540,
+            "y": 10685
+          },
+          {
+            "x": 0,
+            "y": 10685
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-18",
+        "label": "V7-18 · 图集预排",
+        "id": "6gkf22du"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 540,
+            "y": 9155
+          },
+          {
+            "x": 0,
+            "y": 9155
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-19",
+        "label": "V7-19 · 图集预排",
+        "id": "vni0w16l"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 540,
+            "y": 11005
+          },
+          {
+            "x": 0,
+            "y": 11005
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-20",
+        "label": "V7-20 · 图集预排",
+        "id": "5kaj1vku"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 2420,
+            "y": 8600
+          },
+          {
+            "x": 2420,
+            "y": 11000
+          },
+          {
+            "x": 3000,
+            "y": 11000
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-21",
+        "label": "V7-21 · 图集预排",
+        "id": "j2n865nh"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 2420,
+            "y": 9550
+          },
+          {
+            "x": 3000,
+            "y": 9550
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-22",
+        "label": "V7-22 · 图集预排",
+        "id": "1jsd63b0"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 2420,
+            "y": 11000
+          },
+          {
+            "x": 2420,
+            "y": 11700
+          },
+          {
+            "x": 2120,
+            "y": 11700
+          },
+          {
+            "x": 2120,
+            "y": 11950
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-23",
+        "label": "V7-23 · 图集预排",
+        "id": "52s1gpj2"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 6170
+          },
+          {
+            "x": 4550,
+            "y": 6170
+          },
+          {
+            "x": 4550,
+            "y": 5975
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-24",
+        "label": "V7-24 · 图集预排",
+        "id": "8ej3bjif"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 4550,
+            "y": 6170
+          },
+          {
+            "x": 4450,
+            "y": 6170
+          },
+          {
+            "x": 4450,
+            "y": 5900
+          },
+          {
+            "x": 4295,
+            "y": 5900
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-25",
+        "label": "V7-25 · 图集预排",
+        "id": "mxzdmxi4"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 7840
+          },
+          {
+            "x": 4400,
+            "y": 7840
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-26",
+        "label": "V7-26 · 图集预排",
+        "id": "m1mepriz"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 8700
+          },
+          {
+            "x": 4190,
+            "y": 8700
+          },
+          {
+            "x": 4190,
+            "y": 8300
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-27",
+        "label": "V7-27 · 图集预排",
+        "id": "ljxd29nk"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 4190,
+            "y": 8700
+          },
+          {
+            "x": 3750,
+            "y": 8700
+          },
+          {
+            "x": 3750,
+            "y": 9695
+          },
+          {
+            "x": 4590,
+            "y": 9695
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-28",
+        "label": "V7-28 · 图集预排",
+        "id": "rmcjoj1r"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 4230
+          },
+          {
+            "x": 7020,
+            "y": 4230
+          },
+          {
+            "x": 7020,
+            "y": 500
+          },
+          {
+            "x": 7670,
+            "y": 500
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-29",
+        "label": "V7-29 · 图集预排",
+        "id": "bpk17fn6"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 7020,
+            "y": 2700
+          },
+          {
+            "x": 7670,
+            "y": 2700
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-30",
+        "label": "V7-30 · 图集预排",
+        "id": "q10alqqp"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 7020,
+            "y": 4230
+          },
+          {
+            "x": 7020,
+            "y": 8780
+          },
+          {
+            "x": 7670,
+            "y": 8780
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-31",
+        "label": "V7-31 · 图集预排",
+        "id": "6uujlmu3"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 7020,
+            "y": 5090
+          },
+          {
+            "x": 7670,
+            "y": 5090
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-32",
+        "label": "V7-32 · 图集预排",
+        "id": "7qe3lquj"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 7020,
+            "y": 6010
+          },
+          {
+            "x": 7670,
+            "y": 6010
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-33",
+        "label": "V7-33 · 图集预排",
+        "id": "5kakucgr"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 9000
+          },
+          {
+            "x": 4930,
+            "y": 9000
+          },
+          {
+            "x": 4930,
+            "y": 9160
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-34",
+        "label": "V7-34 · 图集预排",
+        "id": "amas8hrr"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 9000
+          },
+          {
+            "x": 5330,
+            "y": 9910
+          },
+          {
+            "x": 6870,
+            "y": 9910
+          },
+          {
+            "x": 6870,
+            "y": 10210
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-35",
+        "label": "V7-35 · 图集预排",
+        "id": "g7c0uzyc"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5330,
+            "y": 9910
+          },
+          {
+            "x": 5100,
+            "y": 9910
+          },
+          {
+            "x": 5100,
+            "y": 11460
+          },
+          {
+            "x": 4830,
+            "y": 11460
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-36",
+        "label": "V7-36 · 图集预排",
+        "id": "7o4r939m"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5100,
+            "y": 10260
+          },
+          {
+            "x": 4830,
+            "y": 10260
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-37",
+        "label": "V7-37 · 图集预排",
+        "id": "osbd28ow"
+      },
+      {
+        "sys": "power",
+        "pts": [
+          {
+            "x": 5100,
+            "y": 11310
+          },
+          {
+            "x": 4830,
+            "y": 11310
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-38",
+        "label": "V7-38 · 图集预排",
+        "id": "m8ls34pt"
+      },
+      {
+        "sys": "weak",
+        "pts": [
+          {
+            "x": 4700,
+            "y": 5295
+          },
+          {
+            "x": 4500,
+            "y": 5295
+          },
+          {
+            "x": 4500,
+            "y": 4820
+          },
+          {
+            "x": 1350,
+            "y": 4820
+          },
+          {
+            "x": 1350,
+            "y": 2670
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-41",
+        "label": "V7-41 · 图集预排",
+        "id": "r1c2ha0u"
+      },
+      {
+        "sys": "weak",
+        "pts": [
+          {
+            "x": 70,
+            "y": 11735
+          },
+          {
+            "x": 200,
+            "y": 11735
+          },
+          {
+            "x": 200,
+            "y": 10565
+          },
+          {
+            "x": 0,
+            "y": 10565
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-42",
+        "label": "V7-42 · 图集预排",
+        "id": "12jderby"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4615,
+            "y": 680
+          },
+          {
+            "x": 4880,
+            "y": 680
+          },
+          {
+            "x": 4880,
+            "y": 8440
+          },
+          {
+            "x": 3560,
+            "y": 8440
+          },
+          {
+            "x": 3560,
+            "y": 8020
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-43",
+        "label": "V7-43 · 图集预排",
+        "id": "myhmsjff"
+      },
+      {
+        "sys": "hot",
+        "pts": [
+          {
+            "x": 4210,
+            "y": 1720
+          },
+          {
+            "x": 5040,
+            "y": 1720
+          },
+          {
+            "x": 5040,
+            "y": 8580
+          },
+          {
+            "x": 3430,
+            "y": 8580
+          },
+          {
+            "x": 3430,
+            "y": 8020
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-44",
+        "label": "V7-44 · 图集预排",
+        "id": "0b1cd01p"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4880,
+            "y": 985
+          },
+          {
+            "x": 4010,
+            "y": 985
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-45",
+        "label": "V7-45 · 图集预排",
+        "id": "wt02wmyn"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4880,
+            "y": 1240
+          },
+          {
+            "x": 4520,
+            "y": 1240
+          },
+          {
+            "x": 4520,
+            "y": 1310
+          },
+          {
+            "x": 4010,
+            "y": 1310
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-46",
+        "label": "V7-46 · 图集预排",
+        "id": "0ha9hl3f"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4880,
+            "y": 1400
+          },
+          {
+            "x": 4200,
+            "y": 1400
+          },
+          {
+            "x": 4200,
+            "y": 1720
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-47",
+        "label": "V7-47 · 图集预排",
+        "id": "45c92wjl"
+      },
+      {
+        "sys": "hot",
+        "pts": [
+          {
+            "x": 4210,
+            "y": 1720
+          },
+          {
+            "x": 4400,
+            "y": 1720
+          },
+          {
+            "x": 4400,
+            "y": 1240
+          },
+          {
+            "x": 4010,
+            "y": 1240
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-48",
+        "label": "V7-48 · 图集预排",
+        "id": "7sngv3mq"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4880,
+            "y": 2300
+          },
+          {
+            "x": 3880,
+            "y": 2300
+          },
+          {
+            "x": 3880,
+            "y": 3545
+          },
+          {
+            "x": 2820,
+            "y": 3545
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-49",
+        "label": "V7-49 · 图集预排",
+        "id": "nk8inkvh"
+      },
+      {
+        "sys": "hot",
+        "pts": [
+          {
+            "x": 5040,
+            "y": 2380
+          },
+          {
+            "x": 3750,
+            "y": 2380
+          },
+          {
+            "x": 3750,
+            "y": 3745
+          },
+          {
+            "x": 2820,
+            "y": 3745
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-50",
+        "label": "V7-50 · 图集预排",
+        "id": "awbukkht"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4880,
+            "y": 3010
+          },
+          {
+            "x": 4010,
+            "y": 3010
+          },
+          {
+            "x": 4010,
+            "y": 3130
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-51",
+        "label": "V7-51 · 图集预排",
+        "id": "yu65kfvh"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 4010,
+            "y": 3130
+          },
+          {
+            "x": 4610,
+            "y": 3130
+          },
+          {
+            "x": 4610,
+            "y": 3060
+          },
+          {
+            "x": 7570,
+            "y": 3060
+          },
+          {
+            "x": 7570,
+            "y": 4340
+          }
+        ],
+        "via": "floor",
+        "circuit": "V7-52",
+        "label": "V7-52 · 图集预排",
+        "id": "4v3i8enp"
+      },
+      {
+        "sys": "drain",
+        "pts": [
+          {
+            "x": 7670,
+            "y": 4440
+          },
+          {
+            "x": 7350,
+            "y": 4440
+          },
+          {
+            "x": 7310,
+            "y": 4400
+          },
+          {
+            "x": 7310,
+            "y": 3220
+          },
+          {
+            "x": 7270,
+            "y": 3180
+          },
+          {
+            "x": 4310,
+            "y": 3180
+          },
+          {
+            "x": 4270,
+            "y": 3220
+          },
+          {
+            "x": 4270,
+            "y": 3259
+          }
+        ],
+        "via": "floor",
+        "circuit": "V7-53",
+        "size": "25 mm 套管 · 浓水",
+        "label": "RO 浓水套管 · 接至 L 地漏上方留空气间隙",
+        "id": "lec681bn"
+      },
+      {
+        "sys": "cold",
+        "pts": [
+          {
+            "x": 7570,
+            "y": 4340
+          },
+          {
+            "x": 7470,
+            "y": 4340
+          },
+          {
+            "x": 7470,
+            "y": 4770
+          }
+        ],
+        "via": "ceil",
+        "circuit": "V7-54",
+        "label": "V7-54 · 图集预排",
+        "id": "9ksdp4qp"
+      },
+      {
+        "pts": [
+          {
+            "x": 6160,
+            "y": 330
+          },
+          {
+            "x": 5710,
+            "y": 330
+          },
+          {
+            "x": 5710,
+            "y": 1650
+          },
+          {
+            "x": 4740,
+            "y": 2080
+          }
+        ],
+        "sys": "light",
+        "via": "ceil",
+        "label": "V4 · L1 玄关与厨房",
+        "circuit": "L1",
+        "id": "ncja0rp1"
+      },
+      {
+        "pts": [
+          {
+            "x": 5710,
+            "y": 330
+          },
+          {
+            "x": 7080,
+            "y": 650
+          }
+        ],
+        "sys": "light",
+        "via": "ceil",
+        "label": "V4 · L1 玄关与厨房 支线",
+        "circuit": "L1",
+        "id": "78mmnl4c"
+      },
+      {
+        "pts": [
+          {
+            "x": 6160,
+            "y": 330
+          },
+          {
+            "x": 6840,
+            "y": 330
+          },
+          {
+            "x": 6840,
+            "y": 2500
+          },
+          {
+            "x": 5970,
+            "y": 2500
+          },
+          {
+            "x": 5970,
+            "y": 4120
+          },
+          {
+            "x": 4310,
+            "y": 4120
+          },
+          {
+            "x": 5970,
+            "y": 4120
+          },
+          {
+            "x": 5970,
+            "y": 7200
+          },
+          {
+            "x": 7020,
+            "y": 7200
+          },
+          {
+            "x": 7020,
+            "y": 8800
+          },
+          {
+            "x": 5880,
+            "y": 8800
+          },
+          {
+            "x": 5880,
+            "y": 10520
+          }
+        ],
+        "sys": "light",
+        "via": "ceil",
+        "label": "V4 · L2 客餐厅与阳台",
+        "circuit": "L2",
+        "id": "hhtgjx7u"
+      },
+      {
+        "pts": [
+          {
+            "x": 6160,
+            "y": 330
+          },
+          {
+            "x": 5510,
+            "y": 330
+          },
+          {
+            "x": 5510,
+            "y": 2230
+          },
+          {
+            "x": 3930,
+            "y": 2230
+          },
+          {
+            "x": 3930,
+            "y": 4470
+          },
+          {
+            "x": 2320,
+            "y": 4470
+          },
+          {
+            "x": 1550,
+            "y": 3900
+          }
+        ],
+        "sys": "light",
+        "via": "ceil",
+        "label": "V4 · L3 家政、次卫、电竞房和 800 库",
+        "circuit": "L3",
+        "id": "q945l1zb"
+      },
+      {
+        "pts": [
+          {
+            "x": 6160,
+            "y": 330
+          },
+          {
+            "x": 6570,
+            "y": 330
+          },
+          {
+            "x": 6570,
+            "y": 2280
+          },
+          {
+            "x": 5400,
+            "y": 2280
+          },
+          {
+            "x": 5400,
+            "y": 4750
+          },
+          {
+            "x": 3210,
+            "y": 4750
+          },
+          {
+            "x": 3210,
+            "y": 7180
+          },
+          {
+            "x": 3880,
+            "y": 7180
+          },
+          {
+            "x": 3880,
+            "y": 9020
+          },
+          {
+            "x": 2390,
+            "y": 9020
+          },
+          {
+            "x": 2390,
+            "y": 10350
+          },
+          {
+            "x": 1000,
+            "y": 10350
+          }
+        ],
+        "sys": "light",
+        "via": "ceil",
+        "label": "V4 · L4 衣帽间与主卧套区",
+        "circuit": "L4",
+        "id": "566jh8g6"
+      }
+    ]
+  },
+  "look": {
+    "style": "real",
+    "palette": "midcentury",
+    "glow": true,
+    "labels": true,
+    "round": true
+  },
+  "voids": [],
+  "comments": [
+    {
+      "id": "6clcya3g",
+      "x": 4310,
+      "y": 8800,
+      "author": "识图待确认",
+      "text": "电视墙南端按 V7 内开隐藏门试排。门宽、铰侧及与外盆右墙、镜后透光带的关系待量，先不据此做门套。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "96inuaw4",
+      "x": 3940,
+      "y": 11380,
+      "author": "识图待确认",
+      "text": "主卫三个原圆点均为地漏。新马桶坑距暂估 305 mm。排水支管、地面构造及渗漏复验未闭合，外盆排水走法未定。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "0t47y7pm",
+      "x": 6020,
+      "y": 9640,
+      "author": "识图待确认",
+      "text": "地台全铺抬高 120 mm，南窗原窗台 160 mm。临窗防护和净高须现场复核。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "3623n1ht",
+      "x": 2730,
+      "y": 3470,
+      "author": "识图待确认",
+      "text": "电竞房东侧按业主确认保留梁下敞开，房门单独建模。次卫隔墙与门套按新建图试排，先现场复核边界。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "4apqf471",
+      "x": 4060,
+      "y": 5200,
+      "author": "识图待确认",
+      "text": "800 库以柜板围合，北口为柜门。白模只确认下方短段承重，薄板仅表达柜体边界。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "ok28eqxf",
+      "x": 3440,
+      "y": 1940,
+      "author": "识图待确认",
+      "text": "次卫西窗下端 Y1920 与相邻厨房南墙内面 Y1950 各有独立基准，差 30 mm，不合并刻度。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "tza1pvj3",
+      "x": 4215,
+      "y": 855,
+      "author": "识图待确认",
+      "text": "墙厚、窗高和设备进深取原图或既有白模。承重属性只作保护性显示，拆改须查结构图。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    },
+    {
+      "id": "em6fa96a",
+      "x": 5860,
+      "y": 2810,
+      "author": "识图待确认",
+      "text": "主灯及灯槽按米家 V4，吊顶和风口结合原天花图估位。图内管线为协调示意，切勿据模型自动排布开槽。",
+      "time": 1798125217419,
+      "resolved": false,
+      "replies": []
+    }
+  ]
+}
