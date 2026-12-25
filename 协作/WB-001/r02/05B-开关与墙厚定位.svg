@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="940" viewBox="0 0 1600 940">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="104" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="42" y="46" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="start">05B-开关与墙厚定位</text>
+<text x="42" y="82" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#d8e5e1" text-anchor="start">R03｜S06/S04 锚点 Y4110 与墙 4110–4230、操作面待核</text>
+<rect x="36" y="128" width="980" height="740" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">A｜S06 / S04 与南端墙 wby6jbtb 关系（俯视）</text>
+<rect x="172.4" y="317.6" width="348.4" height="62.39999999999998" rx="0" fill="#e5e9e6" stroke="#18312f" stroke-width="2.5" />
+<text x="80" y="178" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#18312f" text-anchor="start">wby6jbtb：中线 Y4170，厚 120（北面 4110 / 南面 4230）</text>
+<line x1="172.4" y1="348.8" x2="520.8" y2="348.8" stroke="#5f6f6b" stroke-width="1.6" stroke-dasharray="7 5"/>
+<circle cx="234.8" cy="317.6" r="12" fill="#16766f" stroke="#ffffff" stroke-width="2" />
+<line x1="246.8" y1="309.6" x2="560" y2="300" stroke="#16766f" stroke-width="1.4"/>
+<text x="570" y="305" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="start">S06 (X4190,Y4110,H1300)｜左键 15 / 右键 16</text>
+<circle cx="297.20000000000005" cy="317.6" r="12" fill="#b36a13" stroke="#ffffff" stroke-width="2" />
+<line x1="309.20000000000005" y1="309.6" x2="560" y2="340" stroke="#b36a13" stroke-width="1.4"/>
+<text x="570" y="345" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b36a13" text-anchor="start">S04 (X4310,Y4110,H1300)｜10 / 11 / 12</text>
+<line x1="234.8" y1="270.8" x2="297.20000000000005" y2="270.8" stroke="#18312f" stroke-width="1.6"/>
+<line x1="229.8" y1="265.8" x2="239.8" y2="275.8" stroke="#18312f" stroke-width="1.6"/>
+<line x1="292.20000000000005" y1="265.8" x2="302.20000000000005" y2="275.8" stroke="#18312f" stroke-width="1.6"/>
+<text x="266.0" y="258.8" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="600" fill="#18312f" text-anchor="middle">中心距 120</text>
+<line x1="146.4" y1="317.6" x2="146.4" y2="380.0" stroke="#5f6f6b" stroke-width="1.6"/>
+<line x1="141.4" y1="312.6" x2="151.4" y2="322.6" stroke="#5f6f6b" stroke-width="1.6"/>
+<line x1="141.4" y1="375.0" x2="151.4" y2="385.0" stroke="#5f6f6b" stroke-width="1.6"/>
+<text x="146.4" y="352.8" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#5f6f6b" text-anchor="middle">厚 120</text>
+<text x="80" y="225" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">86 底盒名义边距 34（未含面板边框）</text>
+<circle cx="266.0" cy="499.6" r="12" fill="#246b9a" stroke="#ffffff" stroke-width="2" />
+<line x1="266.0" y1="483.6" x2="266.0" y2="380.0" stroke="#246b9a" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="288.0" y="504.6" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#246b9a" text-anchor="start">操作站位（面向北，左 S06 / 右 S04）</text>
+<text x="80" y="620" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b7463c" text-anchor="start">墙南面 4230；模型符号锚点 4110（北面）</text>
+<text x="80" y="655" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b7463c" text-anchor="start">须查明锚点与可按压面，禁止直接把开关向南移 120</text>
+<rect x="1040" y="128" width="524" height="740" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="1062" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">B｜坐标换算与结论</text>
+<text x="1066" y="190" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">灯位点表：V4 局部原点 O=(2820,2350) mm。</text>
+<text x="1066" y="218" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">换算：全屋 X=2820+100·X_cm，</text>
+<text x="1066" y="246" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      全屋 Y=2350+100·Y_cm。</text>
+<text x="1066" y="274" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="1066" y="302" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">开关横向基准另计：V4 第11/22页“离左边</text>
+<text x="1066" y="330" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">12、24 cm”指端面左缘 X4070 + 120/240，</text>
+<text x="1066" y="358" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">即 S06 (4190,4110,H1300)、</text>
+<text x="1066" y="386" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">S04 (4310,4110,H1300)，中心距 120。</text>
+<text x="1066" y="414" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="1066" y="442" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">控制关系：S06.1 左键控 15a/15b/15c，</text>
+<text x="1066" y="470" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">S06.2 右键控 16；S04 控 10/11/12。</text>
+<text x="1066" y="498" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">分盒分路，与模型 links 一致。</text>
+<text x="1066" y="526" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="1066" y="554" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">模型墙 wby6jbtb 中线 4170、厚 120，</text>
+<text x="1066" y="582" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">北面 4110 与开关符号锚点重合；</text>
+<text x="1066" y="610" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">可按压面与底盒定位须现场与面板样板核。</text>
+<text x="1066" y="638" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="1066" y="666" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">本图不改开关，不向南移 120。</text>
+<line x1="42" y1="896" x2="1558" y2="896" stroke="#cbd4d0" stroke-width="1"/>
+<text x="42" y="924" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#5f6f6b" text-anchor="start">WB-001-R02｜基线 165eb7b｜复审起点 92186378｜仅核对协调，不用于施工放样、断管或设备下单</text>
+</svg>
