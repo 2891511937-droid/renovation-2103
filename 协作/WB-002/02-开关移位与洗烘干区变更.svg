@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#176B63"/>
+</marker>
+</defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="900" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="58" font-size="18" fill="#176B63" font-weight="700" text-anchor="start">WB-002  /  万科金色梦想2103</text>
+<text x="48" y="105" font-size="34" fill="#24312F" font-weight="700" text-anchor="start">开关移位与洗烘／干区变更</text>
+<text x="48" y="139" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">只移动指定面板；取消项同步清理控制与场景</text>
+<rect x="1240" y="37" width="110" height="38" rx="19" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1254" y="62" font-size="17" fill="#176B63" font-weight="700" text-anchor="start">02</text>
+<line x1="48" y1="162" x2="1352" y2="162" stroke="#C8CEC8" stroke-width="1.5"/>
+<rect x="48" y="175" width="168" height="38" rx="19" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="62" y="200" font-size="17" fill="#176B63" font-weight="700" text-anchor="start">A  开关移位</text>
+<rect x="50" y="230" width="610" height="252" rx="16" fill="#FFFFFF" stroke="#35647C" stroke-width="1.5" data-object="S05"/>
+<rect x="50" y="230" width="7" height="252" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="74" y="267" font-size="23" fill="#35647C" font-weight="700" text-anchor="start">S05 阳台双键</text>
+<text x="74" y="302" font-size="18" fill="#24312F" font-weight="400" text-anchor="start">旧：沙发旁 (7670,8800,H1300)</text>
+<text x="74" y="333" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">新：阳台左侧墙，X4830定位线</text>
+<text x="74" y="364" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">Y9750仅入口侧预排；H=地台完成面+1300</text>
+<text x="74" y="395" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">13顶灯 / 14踏步带控制不变</text>
+<line x1="105" y1="510" x2="600" y2="510" stroke="#35647C" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="105" y="548" font-size="17" fill="#64716C" font-weight="400" text-anchor="start">旧盒封端/接线可检修；新盒避帘、门扇与单椅</text>
+<rect x="740" y="230" width="610" height="252" rx="16" fill="#FFFFFF" stroke="#35647C" stroke-width="1.5" data-object="S13"/>
+<rect x="740" y="230" width="7" height="252" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="764" y="267" font-size="23" fill="#35647C" font-weight="700" text-anchor="start">S13 800库单键</text>
+<text x="764" y="302" font-size="18" fill="#24312F" font-weight="400" text-anchor="start">旧：库内左固定柜板 (3800,5210)</text>
+<text x="764" y="333" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">新：洞洞板所在固定、可检修一侧</text>
+<text x="764" y="364" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">仍控21库灯；A4门磁逻辑不变</text>
+<text x="764" y="395" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">现有资料无该板坐标，不填写模拟X/Y</text>
+<line x1="790" y1="510" x2="1290" y2="510" stroke="#35647C" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="790" y="548" font-size="17" fill="#64716C" font-weight="400" text-anchor="start">光猫 / 路由器 / 中枢继续独立常电</text>
+<line x1="48" y1="582" x2="1352" y2="582" stroke="#C8CEC8" stroke-width="1.2"/>
+<rect x="48" y="598" width="288" height="38" rx="19" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="62" y="623" font-size="17" fill="#176B63" font-weight="700" text-anchor="start">B  洗烘与次卫干区取消项</text>
+<circle cx="82" cy="700" r="28" fill="#F3E1DE" stroke="#A34B43" stroke-width="2.5" data-object="15c"/>
+<line x1="70" y1="700" x2="94" y2="700" stroke="#A34B43" stroke-width="2"/>
+<line x1="82" y1="688" x2="82" y2="712" stroke="#A34B43" stroke-width="2"/>
+<line x1="64" y1="682" x2="100" y2="718" stroke="#A34B43" stroke-width="3"/>
+<line x1="100" y1="682" x2="64" y2="718" stroke="#A34B43" stroke-width="3"/>
+<text x="125" y="698" font-size="21" fill="#A34B43" font-weight="700" text-anchor="start">15c 洗烘灯</text>
+<text x="125" y="725" font-size="16" fill="#64716C" font-weight="400" text-anchor="start">取消；15a/15b仍由S06.1控制</text>
+<circle cx="492" cy="700" r="28" fill="#F3E1DE" stroke="#A34B43" stroke-width="2.5" data-object="17"/>
+<line x1="480" y1="700" x2="504" y2="700" stroke="#A34B43" stroke-width="2"/>
+<line x1="492" y1="688" x2="492" y2="712" stroke="#A34B43" stroke-width="2"/>
+<line x1="474" y1="682" x2="510" y2="718" stroke="#A34B43" stroke-width="3"/>
+<line x1="510" y1="682" x2="474" y2="718" stroke="#A34B43" stroke-width="3"/>
+<text x="535" y="698" font-size="21" fill="#A34B43" font-weight="700" text-anchor="start">17 柜下夜灯</text>
+<text x="535" y="725" font-size="16" fill="#64716C" font-weight="400" text-anchor="start">灯带、D17、S07.2全部取消</text>
+<rect x="920" y="620" width="430" height="175" rx="16" fill="#F3E1DE" stroke="#A34B43" stroke-width="1.5" data-object="A3->17"/>
+<rect x="920" y="620" width="7" height="175" rx="3" fill="#A34B43" stroke="#A34B43" stroke-width="0"/>
+<text x="944" y="657" font-size="23" fill="#A34B43" font-weight="700" text-anchor="start">A3 夜间联动</text>
+<text x="944" y="692" font-size="18" fill="#24312F" font-weight="400" text-anchor="start">删除 A3 → 17 的点灯动作</text>
+<text x="944" y="723" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">不擅自改控15 / 16 / 18b</text>
+<text x="944" y="754" font-size="18" fill="#64716C" font-weight="400" text-anchor="start">S06.2与16盆上灯保持不变</text>
+<line x1="48" y1="842" x2="1352" y2="842" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="875" font-size="16" fill="#64716C" font-weight="400" text-anchor="start">变更示意，非施工放线图；原V4/V7和模型未修改。</text>
+</svg>
