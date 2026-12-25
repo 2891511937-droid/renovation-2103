@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1080" viewBox="0 0 1600 1080">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1080" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="104" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="42" y="46" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="start">02-餐厅侧视角定位</text>
+<text x="42" y="82" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#d8e5e1" text-anchor="start">R03｜保留原视角并加定位编号，补正交立面次序</text>
+<rect x="36" y="128" width="960" height="860" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">A｜V3 餐厅侧原始近景（仓库相对链接原件）</text>
+<image x="56" y="180" width="760" height="686" preserveAspectRatio="xMidYMid meet" href="../../../分区近看/01-餐厅看封板.png"/>
+<circle cx="243" cy="435" r="20" fill="#79513a" stroke="#ffffff" stroke-width="2" />
+<text x="243" y="441" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">①</text>
+<circle cx="328" cy="520" r="20" fill="#b36a13" stroke="#ffffff" stroke-width="2" />
+<text x="328" y="526" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">②</text>
+<circle cx="438" cy="401" r="20" fill="#246b9a" stroke="#ffffff" stroke-width="2" />
+<text x="438" y="407" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">③</text>
+<text x="56" y="895" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#18312f" text-anchor="start">① 洗烘胡桃木封板　② 中柜检修侧　③ 冰箱正面</text>
+<text x="56" y="922" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">原件：分区近看/01-餐厅看封板.png｜站位 X6650 Y4320｜目标 X4470 Y3510</text>
+<text x="56" y="948" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">透视图不用于量尺；右侧另给正交立面表达左→右次序。</text>
+<rect x="1020" y="128" width="544" height="860" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="1042" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">B｜餐厅向西正交立面（示意）</text>
+<rect x="1050" y="240" width="480" height="520" rx="0" fill="#f7f9f7" stroke="#79513a" stroke-width="2" />
+<rect x="1050" y="240" width="280" height="520" rx="0" fill="#e8dcc9" stroke="#79513a" stroke-width="2" />
+<text x="1190" y="220" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#79513a" text-anchor="middle">洗烘背板 700</text>
+<text x="1190" y="500" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#79513a" text-anchor="middle">① 胡桃木封板</text>
+<rect x="1330" y="240" width="104" height="520" rx="0" fill="#dfd7c9" stroke="#b36a13" stroke-width="2" />
+<text x="1382" y="220" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b36a13" text-anchor="middle">中柜 260</text>
+<text x="1382" y="500" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b36a13" text-anchor="middle">② 检修</text>
+<rect x="1434" y="240" width="96" height="520" rx="0" fill="#eef0ef" stroke="#246b9a" stroke-width="2" />
+<text x="1482" y="220" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="middle">冰箱 800</text>
+<text x="1482" y="500" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="middle">③ 正面</text>
+<text x="1050" y="800" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">观察者由东向西：画面左→右为</text>
+<text x="1050" y="828" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">洗烘背板、中柜、冰箱。</text>
+<text x="1050" y="856" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">封板仅覆盖洗烘段（700），</text>
+<text x="1050" y="884" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">不得延伸封死中柜检修。</text>
+<line x1="42" y1="1036" x2="1558" y2="1036" stroke="#cbd4d0" stroke-width="1"/>
+<text x="42" y="1064" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#5f6f6b" text-anchor="start">WB-001-R02｜基线 165eb7b｜复审起点 92186378｜仅核对协调，不用于施工放样、断管或设备下单</text>
+</svg>
