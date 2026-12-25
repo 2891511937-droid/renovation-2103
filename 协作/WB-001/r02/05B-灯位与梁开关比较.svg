@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1260" viewBox="0 0 1600 1260">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L12,6 L0,12 z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1260" rx="0" fill="#f5f3ee" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="104" rx="0" fill="#18312f" stroke="none" stroke-width="1" />
+<text x="42" y="46" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="start">05B-灯位与梁开关比较</text>
+<text x="42" y="82" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="400" fill="#d8e5e1" text-anchor="start">R03｜梁与灯位叠画、零移位优先与取消 15c 对照</text>
+<rect x="36" y="128" width="1528" height="570" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="164" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">A｜灯位、梁投影与零移位优先方案（不修改实际灯位）</text>
+<line x1="140.0" y1="240" x2="140.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="140.0" y="232" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="middle">X3000</text>
+<line x1="240.0" y1="240" x2="240.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="240.0" y="232" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="middle">X3500</text>
+<line x1="340.0" y1="240" x2="340.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="340.0" y="232" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="middle">X4000</text>
+<line x1="440.0" y1="240" x2="440.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="440.0" y="232" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="middle">X4500</text>
+<line x1="540.0" y1="240" x2="540.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="540.0" y="232" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="middle">X5000</text>
+<line x1="640.0" y1="240" x2="640.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="640.0" y="232" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="middle">X5500</text>
+<line x1="90" y1="290.0" x2="640.0" y2="290.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="82" y="294.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="end">Y3500</text>
+<line x1="90" y1="340.0" x2="640.0" y2="340.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="82" y="344.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="end">Y3750</text>
+<line x1="90" y1="390.0" x2="640.0" y2="390.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="82" y="394.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="end">Y4000</text>
+<line x1="90" y1="440.0" x2="640.0" y2="440.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="82" y="444.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="end">Y4250</text>
+<line x1="90" y1="490.0" x2="640.0" y2="490.0" stroke="#e7ece9" stroke-width="1"/>
+<text x="82" y="494.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="400" fill="#5f6f6b" text-anchor="end">Y4500</text>
+<rect x="80.0" y="352.0" width="319.0" height="40.0" rx="0" fill="#f3e5e5" stroke="#b7463c" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="105" y="590" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b7463c" text-anchor="start">梁 Y3910 宽 200 → 北缘 Y3810；15a/16 中心 Y3735 距梁边 75</text>
+<rect x="354.0" y="272.0" width="130.0" height="140.0" rx="0" fill="#e8eeee" stroke="#16766f" stroke-width="2" />
+<text x="419.0" y="347.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="middle">洗烘 700×650</text>
+<rect x="368.0" y="220.0" width="120.0" height="52.0" rx="0" fill="#dfd7c9" stroke="#79513a" stroke-width="2" />
+<text x="428.0" y="251.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="middle">中柜 260</text>
+<rect x="484.0" y="272.0" width="4.0" height="140.0" rx="0" fill="#79513a" stroke="#79513a" stroke-width="2" />
+<rect x="104.0" y="262.0" width="100.0" height="150.0" rx="0" fill="#e5eef2" stroke="#246b9a" stroke-width="2" />
+<text x="154.0" y="342.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="600" fill="#18312f" text-anchor="middle">次卫盆</text>
+<circle cx="268.0" cy="337.0" r="10" fill="#16766f" stroke="#ffffff" stroke-width="2" />
+<text x="282.0" y="311.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="start">15a (3640,3735)</text>
+<circle cx="268.0" cy="494.0" r="10" fill="#16766f" stroke="#ffffff" stroke-width="2" />
+<text x="282.0" y="484.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#16766f" text-anchor="start">15b (3640,4520)</text>
+<circle cx="562.0" cy="286.0" r="10" fill="#b7463c" stroke="#ffffff" stroke-width="2" />
+<text x="576.0" y="276.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#b7463c" text-anchor="start">15c (5110,3480)</text>
+<circle cx="176.0" cy="337.0" r="10" fill="#246b9a" stroke="#ffffff" stroke-width="2" />
+<text x="162.0" y="311.0" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#246b9a" text-anchor="end">16 (3180,3735)</text>
+<text x="100" y="620" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">V4 局部原点 O=(2820,2350) mm；局部 X 右=全房东，局部 Y 下=全屋南；全屋=(2820+100·X_cm, 2350+100·Y_cm)</text>
+<text x="100" y="650" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6f6b" text-anchor="start">例：15a (82,138.5) cm → (3640,3735) mm；15c (229,113) cm → (5110,3480) mm。</text>
+<rect x="36" y="720" width="760" height="490" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="58" y="756" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">B｜零移位优先评估（仅功能复核）</text>
+<text x="62" y="778" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">15a：保持 (3640,3735)，兼顾西侧操作面；</text>
+<text x="62" y="805" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      距梁北缘仅 75，核灯体/开孔/吊顶。</text>
+<text x="62" y="832" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">15b：保持 (3640,4520)，维持过道照明。</text>
+<text x="62" y="859" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">16：保持 (3180,3735)，维持次卫盆上；</text>
+<text x="62" y="886" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      同距梁北缘 75，核眩光与镜面反射。</text>
+<text x="62" y="913" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">15c：保持 (5110,3480)，重新评估为餐厅侧</text>
+<text x="62" y="940" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      中柜检修及过渡补光；核与餐桌灯/过渡灯</text>
+<text x="62" y="967" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      是否重复、S06 联控与眩光。</text>
+<text x="62" y="994" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="62" y="1021" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">无配光数据，不填照度结论；不在模型实际删灯</text>
+<text x="62" y="1048" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">或把 15c 镜像移到 15a 旁。</text>
+<rect x="820" y="720" width="744" height="490" rx="12" fill="#ffffff" stroke="#cbd4d0" stroke-width="1" />
+<text x="842" y="756" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700" fill="#18312f" text-anchor="start">C｜仅作对照：取消 15c 的影响</text>
+<text x="846" y="778" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">暗区：餐厅侧中柜检修面与过渡区可能变暗，</text>
+<text x="846" y="806" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      需现场试灯确认，不能凭推算下结论。</text>
+<text x="846" y="834" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">成本：省 1 只筒灯及对应 L3 分支开孔/接线，</text>
+<text x="846" y="862" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      但若需补灯则重新产生费用。</text>
+<text x="846" y="890" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">控制：S06.1 由三灯同控变为两灯同控；</text>
+<text x="846" y="918" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">      与 S06 左键控 15、右键控 16 关系不变。</text>
+<text x="846" y="946" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">
+</text>
+<text x="846" y="974" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">本对照只为 Codex/屋主决策，不是执行方案；</text>
+<text x="846" y="1002" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="400" fill="#18312f" text-anchor="start">若取消或移灯须另行批准并出修订单。</text>
+<rect x="846" y="1080" width="692" height="100" rx="8" fill="#fff3ed" stroke="none" stroke-width="0" />
+<text x="862" y="1112" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#b7463c" text-anchor="start">05B 不填照度数值；15c 功能归属由 Codex 审核、屋主最终确认。</text>
+<line x1="42" y1="1216" x2="1558" y2="1216" stroke="#cbd4d0" stroke-width="1"/>
+<text x="42" y="1244" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="400" fill="#5f6f6b" text-anchor="start">WB-001-R02｜基线 165eb7b｜复审起点 92186378｜仅核对协调，不用于施工放样、断管或设备下单</text>
+</svg>
