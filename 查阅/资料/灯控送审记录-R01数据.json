@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "project": "万科金色梦想2103",
+    "task": "WB-002-R01",
+    "title": "灯光与开关专项返修核对材料",
+    "base_branch": "workbuddy/2103-wb002-lighting",
+    "base_commit": "09ccc5728e18aef90b62fa18641456c491c282c5",
+    "review_branch": "codex/2103-wb002-lighting-review",
+    "review_commit": "38559d466b398b60629c59d09b9854a262bc9f71",
+    "branch": "workbuddy/2103-wb002-lighting-r01",
+    "status": "待Codex复核；仅返修核对材料，未改正式V4、V7和三维模型",
+    "units": "mm",
+    "date": "2026-12-28"
+  },
+  "geometry": {
+    "coordinate_system": "V3全屋坐标，X向右、Y向下、Z向上；均为模型参数或推算值，不是现场实测",
+    "counter": {
+      "name": "西墙 · 8349a 台中盆 830 × 490",
+      "center_x": 4360,
+      "center_y": 1275,
+      "width": 1350,
+      "depth": 700,
+      "height": 900,
+      "rotation": 270,
+      "sink_at": 525,
+      "sink_width": 830,
+      "sink_depth": 490,
+      "source": "源文件/furnishings.py 第41–42行；kit.sink.at为盆中心距台面局部左端"
+    },
+    "basin": {
+      "center_x": 4360,
+      "center_y": 1425,
+      "min_x": 4115,
+      "max_x": 4605,
+      "min_y": 1010,
+      "max_y": 1840,
+      "derivation": "rot=270时局部长度方向沿-Y；盆中心Y=1275+(1350/2-525)=1425；X=台面中心4360",
+      "status": "V3参数推算，盆实际中心与完成面尺寸待复尺"
+    },
+    "pendant30": {
+      "x": 4560,
+      "y": 1150,
+      "diameter": null,
+      "bottom_height": null,
+      "basis": "04a与04b的Y坐标中点，不是盆中心",
+      "status": "吊点、外径、灯罩下缘、重量和基层均待确认"
+    },
+    "faucet": {
+      "x": null,
+      "y": null,
+      "height": null,
+      "projection": null,
+      "status": "现有资料无可靠龙头中心和外形尺寸；图中仅示靠背墙侧，位置与操作包络待选样"
+    },
+    "downlights": [
+      {"id": "04a", "x": 4560, "y": 750, "control": "S02.2"},
+      {"id": "04b", "x": 4560, "y": 1550, "control": "S02.2"}
+    ],
+    "relations": {
+      "pendant_to_basin_dx": 200,
+      "pendant_to_basin_dy": -275,
+      "pendant_to_04a_dy": 400,
+      "pendant_to_04b_dy": -400,
+      "downlights_y_spacing": 800,
+      "basin_to_04b_dy": 125,
+      "ceiling_height": 2330,
+      "ceiling_status": "V4厨房净高暂取值，非实测",
+      "operation_zone": "台前站立、弯腰和龙头操作范围待现场试站；不填写模拟净宽"
+    }
+  },
+  "controls": [
+    {"id": "S02.1", "kind": "switch", "targets": ["30"], "state": "改组", "drawing": "01-水槽吊灯俯视核对.svg", "visible": ["S02.1", "30"]},
+    {"id": "S02.2", "kind": "switch", "targets": ["03a", "03b", "04a", "04b"], "state": "合并", "drawing": "01-水槽吊灯俯视核对.svg", "visible": ["S02.2", "03+04"]},
+    {"id": "S02.3", "kind": "switch", "targets": ["05a", "05b", "31"], "state": "岛台上下同键待确认", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S02.3", "05+31"]},
+    {"id": "S03.1", "kind": "switch", "targets": ["07"], "state": "主控", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S03.1", "07"]},
+    {"id": "S03.2", "kind": "switch", "targets": [], "state": "留空", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S03.2", "留空"]},
+    {"id": "S03.3", "kind": "switch", "targets": ["28"], "state": "保留", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S03.3", "28"]},
+    {"id": "S03.4", "kind": "wireless", "targets": ["10"], "state": "保留", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S03.4", "10"]},
+    {"id": "S04.1", "kind": "switch", "targets": ["10"], "state": "保留", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S04.1", "10"]},
+    {"id": "S04.2", "kind": "switch", "targets": ["11"], "state": "保留", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S04.2", "11"]},
+    {"id": "S04.3", "kind": "switch", "targets": ["12"], "state": "保留", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S04.3", "12"]},
+    {"id": "S04.4", "kind": "wireless", "targets": ["07"], "state": "拟增副控，断外网/停网关/状态同步待测", "drawing": "04-厨餐客开关新旧对比平面.svg", "visible": ["S04.4", "07"]},
+    {"id": "S05.1", "kind": "switch", "targets": ["13"], "state": "保留，面板移位", "drawing": "05-阳台与800库开关移位详图.svg", "visible": ["S05.1", "13"]},
+    {"id": "S05.2", "kind": "switch", "targets": ["14"], "state": "保留，面板移位", "drawing": "05-阳台与800库开关移位详图.svg", "visible": ["S05.2", "14"]},
+    {"id": "S06.1", "kind": "switch", "targets": ["15a", "15b"], "state": "保留剩余灯", "drawing": "07-取消灯具后的照明覆盖核对.svg", "visible": ["S06.1", "15a/15b"]},
+    {"id": "S06.2", "kind": "switch", "targets": ["16"], "state": "保留", "drawing": "07-取消灯具后的照明覆盖核对.svg", "visible": ["S06.2", "16"]},
+    {"id": "S07.1", "kind": "switch", "targets": ["18b"], "state": "保留厕位灯", "drawing": "06-12个智能场景差异核对.svg", "visible": ["S07", "18b"]},
+    {"id": "S12.1", "kind": "switch", "targets": ["26a"], "state": "保留厕位灯", "drawing": "06-12个智能场景差异核对.svg", "visible": ["S12", "26a"]},
+    {"id": "S12.2", "kind": "switch", "targets": ["25"], "state": "保留", "drawing": "06-12个智能场景差异核对.svg", "visible": ["25", "到盆前"]},
+    {"id": "S13.1", "kind": "switch", "targets": ["21"], "state": "保留，目标固定面待确认", "drawing": "05-阳台与800库开关移位详图.svg", "visible": ["S13.1", "21"]},
+    {"id": "Q20", "kind": "j3_output", "targets": ["20a", "20b", "20c", "20d"], "state": "独立输出", "drawing": "08-J3控制输入与四路独立输出.svg", "visible": ["Q20", "20a–20d"]},
+    {"id": "Q22", "kind": "j3_output", "targets": ["22"], "state": "独立输出", "drawing": "08-J3控制输入与四路独立输出.svg", "visible": ["Q22", "22"]},
+    {"id": "Q24", "kind": "j3_output", "targets": ["24a", "24b"], "state": "独立输出", "drawing": "08-J3控制输入与四路独立输出.svg", "visible": ["Q24", "24a/24b"]},
+    {"id": "Q29", "kind": "j3_output", "targets": ["29a", "29b"], "state": "独立输出", "drawing": "08-J3控制输入与四路独立输出.svg", "visible": ["Q29", "29a/29b"]},
+    {"id": "BH02", "kind": "device", "targets": ["BH02"], "state": "次卫浴霸原厂控制与独立供电，选型待确认", "drawing": "06-12个智能场景差异核对.svg", "visible": ["BH02", "原厂控制"]},
+    {"id": "BH01", "kind": "device", "targets": ["BH01"], "state": "主卫浴霸原厂控制与独立供电，选型待确认", "drawing": "06-12个智能场景差异核对.svg", "visible": ["BH01", "原厂控制"]},
+    {"id": "32", "kind": "reserve", "targets": [], "state": "只留灯线，控制待确认，不进J3和场景", "drawing": "08-J3控制输入与四路独立输出.svg", "visible": ["32", "不进J3"]},
+    {"id": "08", "kind": "canceled", "targets": [], "state": "取消", "drawing": "07-取消灯具后的照明覆盖核对.svg", "visible": ["08", "取消"]},
+    {"id": "15c", "kind": "canceled", "targets": [], "state": "取消", "drawing": "07-取消灯具后的照明覆盖核对.svg", "visible": ["15c", "取消"]},
+    {"id": "17", "kind": "canceled", "targets": [], "state": "取消", "drawing": "07-取消灯具后的照明覆盖核对.svg", "visible": ["17", "取消"]},
+    {"id": "18a", "kind": "canceled", "targets": [], "state": "取消", "drawing": "06-12个智能场景差异核对.svg", "visible": ["18a", "取消"]},
+    {"id": "26b", "kind": "canceled", "targets": [], "state": "取消", "drawing": "06-12个智能场景差异核对.svg", "visible": ["26b", "取消"]}
+  ],
+  "switches": [
+    {"id": "S02", "old_xy": [4720, 2075], "new_xy": [4720, 2075], "height": 1300, "old_keys": "03/04/05", "new_keys": "30/(03+04)/(05+31)", "position": "厨房入口固定端，位置未变", "status": "岛台上下同键为待确认解释"},
+    {"id": "S03", "old_xy": [7670, 2500], "new_xy": [7670, 2500], "height": 1300, "old_keys": "07/08/28/10", "new_keys": "07/留空/28/10", "position": "餐厅东墙，Y=厨房南分界2200+300；不是厨房内部面板", "status": "厨房内部是否另设控制点待确认"},
+    {"id": "S04", "old_xy": [4310, 4110], "new_xy": [4310, 4110], "height": 1300, "old_keys": "10/11/12", "new_keys": "10/11/12/07", "position": "洗烘柜南端靠客厅，位置未变，三键拟升四键", "status": "断外网、停网关、状态同步和样品兼容性待测"},
+    {"id": "S05", "old_xy": [7670, 8800], "new_xy": [4830, 9750], "old_height_datum": "客厅完成面", "old_height": 1300, "new_height_datum": "阳台地台完成面", "new_height": 1300, "living_floor_height": 1420, "position": "由客厅沙发旁移至阳台左侧墙，Y9750为预排", "status": "可安装墙段、帘堆、底盒与门扇避让待现场确认"},
+    {"id": "S13", "old_xy": [3800, 5210], "new_xy": null, "old_height": 1150, "new_height": null, "position": "原库内左固定柜板；目标为洞洞板所在固定可检修面", "status": "洞洞板固定面、目标坐标与高度均待确认，不沿用假坐标"}
+  ],
+  "balcony": {
+    "living_floor": 0,
+    "platform_height": 120,
+    "step_front_y": 9545,
+    "curtain_track_y": 9160,
+    "new_s05_y": 9750,
+    "e19b_y": 10260,
+    "e19b_center_above_platform": 350,
+    "e19b_center_above_living": 470,
+    "new_to_e19b_dy": 510,
+    "new_to_step_dy": 205,
+    "new_to_curtain_track_dy": 590,
+    "curtain_note": "Y9160为内帘轨道协调线，帘堆实际投影与可安装墙段待现场复核"
+  },
+  "scenes": [
+    {"id": "01", "name": "迎光", "trigger": "A1开门+A2天暗/有人", "old_on": ["01", "02"], "old_off": [], "new_on": ["01", "02"], "new_off": [], "delayed_off": {}, "remind": [], "optional": [], "pending": [], "condition": "先01后02；仅自动灯90秒无人可关；开门不判离家"},
+    {"id": "02", "name": "回家", "trigger": "单击S01左上", "old_on": ["01", "08", "10"], "old_off": [], "new_on": ["01", "10"], "new_off": [], "delayed_off": {}, "remind": [], "optional": [], "pending": [], "condition": "观影中或状态未知只开01；家人手动设置优先"},
+    {"id": "03", "name": "备餐", "trigger": "米家备餐或厨房分键", "old_on": ["03", "04", "06"], "old_off": [], "new_on": ["03", "04", "06"], "new_off": [], "delayed_off": {}, "remind": [], "optional": ["30", "05", "31"], "pending": ["30是否加入备餐自动开"], "condition": "03+04同键；30与05+31仅按需；不启动灶具"},
+    {"id": "04", "name": "就餐", "trigger": "米家就餐或S03手动", "old_on": ["07"], "old_off": ["08"], "new_on": ["07"], "new_off": [], "delayed_off": {}, "remind": [], "optional": ["28"], "pending": [], "condition": "明确开07；28按需；厨房03–06保持原状态"},
+    {"id": "05", "name": "客厅观影", "trigger": "F01或米家观影", "old_on": ["28"], "old_off": ["10", "11", "12"], "new_on": ["28"], "new_off": ["10", "11", "12"], "delayed_off": {}, "remind": [], "optional": ["M4合帘"], "pending": [], "condition": "反光时关28；M5与电视供电不动"},
+    {"id": "06", "name": "游戏", "trigger": "米家游戏或选配F03", "old_on": [], "old_off": ["19"], "new_on": [], "new_off": ["19"], "delayed_off": {}, "remind": [], "optional": [], "pending": [], "condition": "先手动开桌灯再关19；主机和电视插座不断电"},
+    {"id": "07", "name": "库内检修", "trigger": "A4门磁或S13", "old_on": ["21"], "old_off": [], "new_on": ["21"], "new_off": [], "delayed_off": {"21": 10}, "remind": [], "optional": [], "pending": [], "condition": "开门亮21；关门10秒关；检修暂停自动关，不能暂停则手动关"},
+    {"id": "08", "name": "深夜进房", "trigger": "A7/A8；A6到盆前", "old_on": ["17", "29"], "old_off": [], "new_on": ["29", "25"], "new_off": [], "delayed_off": {"29": 90, "25": 90}, "remind": [], "optional": [], "pending": ["A3传感器保留待用或取消"], "condition": "A3不再点灯；29夜间亮；只有A6到盆前才亮25；不自动开22"},
+    {"id": "09", "name": "卧室投影", "trigger": "F02或米家投影", "old_on": ["23"], "old_off": ["22"], "new_on": ["23"], "new_off": ["22"], "delayed_off": {}, "remind": [], "optional": ["无人用盆再关24", "按需合M3"], "pending": [], "condition": "24仅在无人用盆时关闭；不切投影供电；手动关帘优先"},
+    {"id": "10", "name": "晚安", "trigger": "F02晚安或S11", "old_on": [], "old_off": ["22", "23"], "new_on": [], "new_off": ["22", "23"], "delayed_off": {}, "remind": [], "optional": [], "pending": [], "condition": "只关22和23；床侧感应暂停60秒；其他房间不动"},
+    {"id": "11", "name": "主卧起夜", "trigger": "A5/A9离床；A6到盆前", "old_on": ["23", "25"], "old_off": [], "new_on": ["23", "25"], "new_off": [], "delayed_off": {"23": 90, "25": 90}, "remind": [], "optional": [], "pending": [], "condition": "先23后25；分别90秒；进内卫手动开26a，洗浴不靠无人计时关"},
+    {"id": "12", "name": "离家", "trigger": "最后一人长按S01右上", "old_on": [], "old_off": ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "19", "20", "21", "22", "23", "24", "25", "28", "29"], "new_on": [], "new_off": ["02", "03", "04", "05", "31", "06", "07", "09", "10", "11", "12", "13", "14", "15", "16", "19", "20", "21", "22", "23", "24", "25", "28", "29"], "delayed_off": {"01": 30}, "remind": ["18", "26"], "optional": [], "pending": ["30是否纳入离家自动关闭"], "condition": "01延时30秒；18/26只提醒；15仅余15a/15b；插座和安防不断电；30未确认前不写入自动off"}
+  ],
+  "bathing_rules": [
+    {"room": "次卫", "device": "BH02", "manual_light": "18b由S07手动保持", "cancelled": "18a", "rule": "浴霸原厂控制、独立供电；洗浴不设无人延时关闭"},
+    {"room": "主卫", "device": "BH01", "manual_light": "26a由S12.1手动保持", "cancelled": "26b", "rule": "浴霸原厂控制、独立供电；25不变；洗浴不设无人延时关闭"}
+  ],
+  "coverage": [
+    {"id": "COVER-08", "area": "餐客过渡区", "cancelled": "08", "remaining": ["07", "10", "11", "12", "28"], "test_points": ["P08a 原08下方地面", "P08b 餐桌至客厅动线", "P08c 沙发起身视线"], "test_combinations": ["07+10", "07+28", "10+28", "按实际使用分组"], "conclusion": "只划定试灯范围，未做配光或照度计算；不能宣称取消后照度合格"},
+    {"id": "COVER-15", "area": "洗烘机门与检修", "cancelled": "15c", "remaining": ["15a", "15b"], "test_points": ["P15a 西侧机门操作面", "P15b 弯腰取放衣物时滚筒口", "P15c 餐厅侧中柜检修面"], "test_combinations": ["15a/15b同开", "白天与夜间分别试"], "conclusion": "15c原点在餐厅侧，剩余15a/15b在西侧；机门朝向按现行西向，不恢复旧朝向；覆盖未验证"},
+    {"id": "COVER-17", "area": "次卫夜间通道", "cancelled": "17", "remaining": ["15a", "15b", "16", "18b"], "test_points": ["P17a A3至盆前第一步", "P17b 柜下与机器人回充障碍", "P17c 湿区门口和地面"], "test_combinations": ["手动15/16/18b分别试", "不自动改控任何灯"], "conclusion": "A3失去唯一已列动作，保留待用或取消待屋主确认；夜间覆盖未验证"}
+  ],
+  "j3": {
+    "inputs": [
+      {"source": "S09.1", "channel": "Q20", "label": "20衣帽A", "signal": "无源脉冲"},
+      {"source": "S10.3", "channel": "Q20", "label": "20衣帽B", "signal": "无源脉冲"},
+      {"source": "S10.1", "channel": "Q22", "label": "22主灯A", "signal": "无源脉冲"},
+      {"source": "S11.1", "channel": "Q22", "label": "22主灯B", "signal": "无源脉冲"},
+      {"source": "S10.2", "channel": "Q24", "label": "24外盆", "signal": "无源脉冲"},
+      {"source": "S09.2", "channel": "Q29", "label": "29夜路A", "signal": "无源脉冲"},
+      {"source": "A7/A8", "channel": "Q29", "label": "29夜路感应", "signal": "智能场景输入"}
+    ],
+    "outputs": [
+      {"id": "Q20", "targets": "20a–20d", "description": "衣帽主灯四盏同组"},
+      {"id": "Q22", "targets": "22", "description": "主卧主灯"},
+      {"id": "Q24", "targets": "24a/24b", "description": "主卫外盆两盏同组"},
+      {"id": "Q29", "targets": "29a/29b", "description": "衣帽夜路两段同组"}
+    ],
+    "power": "L4支路常电，与按键信号分开",
+    "excluded": ["23床下灯由R23另路控制", "32只预留，不进J3", "严禁两路输出并接"]
+  },
+  "drawings": [
+    {"file": "01-水槽吊灯俯视核对.svg", "title": "水槽吊灯俯视核对", "objects": ["30", "04a", "04b", "BASIN", "FAUCET", "S02.1", "S02.2"]},
+    {"file": "02-水槽吊灯正立面核对.svg", "title": "水槽吊灯正立面核对", "objects": ["30", "04a", "04b", "BASIN", "FAUCET"]},
+    {"file": "03-水槽吊灯侧视核对.svg", "title": "水槽吊灯侧视核对", "objects": ["30", "04a", "04b", "BASIN", "FAUCET", "OPERATION"]},
+    {"file": "04-厨餐客开关新旧对比平面.svg", "title": "厨餐客开关新旧对比平面", "objects": ["S02", "S03", "S04", "S02.3", "S03.1", "S03.2", "S03.3", "S03.4", "S04.1", "S04.2", "S04.3", "S04.4"]},
+    {"file": "05-阳台与800库开关移位详图.svg", "title": "阳台与800库开关移位详图", "objects": ["S05", "S05.1", "S05.2", "E19B", "S13", "S13.1"]},
+    {"file": "06-12个智能场景差异核对.svg", "title": "12个智能场景差异核对", "objects": ["SCENE-01", "SCENE-02", "SCENE-03", "SCENE-04", "SCENE-05", "SCENE-06", "SCENE-07", "SCENE-08", "SCENE-09", "SCENE-10", "SCENE-11", "SCENE-12", "S07.1", "S12.1", "S12.2", "BH01", "BH02", "18a", "26b", "25"]},
+    {"file": "07-取消灯具后的照明覆盖核对.svg", "title": "取消灯具后的照明覆盖核对", "objects": ["COVER-08", "COVER-15", "COVER-17", "08", "15c", "17", "S06.1", "S06.2"]},
+    {"file": "08-J3控制输入与四路独立输出.svg", "title": "J3控制输入与四路独立输出", "objects": ["J3", "Q20", "Q22", "Q24", "Q29", "32"]}
+  ]
+}
