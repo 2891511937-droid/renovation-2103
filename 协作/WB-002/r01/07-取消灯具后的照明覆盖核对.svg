@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="940" viewBox="0 0 1400 940">
+<defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#176B63"/>
+</marker>
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M10 0L0 5L10 10Z" fill="#176B63"/>
+</marker>
+    </defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="940" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="50" font-size="17" fill="#176B63" font-weight="700" text-anchor="start" >WB-002-R01  /  万科金色梦想2103</text>
+<text x="48" y="94" font-size="32" fill="#24312F" font-weight="700" text-anchor="start" >取消灯具后的照明覆盖核对</text>
+<text x="48" y="127" font-size="17" fill="#64716C" font-weight="400" text-anchor="start" >重点看原08下方、洗烘西侧机门、A3至盆前第一步；A3保留待用或取消待屋主确认</text>
+<rect x="1240" y="30" width="110" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1253" y="55" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >07</text>
+<line x1="48" y1="151" x2="1352" y2="151" stroke="#C8CEC8" stroke-width="1.4"/>
+<rect x="48" y="163" width="638" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="61" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >取消08 / 15c / 17后的覆盖核对：只画试灯位置，不虚构照度</text>
+<g data-object="COVER-08" >
+<rect x="45" y="215" width="420" height="390" rx="12" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="65" y="249" font-size="21" fill="#24312F" font-weight="700" text-anchor="start" >餐客过渡区</text>
+<text x="65" y="275" font-size="14" fill="#A34B43" font-weight="700" text-anchor="start" >取消 08；保留 07/10/11/12/28</text>
+<rect x="65" y="297" width="380" height="150" rx="8" fill="#F4F1EB" stroke="#64716C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="80" y="324" font-size="14" fill="#64716C" font-weight="700" text-anchor="start" >试灯核对区（不是光斑）</text>
+<circle cx="87" cy="350" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="103" y="355" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P08a 原08下方地面</text>
+<circle cx="87" cy="380" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="103" y="385" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P08b 餐桌至客厅动线</text>
+<circle cx="87" cy="410" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="103" y="415" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P08c 沙发起身视线</text>
+<text x="65" y="475" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >试灯组合</text>
+<text x="70" y="502" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 07+10</text>
+<text x="70" y="526" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 07+28</text>
+<text x="70" y="550" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 10+28</text>
+<text x="70" y="574" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 按实际使用分组</text>
+</g>
+<g data-object="COVER-15" >
+<rect x="485" y="215" width="420" height="390" rx="12" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="505" y="249" font-size="21" fill="#24312F" font-weight="700" text-anchor="start" >洗烘机门与检修</text>
+<text x="505" y="275" font-size="14" fill="#A34B43" font-weight="700" text-anchor="start" >取消 15c；保留 15a/15b</text>
+<rect x="505" y="297" width="380" height="150" rx="8" fill="#F4F1EB" stroke="#64716C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="520" y="324" font-size="14" fill="#64716C" font-weight="700" text-anchor="start" >试灯核对区（不是光斑）</text>
+<circle cx="527" cy="350" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="543" y="355" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P15a 西侧机门操作面</text>
+<circle cx="527" cy="380" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="543" y="385" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P15b 弯腰取放衣物时滚筒口</text>
+<circle cx="527" cy="410" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="543" y="415" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P15c 餐厅侧中柜检修面</text>
+<text x="505" y="475" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >试灯组合</text>
+<text x="510" y="502" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 15a/15b同开</text>
+<text x="510" y="526" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 白天与夜间分别试</text>
+</g>
+<g data-object="COVER-17" >
+<rect x="925" y="215" width="420" height="390" rx="12" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="945" y="249" font-size="21" fill="#24312F" font-weight="700" text-anchor="start" >次卫夜间通道</text>
+<text x="945" y="275" font-size="14" fill="#A34B43" font-weight="700" text-anchor="start" >取消 17；保留 15a/15b/16/18b</text>
+<rect x="945" y="297" width="380" height="150" rx="8" fill="#F4F1EB" stroke="#64716C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="960" y="324" font-size="14" fill="#64716C" font-weight="700" text-anchor="start" >试灯核对区（不是光斑）</text>
+<circle cx="967" cy="350" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="983" y="355" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P17a A3至盆前第一步</text>
+<circle cx="967" cy="380" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="983" y="385" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P17b 柜下与机器人回充障碍</text>
+<circle cx="967" cy="410" r="7" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="983" y="415" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >P17c 湿区门口和地面</text>
+<text x="945" y="475" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >试灯组合</text>
+<text x="950" y="502" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 手动15/16/18b分别试</text>
+<text x="950" y="526" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >• 不自动改控任何灯</text>
+</g>
+<g data-object="08" >
+<text x="70" y="635" font-size="14" fill="#A34B43" font-weight="700" text-anchor="start" >08 取消；原(6035,4500)仅作取消定位</text>
+</g>
+<g data-object="15c" >
+<text x="510" y="635" font-size="14" fill="#A34B43" font-weight="700" text-anchor="start" >15c 取消；15a/15b保留</text>
+</g>
+<g data-object="17" >
+<text x="950" y="635" font-size="14" fill="#A34B43" font-weight="700" text-anchor="start" >17 取消；A3不再自动点灯</text>
+</g>
+<g data-object="S06.1" >
+<text x="510" y="662" font-size="13" fill="#35647C" font-weight="700" text-anchor="start" >S06.1 → 15a/15b</text>
+</g>
+<g data-object="S06.2" >
+<text x="950" y="662" font-size="13" fill="#35647C" font-weight="700" text-anchor="start" >S06.2 → 16 盆上灯</text>
+</g>
+<rect x="45" y="690" width="420" height="145" rx="14" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.4"/>
+<rect x="45" y="690" width="7" height="145" rx="3" fill="#A76A22" stroke="#A76A22" stroke-width="0"/>
+<text x="67" y="724" font-size="18" fill="#A76A22" font-weight="700" text-anchor="start" >COVER-08 核对结论</text>
+<text x="67" y="755" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >只划定试灯范围，未做配光或照度计算；不能宣称取消后照度</text>
+<text x="67" y="782" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >合格</text>
+<rect x="485" y="690" width="420" height="145" rx="14" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.4"/>
+<rect x="485" y="690" width="7" height="145" rx="3" fill="#A76A22" stroke="#A76A22" stroke-width="0"/>
+<text x="507" y="724" font-size="18" fill="#A76A22" font-weight="700" text-anchor="start" >COVER-15 核对结论</text>
+<text x="507" y="755" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >15c原点在餐厅侧，剩余15a/15b在西侧；机门朝向</text>
+<text x="507" y="782" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >按现行西向，不恢复旧朝向；覆盖未验证</text>
+<rect x="925" y="690" width="420" height="145" rx="14" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.4"/>
+<rect x="925" y="690" width="7" height="145" rx="3" fill="#A76A22" stroke="#A76A22" stroke-width="0"/>
+<text x="947" y="724" font-size="18" fill="#A76A22" font-weight="700" text-anchor="start" >COVER-17 核对结论</text>
+<text x="947" y="755" font-size="13" fill="#24312F" font-weight="400" text-anchor="start" >A3失去唯一已列动作，保留待用或取消待屋主确认；夜间覆</text>
+<text x="947" y="782" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >盖未验证</text>
+<text x="48" y="872" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >试验条件：夜间关帘、按真实使用姿势，记录最暗点、阴影和眩光；无配光/光通量/实测数据，不作照度合格结论。</text>
+<line x1="48" y1="888" x2="1352" y2="888" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="918" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >返修核对图，非施工放线图；正式V4、V7和三维模型未修改。未确认项不得据此下单或施工。</text>
+</svg>

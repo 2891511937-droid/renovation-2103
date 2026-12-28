@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#176B63"/>
+</marker>
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M10 0L0 5L10 10Z" fill="#176B63"/>
+</marker>
+    </defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="920" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="50" font-size="17" fill="#176B63" font-weight="700" text-anchor="start" >WB-002-R01  /  万科金色梦想2103</text>
+<text x="48" y="94" font-size="32" fill="#24312F" font-weight="700" text-anchor="start" >J3控制输入与四路独立输出</text>
+<text x="48" y="127" font-size="17" fill="#64716C" font-weight="400" text-anchor="start" >Q20/Q22/Q24/Q29四路独立输出；23走R23；32仅预留；禁止输出并接</text>
+<rect x="1240" y="30" width="110" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1253" y="55" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >08</text>
+<line x1="48" y1="151" x2="1352" y2="151" stroke="#C8CEC8" stroke-width="1.4"/>
+<rect x="48" y="163" width="476" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="61" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >控制输入（紫色虚线）与负载输出（绿色实线）完全分开</text>
+<text x="660" y="232" font-size="13" fill="#70569D" font-weight="700" text-anchor="middle" >Q20 输入端</text>
+<text x="660" y="372" font-size="13" fill="#70569D" font-weight="700" text-anchor="middle" >Q22 输入端</text>
+<text x="660" y="512" font-size="13" fill="#70569D" font-weight="700" text-anchor="middle" >Q24 输入端</text>
+<text x="660" y="652" font-size="13" fill="#70569D" font-weight="700" text-anchor="middle" >Q29 输入端</text>
+<g data-object="IN-1" >
+<rect x="55" y="238" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="260" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S09.1 → 20衣帽A</text>
+</g>
+<line x1="345" y1="253" x2="535" y2="272" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="IN-2" >
+<rect x="55" y="272" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="294" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S10.3 → 20衣帽B</text>
+</g>
+<line x1="345" y1="287" x2="535" y2="272" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="IN-3" >
+<rect x="55" y="378" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="400" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S10.1 → 22主灯A</text>
+</g>
+<line x1="345" y1="393" x2="535" y2="412" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="IN-4" >
+<rect x="55" y="412" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="434" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S11.1 → 22主灯B</text>
+</g>
+<line x1="345" y1="427" x2="535" y2="412" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="IN-5" >
+<rect x="55" y="518" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="540" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S10.2 → 24外盆</text>
+</g>
+<line x1="345" y1="533" x2="535" y2="552" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="IN-6" >
+<rect x="55" y="658" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="680" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S09.2 → 29夜路A</text>
+</g>
+<line x1="345" y1="673" x2="535" y2="692" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="IN-7" >
+<rect x="55" y="692" width="290" height="30" rx="7" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="67" y="714" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >A7/A8 → 29夜路感应</text>
+</g>
+<line x1="345" y1="707" x2="535" y2="692" stroke="#70569D" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g data-object="J3" >
+<rect x="535" y="215" width="255" height="590" rx="18" fill="#DDEDE8" stroke="#176B63" stroke-width="2.2"/>
+<text x="662" y="255" font-size="25" fill="#176B63" font-weight="700" text-anchor="middle" >J3 四路控制盒</text>
+<text x="662" y="775" font-size="14" fill="#64716C" font-weight="400" text-anchor="middle" >L4常电另入；输入≠灯线</text>
+</g>
+<g data-object="Q20" >
+<rect x="1030" y="232" width="320" height="95" rx="12" fill="#FFFFFF" stroke="#176B63" stroke-width="1.5"/>
+<text x="1050" y="264" font-size="19" fill="#176B63" font-weight="700" text-anchor="start" >Q20 → 20a–20d</text>
+<text x="1050" y="292" font-size="15" fill="#24312F" font-weight="400" text-anchor="start" >衣帽主灯四盏同组</text>
+<text x="1050" y="314" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >独立输出 / 独立通断</text>
+</g>
+<line x1="790" y1="272" x2="1030" y2="272" stroke="#176B63" stroke-width="2.4" marker-end="url(#arrow)"/>
+<g data-object="Q22" >
+<rect x="1030" y="372" width="320" height="95" rx="12" fill="#FFFFFF" stroke="#176B63" stroke-width="1.5"/>
+<text x="1050" y="404" font-size="19" fill="#176B63" font-weight="700" text-anchor="start" >Q22 → 22</text>
+<text x="1050" y="432" font-size="15" fill="#24312F" font-weight="400" text-anchor="start" >主卧主灯</text>
+<text x="1050" y="454" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >独立输出 / 独立通断</text>
+</g>
+<line x1="790" y1="412" x2="1030" y2="412" stroke="#176B63" stroke-width="2.4" marker-end="url(#arrow)"/>
+<g data-object="Q24" >
+<rect x="1030" y="512" width="320" height="95" rx="12" fill="#FFFFFF" stroke="#176B63" stroke-width="1.5"/>
+<text x="1050" y="544" font-size="19" fill="#176B63" font-weight="700" text-anchor="start" >Q24 → 24a/24b</text>
+<text x="1050" y="572" font-size="15" fill="#24312F" font-weight="400" text-anchor="start" >主卫外盆两盏同组</text>
+<text x="1050" y="594" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >独立输出 / 独立通断</text>
+</g>
+<line x1="790" y1="552" x2="1030" y2="552" stroke="#176B63" stroke-width="2.4" marker-end="url(#arrow)"/>
+<g data-object="Q29" >
+<rect x="1030" y="652" width="320" height="95" rx="12" fill="#FFFFFF" stroke="#176B63" stroke-width="1.5"/>
+<text x="1050" y="684" font-size="19" fill="#176B63" font-weight="700" text-anchor="start" >Q29 → 29a/29b</text>
+<text x="1050" y="712" font-size="15" fill="#24312F" font-weight="400" text-anchor="start" >衣帽夜路两段同组</text>
+<text x="1050" y="734" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >独立输出 / 独立通断</text>
+</g>
+<line x1="790" y1="692" x2="1030" y2="692" stroke="#176B63" stroke-width="2.4" marker-end="url(#arrow)"/>
+<g data-object="32" >
+<rect x="830" y="765" width="520" height="70" rx="14" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.4"/>
+<rect x="830" y="765" width="7" height="70" rx="3" fill="#A76A22" stroke="#A76A22" stroke-width="0"/>
+<text x="852" y="799" font-size="18" fill="#A76A22" font-weight="700" text-anchor="start" >32只预留，不进J3</text>
+<text x="852" y="830" font-size="14" fill="#24312F" font-weight="400" text-anchor="start" >23床下灯由R23另路；严禁两路输出并接</text>
+</g>
+<text x="55" y="850" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >每个输入独立到对应通道；每个Q输出独立箭头到对应灯组，不共用输入或输出干线。</text>
+<line x1="48" y1="868" x2="1352" y2="868" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="898" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >返修核对图，非施工放线图；正式V4、V7和三维模型未修改。未确认项不得据此下单或施工。</text>
+</svg>

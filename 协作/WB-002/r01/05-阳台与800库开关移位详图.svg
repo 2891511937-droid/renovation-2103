@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+<defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#176B63"/>
+</marker>
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M10 0L0 5L10 10Z" fill="#176B63"/>
+</marker>
+    </defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="1000" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="50" font-size="17" fill="#176B63" font-weight="700" text-anchor="start" >WB-002-R01  /  万科金色梦想2103</text>
+<text x="48" y="94" font-size="32" fill="#24312F" font-weight="700" text-anchor="start" >阳台与800库开关移位详图</text>
+<text x="48" y="127" font-size="17" fill="#64716C" font-weight="400" text-anchor="start" >S05新点=地台上1300/客厅上1420；S13只确认移到洞洞板侧，目标坐标和高度未定</text>
+<rect x="1240" y="30" width="110" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1253" y="55" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >05</text>
+<line x1="48" y1="151" x2="1352" y2="151" stroke="#C8CEC8" stroke-width="1.4"/>
+<rect x="48" y="163" width="440" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="61" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >A  阳台S05：平面移位 + 两种完成面标高</text>
+<rect x="50" y="210" width="650" height="420" rx="12" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1"/>
+<line x1="155" y1="250" x2="155" y2="496.75" stroke="#24312F" stroke-width="4"/>
+<text x="143" y="506.2" font-size="14" fill="#24312F" font-weight="700" text-anchor="end" >阳台左墙 X4830</text>
+<line x1="155" y1="290.425" x2="590" y2="290.425" stroke="#A76A22" stroke-width="3"/>
+<text x="300" y="278.425" font-size="14" fill="#A76A22" font-weight="700" text-anchor="start" >地台前沿 Y9545</text>
+<line x1="155" y1="250" x2="590" y2="250" stroke="#70569D" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="270" y="238" font-size="13" fill="#70569D" font-weight="700" text-anchor="start" >内帘轨道协调线 Y9160；帘堆待实测</text>
+<g data-object="S05" >
+<rect x="155" y="299.95" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="185" y="313.95" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S05新预排 Y9750</text>
+<text x="185" y="333.95" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >双键：13 / 14</text>
+</g>
+<g data-object="E19B" >
+<rect x="148" y="358.5" width="14" height="14" rx="2" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5"/>
+<text x="175" y="369.5" font-size="14" fill="#A76A22" font-weight="700" text-anchor="start" >E19B 同墙插座 Y10260</text>
+</g>
+<line x1="235" y1="311.95" x2="505" y2="311.95" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="235" y1="365.5" x2="505" y2="365.5" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="505" y1="311.95" x2="505" y2="365.5" stroke="#176B63" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="515" y="338.725" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >510*</text>
+<line x1="500" y1="290.425" x2="555" y2="290.425" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="500" y1="311.95" x2="555" y2="311.95" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="555" y1="290.425" x2="555" y2="311.95" stroke="#176B63" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="565" y="301.1875" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >205*</text>
+<line x1="500" y1="250" x2="605" y2="250" stroke="#70569D" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="500" y1="311.95" x2="605" y2="311.95" stroke="#70569D" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="605" y1="250" x2="605" y2="311.95" stroke="#70569D" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="615" y="280.975" font-size="15" fill="#70569D" font-weight="700" text-anchor="start" >590*</text>
+<text x="65" y="605" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >旧S05：客厅沙发旁 (7670,8800,H1300)，不在本局部图比例范围内。</text>
+<rect x="50" y="655" width="650" height="230" rx="14" fill="#E1EBF0" stroke="#35647C" stroke-width="1.4"/>
+<rect x="50" y="655" width="7" height="230" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="72" y="689" font-size="20" fill="#35647C" font-weight="700" text-anchor="start" >标高不能混用</text>
+<text x="72" y="720" font-size="16" fill="#24312F" font-weight="400" text-anchor="start" >客厅完成面 ±0；阳台地台完成面 +120</text>
+<text x="72" y="747" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >新S05：地台上1300 = 客厅完成面上1420</text>
+<text x="72" y="774" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >E19B：地台上350 = 客厅完成面上470</text>
+<text x="72" y="801" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >S05可安装墙段、帘堆、底盒与门扇避让待确认</text>
+<rect x="760" y="163" width="440" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="773" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >B  800库S13：原点位明确，目标面待确认</text>
+<rect x="750" y="210" width="600" height="420" rx="12" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1"/>
+<rect x="825" y="275" width="420" height="250" rx="2" fill="#F4F1EB" stroke="#24312F" stroke-width="1.5"/>
+<text x="835" y="300" font-size="14" fill="#64716C" font-weight="700" text-anchor="start" >800库局部平面（功能关系）</text>
+<rect x="850" y="340" width="75" height="145" rx="2" fill="#E7DAC8" stroke="#9A7656" stroke-width="1"/>
+<text x="858" y="414" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >左柜</text>
+<rect x="1120" y="340" width="90" height="145" rx="2" fill="#E7DAC8" stroke="#9A7656" stroke-width="1"/>
+<text x="1128" y="414" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >右柜</text>
+<g data-object="S13" >
+<rect x="893" y="323" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="923" y="337" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >原S13 (3800,5210)</text>
+<text x="923" y="357" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >左固定柜板 H1150</text>
+</g>
+<rect x="955" y="545" width="310" height="58" rx="10" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1110" y="570" font-size="15" fill="#A76A22" font-weight="700" text-anchor="middle" >洞洞板所在固定面：待确认</text>
+<text x="1110" y="592" font-size="13" fill="#64716C" font-weight="400" text-anchor="middle" >不填写目标X/Y/H，不假定在右柜</text>
+<path d="M930,350 C1010,380 1030,500 1090,545" fill="none" stroke="#A76A22" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="750" y="655" width="600" height="230" rx="14" fill="#E1EBF0" stroke="#35647C" stroke-width="1.4"/>
+<rect x="750" y="655" width="7" height="230" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="772" y="689" font-size="20" fill="#35647C" font-weight="700" text-anchor="start" >保留与待确认</text>
+<text x="772" y="720" font-size="16" fill="#24312F" font-weight="400" text-anchor="start" >S13.1 → 21库灯；A4门磁逻辑不变</text>
+<text x="772" y="747" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >光猫/路由器/中枢继续独立常电</text>
+<text x="772" y="774" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >原H1150只描述旧点；新目标H待确认</text>
+<text x="772" y="801" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >洞洞板固定侧、底盒、挂钩/层板/门扇避让待深化</text>
+<g data-object="S05.1" >
+<text x="75" y="915" font-size="14" fill="#35647C" font-weight="700" text-anchor="start" >S05.1 → 13 阳台顶灯</text>
+</g>
+<g data-object="S05.2" >
+<text x="310" y="915" font-size="14" fill="#35647C" font-weight="700" text-anchor="start" >S05.2 → 14 地台踏步带</text>
+</g>
+<g data-object="S13.1" >
+<text x="800" y="915" font-size="14" fill="#35647C" font-weight="700" text-anchor="start" >S13.1 → 21 库灯；目标固定面待确认</text>
+</g>
+<line x1="48" y1="948" x2="1352" y2="948" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="978" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >返修核对图，非施工放线图；正式V4、V7和三维模型未修改。未确认项不得据此下单或施工。</text>
+</svg>
