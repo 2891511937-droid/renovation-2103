@@ -606,7 +606,7 @@ def generate(data):
         "08-J3控制输入与四路独立输出.svg": drawing_08(data),
     }
     for name, content in drawings.items():
-        (ROOT / name).write_text(content.replace("> <", ">\n<"), encoding="utf-8")
+        (ROOT / name).write_text(content.replace("><", ">\n<"), encoding="utf-8")
     return drawings
 
 
