@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#176B63"/>
+</marker>
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M10 0L0 5L10 10Z" fill="#176B63"/>
+</marker>
+    </defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="920" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="50" font-size="17" fill="#176B63" font-weight="700" text-anchor="start" >WB-002-R01  /  万科金色梦想2103</text>
+<text x="48" y="94" font-size="32" fill="#24312F" font-weight="700" text-anchor="start" >水槽吊灯侧视核对</text>
+<text x="48" y="127" font-size="17" fill="#64716C" font-weight="400" text-anchor="start" >台面进深方向的关系；重点检查吊灯、龙头与操作者是否互相冲突</text>
+<rect x="1240" y="30" width="110" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1253" y="55" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >03</text>
+<line x1="48" y1="151" x2="1352" y2="151" stroke="#C8CEC8" stroke-width="1.4"/>
+<line x1="70" y1="790" x2="1030" y2="790" stroke="#24312F" stroke-width="2"/>
+<text x="75" y="818" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >厨房完成面 ±0*</text>
+<line x1="70" y1="265.75" x2="1030" y2="265.75" stroke="#64716C" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="75" y="253.75" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >顶面协调线 H2330*（V4暂取）</text>
+<rect x="48" y="163" width="350" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="61" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >B  侧视：从台面南端看，水平轴=X</text>
+<rect x="190" y="587.5" width="224" height="202.5" rx="2" fill="#D7C3AB" stroke="#8B6A4D" stroke-width="1.6"/>
+<text x="200" y="615.5" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >台面深700 / H900*</text>
+<g data-object="BASIN" >
+<rect x="223.6" y="579.5" width="156.8" height="16" rx="7" fill="#CFE0E3" stroke="#35647C" stroke-width="1.5"/>
+<text x="302" y="637.5" font-size="14" fill="#35647C" font-weight="700" text-anchor="middle" >盆轴 X4360*</text>
+</g>
+<g data-object="FAUCET" >
+<path d="M206.0,587.5 L206.0,520.0 Q206.0,499.75 236.0,499.75 L276.0,499.75 L276.0,515.5" fill="none" stroke="#35647C" stroke-width="4"/>
+<text x="291" y="508.75" font-size="14" fill="#35647C" font-weight="700" text-anchor="start" >龙头仅靠墙侧示意</text>
+<text x="291" y="531.75" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >真实中心/伸出待选</text>
+</g>
+<g data-object="30" >
+<line x1="366" y1="265.75" x2="366" y2="443.5" stroke="#A76A22" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M321.0,468.25 Q366.0,430.0 411.0,468.25 Z" fill="#F4E9D7" stroke="#A76A22" stroke-width="2"/>
+<text x="424" y="454.75" font-size="15" fill="#A76A22" font-weight="700" text-anchor="start" >30：Ø/下缘待选</text>
+</g>
+<g data-object="04a" >
+<circle cx="366" cy="265.75" r="10" fill="#DDEDE8" stroke="#176B63" stroke-width="2"/>
+<text x="384" y="247.75" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >04a/04b侧视重叠 X4560</text>
+</g>
+<g data-object="04b" >
+<circle cx="366" cy="265.75" r="10" fill="#DDEDE8" stroke="#176B63" stroke-width="2"/>
+<text x="384" y="247.75" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >04a/04b侧视重叠 X4560</text>
+</g>
+<line x1="302" y1="587.5" x2="302" y2="553.75" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="366" y1="587.5" x2="366" y2="553.75" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="302" y1="553.75" x2="366" y2="553.75" stroke="#176B63" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="334" y="545.75" font-size="15" fill="#176B63" font-weight="700" text-anchor="middle" >X差 200*</text>
+<g data-object="OPERATION" >
+<rect x="414" y="328.75" width="204.79999999999995" height="461.25" rx="8" fill="#F2EEE7" stroke="#64716C" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="516.4" y="553.75" font-size="16" fill="#64716C" font-weight="700" text-anchor="middle" >操作范围</text>
+<text x="516.4" y="581.75" font-size="14" fill="#64716C" font-weight="400" text-anchor="middle" >待现场试站</text>
+<text x="516.4" y="604.75" font-size="13" fill="#64716C" font-weight="400" text-anchor="middle" >不填模拟净宽</text>
+</g>
+<line x1="411" y1="468.25" x2="506" y2="468.25" stroke="#A76A22" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="516" y="468.25" font-size="14" fill="#A76A22" font-weight="700" text-anchor="start" >灯下缘—台面/头部净距</text>
+<text x="516" y="491.25" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >待选样 + 现场试站</text>
+<rect x="1000" y="215" width="350" height="180" rx="14" fill="#FFFFFF" stroke="#176B63" stroke-width="1.4"/>
+<rect x="1000" y="215" width="7" height="180" rx="3" fill="#176B63" stroke="#176B63" stroke-width="0"/>
+<text x="1022" y="249" font-size="20" fill="#176B63" font-weight="700" text-anchor="start" >侧视重点</text>
+<text x="1022" y="280" font-size="15" fill="#24312F" font-weight="400" text-anchor="start" >30比盆轴向操作侧偏200*</text>
+<text x="1022" y="307" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >04a/04b在侧视投影重叠</text>
+<text x="1022" y="334" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >龙头与灯罩可能进入同一操作包络</text>
+<rect x="1000" y="425" width="350" height="190" rx="14" fill="#F3E1DE" stroke="#A34B43" stroke-width="1.4"/>
+<rect x="1000" y="425" width="7" height="190" rx="3" fill="#A34B43" stroke="#A34B43" stroke-width="0"/>
+<text x="1022" y="459" font-size="20" fill="#A34B43" font-weight="700" text-anchor="start" >未闭合前不得施工</text>
+<text x="1022" y="490" font-size="15" fill="#24312F" font-weight="400" text-anchor="start" >吊灯外径与下缘未定</text>
+<text x="1022" y="517" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >龙头型号与伸出未定</text>
+<text x="1022" y="544" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >站立、弯腰、开门与通行未试</text>
+<text x="1022" y="571" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >吊点基层未核实</text>
+<text x="75" y="855" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >侧视中的龙头位置与操作框只作协调范围，不是点位或通道尺寸。</text>
+<line x1="48" y1="868" x2="1352" y2="868" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="898" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >返修核对图，非施工放线图；正式V4、V7和三维模型未修改。未确认项不得据此下单或施工。</text>
+</svg>

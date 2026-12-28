@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+<defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#176B63"/>
+</marker>
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M10 0L0 5L10 10Z" fill="#176B63"/>
+</marker>
+    </defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="1000" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="50" font-size="17" fill="#176B63" font-weight="700" text-anchor="start" >WB-002-R01  /  万科金色梦想2103</text>
+<text x="48" y="94" font-size="32" fill="#24312F" font-weight="700" text-anchor="start" >厨餐客开关新旧对比平面</text>
+<text x="48" y="127" font-size="17" fill="#64716C" font-weight="400" text-anchor="start" >实际双控站位：餐厅东墙S03 + 洗烘柜南端靠客厅S04；两点均非厨房内部新增面板</text>
+<rect x="1240" y="30" width="110" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1253" y="55" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >04</text>
+<line x1="48" y1="151" x2="1352" y2="151" stroke="#C8CEC8" stroke-width="1.4"/>
+<rect x="48" y="163" width="620" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="61" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >A  同一坐标对照：本轮改按键功能，不改S02/S03/S04位置</text>
+<text x="70" y="222" font-size="20" fill="#64716C" font-weight="700" text-anchor="start" >旧方案</text>
+<rect x="60" y="235" width="535" height="535" rx="10" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1"/>
+<line x1="81.25" y1="250" x2="81.25" y2="712.5" stroke="#24312F" stroke-width="2"/>
+<line x1="538.75" y1="250" x2="538.75" y2="712.5" stroke="#24312F" stroke-width="2"/>
+<line x1="81.25" y1="300" x2="538.75" y2="300" stroke="#64716C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="186.25" y="295" font-size="12" fill="#64716C" font-weight="400" text-anchor="start" >厨房南分界 Y2200</text>
+<text x="242.5" y="275" font-size="15" fill="#64716C" font-weight="700" text-anchor="start" >厨房</text>
+<text x="298.75" y="368.75" font-size="15" fill="#64716C" font-weight="700" text-anchor="start" >餐厅</text>
+<text x="298.75" y="650" font-size="15" fill="#64716C" font-weight="700" text-anchor="start" >客厅</text>
+<rect x="325" y="250" width="75" height="68.75" rx="2" fill="#E7DAC8" stroke="#9A7656" stroke-width="1"/>
+<text x="362.5" y="284.375" font-size="11" fill="#64716C" font-weight="400" text-anchor="middle" >岛台南端</text>
+<circle cx="334.375" cy="387.5" r="54" fill="#F0E6D8" stroke="#A76A22" stroke-width="1.2"/>
+<text x="334.375" y="392.5" font-size="13" fill="#64716C" font-weight="400" text-anchor="middle" >圆桌</text>
+<g data-object="07" >
+<circle cx="334.375" cy="322.5" r="10" fill="#F4E9D7" stroke="#A76A22" stroke-width="2"/>
+<line x1="327.375" y1="322.5" x2="341.375" y2="322.5" stroke="#A76A22" stroke-width="1.5"/>
+<line x1="334.375" y1="315.5" x2="334.375" y2="329.5" stroke="#A76A22" stroke-width="1.5"/>
+<text x="352.375" y="319.5" font-size="16" fill="#A76A22" font-weight="700" text-anchor="start" >07 餐吊</text>
+</g>
+<rect x="93.375" y="452.375" width="72" height="84" rx="2" fill="#E1E3DF" stroke="#64716C" stroke-width="1"/>
+<text x="97.375" y="498.375" font-size="12" fill="#64716C" font-weight="400" text-anchor="start" >洗烘</text>
+<g data-object="S02" >
+<rect x="158" y="272.375" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="188" y="286.375" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S02 原位</text>
+<text x="188" y="306.375" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >位置未变</text>
+</g>
+<g data-object="S03" >
+<rect x="526.75" y="325.5" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="556.75" y="339.5" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S03 餐厅东墙</text>
+<text x="556.75" y="359.5" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >位置未变</text>
+</g>
+<g data-object="S04" >
+<rect x="106.75" y="526.75" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="136.75" y="540.75" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S04 洗烘柜南端</text>
+<text x="136.75" y="560.75" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >位置未变</text>
+</g>
+<g data-object="08" >
+<circle cx="334.375" cy="587.5" r="10" fill="#F4E9D7" stroke="#A76A22" stroke-width="2"/>
+<line x1="327.375" y1="587.5" x2="341.375" y2="587.5" stroke="#A76A22" stroke-width="1.5"/>
+<line x1="334.375" y1="580.5" x2="334.375" y2="594.5" stroke="#A76A22" stroke-width="1.5"/>
+<text x="352.375" y="584.5" font-size="16" fill="#A76A22" font-weight="700" text-anchor="start" >08 过渡灯</text>
+</g>
+<path d="M526.75,337.5 L374.375,332.5" fill="none" stroke="#70569D" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="760" y="222" font-size="20" fill="#176B63" font-weight="700" text-anchor="start" >R01新方案</text>
+<rect x="740" y="235" width="535" height="535" rx="10" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1"/>
+<line x1="761.25" y1="250" x2="761.25" y2="712.5" stroke="#24312F" stroke-width="2"/>
+<line x1="1218.75" y1="250" x2="1218.75" y2="712.5" stroke="#24312F" stroke-width="2"/>
+<line x1="761.25" y1="300" x2="1218.75" y2="300" stroke="#64716C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="866.25" y="295" font-size="12" fill="#64716C" font-weight="400" text-anchor="start" >厨房南分界 Y2200</text>
+<text x="922.5" y="275" font-size="15" fill="#64716C" font-weight="700" text-anchor="start" >厨房</text>
+<text x="978.75" y="368.75" font-size="15" fill="#64716C" font-weight="700" text-anchor="start" >餐厅</text>
+<text x="978.75" y="650" font-size="15" fill="#64716C" font-weight="700" text-anchor="start" >客厅</text>
+<rect x="1005" y="250" width="75" height="68.75" rx="2" fill="#E7DAC8" stroke="#9A7656" stroke-width="1"/>
+<text x="1042.5" y="284.375" font-size="11" fill="#64716C" font-weight="400" text-anchor="middle" >岛台南端</text>
+<circle cx="1014.375" cy="387.5" r="54" fill="#F0E6D8" stroke="#A76A22" stroke-width="1.2"/>
+<text x="1014.375" y="392.5" font-size="13" fill="#64716C" font-weight="400" text-anchor="middle" >圆桌</text>
+<g data-object="07" >
+<circle cx="1014.375" cy="322.5" r="10" fill="#F4E9D7" stroke="#A76A22" stroke-width="2"/>
+<line x1="1007.375" y1="322.5" x2="1021.375" y2="322.5" stroke="#A76A22" stroke-width="1.5"/>
+<line x1="1014.375" y1="315.5" x2="1014.375" y2="329.5" stroke="#A76A22" stroke-width="1.5"/>
+<text x="1032.375" y="319.5" font-size="16" fill="#A76A22" font-weight="700" text-anchor="start" >07 餐吊</text>
+</g>
+<rect x="773.375" y="452.375" width="72" height="84" rx="2" fill="#E1E3DF" stroke="#64716C" stroke-width="1"/>
+<text x="777.375" y="498.375" font-size="12" fill="#64716C" font-weight="400" text-anchor="start" >洗烘</text>
+<g data-object="S02" >
+<rect x="838" y="272.375" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="868" y="286.375" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S02 原位</text>
+<text x="868" y="306.375" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >位置未变</text>
+</g>
+<g data-object="S03" >
+<rect x="1206.75" y="325.5" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="1236.75" y="339.5" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S03 餐厅东墙</text>
+<text x="1236.75" y="359.5" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >位置未变</text>
+</g>
+<g data-object="S04" >
+<rect x="786.75" y="526.75" width="24" height="24" rx="4" fill="#E1EBF0" stroke="#35647C" stroke-width="1.8"/>
+<text x="816.75" y="540.75" font-size="16" fill="#35647C" font-weight="700" text-anchor="start" >S04 洗烘柜南端</text>
+<text x="816.75" y="560.75" font-size="13" fill="#64716C" font-weight="400" text-anchor="start" >位置未变</text>
+</g>
+<g data-object="08" >
+<circle cx="1014.375" cy="587.5" r="10" fill="#F3E1DE" stroke="#A34B43" stroke-width="2"/>
+<line x1="1007.375" y1="587.5" x2="1021.375" y2="587.5" stroke="#A34B43" stroke-width="1.5"/>
+<line x1="1014.375" y1="580.5" x2="1014.375" y2="594.5" stroke="#A34B43" stroke-width="1.5"/>
+<line x1="1005.375" y1="578.5" x2="1023.375" y2="596.5" stroke="#A34B43" stroke-width="2"/>
+<line x1="1023.375" y1="578.5" x2="1005.375" y2="596.5" stroke="#A34B43" stroke-width="2"/>
+<text x="1032.375" y="584.5" font-size="16" fill="#A34B43" font-weight="700" text-anchor="start" >08 过渡灯</text>
+</g>
+<path d="M1206.75,337.5 L1054.375,332.5" fill="none" stroke="#70569D" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M810.75,538.75 L994.375,342.5" fill="none" stroke="#70569D" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="55" y="805" width="410" height="105" rx="14" fill="#FFFFFF" stroke="#35647C" stroke-width="1.4"/>
+<rect x="55" y="805" width="7" height="105" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="77" y="839" font-size="18" fill="#35647C" font-weight="700" text-anchor="start" >S02 位置未变 (4720,2075)</text>
+<text x="77" y="870" font-size="14" fill="#24312F" font-weight="400" text-anchor="start" >旧03/04/05 → 新30/(03+04)/(05+31)</text>
+<text x="77" y="897" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >S02.3岛台上下同键：待确认</text>
+<g data-object="S02.3" >
+<text x="80" y="932" font-size="14" fill="#A76A22" font-weight="700" text-anchor="start" >S02.3 → 05+31</text>
+</g>
+<rect x="495" y="805" width="410" height="105" rx="14" fill="#FFFFFF" stroke="#35647C" stroke-width="1.4"/>
+<rect x="495" y="805" width="7" height="105" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="517" y="839" font-size="18" fill="#35647C" font-weight="700" text-anchor="start" >S03 位置未变 (7670,2500)</text>
+<text x="517" y="870" font-size="14" fill="#24312F" font-weight="400" text-anchor="start" >餐厅东墙；厨房南分界向南300</text>
+<text x="517" y="897" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >不是厨房内面板；厨房内另设=待确认</text>
+<rect x="935" y="805" width="415" height="105" rx="14" fill="#FFFFFF" stroke="#35647C" stroke-width="1.4"/>
+<rect x="935" y="805" width="7" height="105" rx="3" fill="#35647C" stroke="#35647C" stroke-width="0"/>
+<text x="957" y="839" font-size="18" fill="#35647C" font-weight="700" text-anchor="start" >S04 位置未变 (4310,4110)</text>
+<text x="957" y="870" font-size="14" fill="#24312F" font-weight="400" text-anchor="start" >洗烘柜南端靠客厅；三键拟升四键</text>
+<text x="957" y="897" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >断外网/停网关/状态同步：待测</text>
+<g data-object="S03.1" >
+<rect x="70" y="620" width="295" height="40" rx="8" fill="#DDEDE8" stroke="#176B63" stroke-width="1"/>
+<text x="82" y="646" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >S03.1 → 07 主控</text>
+</g>
+<g data-object="S03.2" >
+<rect x="390" y="620" width="295" height="40" rx="8" fill="#DDEDE8" stroke="#176B63" stroke-width="1"/>
+<text x="402" y="646" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >S03.2 → 留空</text>
+</g>
+<g data-object="S03.3" >
+<rect x="710" y="620" width="295" height="40" rx="8" fill="#DDEDE8" stroke="#176B63" stroke-width="1"/>
+<text x="722" y="646" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >S03.3 → 28 保留</text>
+</g>
+<g data-object="S03.4" >
+<rect x="1030" y="620" width="295" height="40" rx="8" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="1042" y="646" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S03.4 → 10 保留</text>
+</g>
+<g data-object="S04.1" >
+<rect x="70" y="674" width="295" height="40" rx="8" fill="#DDEDE8" stroke="#176B63" stroke-width="1"/>
+<text x="82" y="700" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >S04.1 → 10</text>
+</g>
+<g data-object="S04.2" >
+<rect x="390" y="674" width="295" height="40" rx="8" fill="#DDEDE8" stroke="#176B63" stroke-width="1"/>
+<text x="402" y="700" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >S04.2 → 11</text>
+</g>
+<g data-object="S04.3" >
+<rect x="710" y="674" width="295" height="40" rx="8" fill="#DDEDE8" stroke="#176B63" stroke-width="1"/>
+<text x="722" y="700" font-size="14" fill="#176B63" font-weight="700" text-anchor="start" >S04.3 → 12</text>
+</g>
+<g data-object="S04.4" >
+<rect x="1030" y="674" width="295" height="40" rx="8" fill="#ECE6F2" stroke="#70569D" stroke-width="1"/>
+<text x="1042" y="700" font-size="14" fill="#70569D" font-weight="700" text-anchor="start" >S04.4 → 07 副控</text>
+</g>
+<line x1="48" y1="948" x2="1352" y2="948" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="978" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >返修核对图，非施工放线图；正式V4、V7和三维模型未修改。未确认项不得据此下单或施工。</text>
+</svg>

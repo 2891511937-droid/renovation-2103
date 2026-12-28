@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#176B63"/>
+</marker>
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M10 0L0 5L10 10Z" fill="#176B63"/>
+</marker>
+    </defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;}</style>
+<rect x="0" y="0" width="1400" height="920" rx="0" fill="#F5F3EE" stroke="#F5F3EE" stroke-width="0"/>
+<text x="48" y="50" font-size="17" fill="#176B63" font-weight="700" text-anchor="start" >WB-002-R01  /  万科金色梦想2103</text>
+<text x="48" y="94" font-size="32" fill="#24312F" font-weight="700" text-anchor="start" >水槽吊灯俯视核对</text>
+<text x="48" y="127" font-size="17" fill="#64716C" font-weight="400" text-anchor="start" >纠偏：30是两盏04筒灯的中点，不是盆中心；*为V3推算</text>
+<rect x="1240" y="30" width="110" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="1253" y="55" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >01</text>
+<line x1="48" y1="151" x2="1352" y2="151" stroke="#C8CEC8" stroke-width="1.4"/>
+<rect x="48" y="163" width="332" height="36" rx="18" fill="#DDEDE8" stroke="#DDEDE8" stroke-width="0"/>
+<text x="61" y="188" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >A  平面：盆轴、拟吊点与04筒灯</text>
+<rect x="55" y="205" width="665" height="650" rx="12" fill="#FFFFFF" stroke="#C8CEC8" stroke-width="1"/>
+<rect x="114.6" y="198" width="251.99999999999997" height="486" rx="2" fill="#E7DAC8" stroke="#9A7656" stroke-width="1.6"/>
+<text x="122.6" y="221" font-size="14" fill="#64716C" font-weight="400" text-anchor="start" >西墙台面 700深 × 1350长</text>
+<g data-object="BASIN" >
+<rect x="152.39999999999998" y="345.6" width="176.39999999999998" height="298.79999999999995" rx="18" fill="#CFE0E3" stroke="#35647C" stroke-width="2"/>
+<text x="240.59999999999997" y="495" font-size="17" fill="#35647C" font-weight="700" text-anchor="middle" >台中盆</text>
+<text x="240.59999999999997" y="518" font-size="14" fill="#35647C" font-weight="400" text-anchor="middle" >830 × 490</text>
+<text x="240.59999999999997" y="539" font-size="13" fill="#64716C" font-weight="400" text-anchor="middle" >中心(4360,1425)*</text>
+</g>
+<line x1="240.6" y1="327.6" x2="240.6" y2="664.4" stroke="#35647C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="232.6" y="322.6" font-size="14" fill="#35647C" font-weight="700" text-anchor="end" >盆轴 X4360*</text>
+<g data-object="30" >
+<circle cx="312.6" cy="396" r="15" fill="#F4E9D7" stroke="#A76A22" stroke-width="2.4" stroke-dasharray="4 3"/>
+<line x1="303.6" y1="396" x2="321.6" y2="396" stroke="#A76A22" stroke-width="1.6"/>
+<line x1="312.6" y1="387" x2="312.6" y2="405" stroke="#A76A22" stroke-width="1.6"/>
+<text x="333.6" y="388" font-size="16" fill="#A76A22" font-weight="700" text-anchor="start" >30 水槽吊灯</text>
+<text x="333.6" y="409" font-size="12" fill="#64716C" font-weight="400" text-anchor="start" >Ø待选；圆不表示灯径</text>
+</g>
+<g data-object="04a" >
+<circle cx="312.6" cy="252" r="13" fill="#F4E9D7" stroke="#176B63" stroke-width="2"/>
+<line x1="305.6" y1="252" x2="319.6" y2="252" stroke="#176B63" stroke-width="1.5"/>
+<line x1="312.6" y1="245" x2="312.6" y2="259" stroke="#176B63" stroke-width="1.5"/>
+<text x="330.6" y="249" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >04a 原筒灯</text>
+</g>
+<g data-object="04b" >
+<circle cx="312.6" cy="540" r="13" fill="#F4E9D7" stroke="#176B63" stroke-width="2"/>
+<line x1="305.6" y1="540" x2="319.6" y2="540" stroke="#176B63" stroke-width="1.5"/>
+<line x1="312.6" y1="533" x2="312.6" y2="547" stroke="#176B63" stroke-width="1.5"/>
+<text x="330.6" y="537" font-size="16" fill="#176B63" font-weight="700" text-anchor="start" >04b 原筒灯</text>
+</g>
+<g data-object="FAUCET" >
+<path d="M120.6,505.0 L120.6,480.0 Q120.6,467.0 134.6,467.0 L147.6,467.0 L147.6,478.0" fill="none" stroke="#35647C" stroke-width="3"/>
+<text x="156.6" y="425" font-size="13" fill="#35647C" font-weight="700" text-anchor="start" >龙头仅靠背墙侧示意</text>
+<text x="156.6" y="445" font-size="12" fill="#64716C" font-weight="400" text-anchor="start" >中心/伸出/高度待选</text>
+</g>
+<g data-object="OPERATION" >
+<rect x="366.59999999999997" y="306" width="230.40000000000003" height="313.20000000000005" rx="8" fill="none" stroke="#64716C" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="481.79999999999995" y="462.6" font-size="15" fill="#64716C" font-weight="700" text-anchor="middle" >操作站位</text>
+<text x="481.79999999999995" y="485.6" font-size="12" fill="#64716C" font-weight="400" text-anchor="middle" >弯腰/龙头包络待试站</text>
+</g>
+<line x1="240.6" y1="396" x2="240.6" y2="336" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="312.6" y1="396" x2="312.6" y2="336" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="240.6" y1="336" x2="312.6" y2="336" stroke="#176B63" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="276.6" y="328" font-size="15" fill="#176B63" font-weight="700" text-anchor="middle" >X差 200*</text>
+<line x1="312.6" y1="252" x2="384.6" y2="252" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="312.6" y1="396" x2="384.6" y2="396" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="384.6" y1="252" x2="384.6" y2="396" stroke="#176B63" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="394.6" y="324" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >400*</text>
+<line x1="312.6" y1="396" x2="384.6" y2="396" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="312.6" y1="540" x2="384.6" y2="540" stroke="#176B63" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="384.6" y1="396" x2="384.6" y2="540" stroke="#176B63" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="394.6" y="468" font-size="15" fill="#176B63" font-weight="700" text-anchor="start" >400*</text>
+<line x1="152.39999999999998" y1="345.6" x2="120.39999999999998" y2="345.6" stroke="#35647C" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="152.39999999999998" y1="644.4" x2="120.39999999999998" y2="644.4" stroke="#35647C" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="120.39999999999998" y1="345.6" x2="120.39999999999998" y2="644.4" stroke="#35647C" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="110.39999999999998" y="495" font-size="15" fill="#35647C" font-weight="700" text-anchor="end" >盆长830*</text>
+<line x1="152.39999999999998" y1="644.4" x2="152.39999999999998" y2="692.4" stroke="#35647C" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="328.79999999999995" y1="644.4" x2="328.79999999999995" y2="692.4" stroke="#35647C" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="152.39999999999998" y1="692.4" x2="328.79999999999995" y2="692.4" stroke="#35647C" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="240.59999999999997" y="684.4" font-size="15" fill="#35647C" font-weight="700" text-anchor="middle" >盆深490*</text>
+<g data-object="S02.1" >
+<rect x="760" y="205" width="285" height="120" rx="14" fill="#F4E9D7" stroke="#A76A22" stroke-width="1.4"/>
+<rect x="760" y="205" width="7" height="120" rx="3" fill="#A76A22" stroke="#A76A22" stroke-width="0"/>
+<text x="782" y="239" font-size="21" fill="#A76A22" font-weight="700" text-anchor="start" >S02.1 → 30</text>
+<text x="782" y="270" font-size="16" fill="#24312F" font-weight="400" text-anchor="start" >水槽吊灯独立键</text>
+<text x="782" y="297" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >吊点不是盆中心</text>
+</g>
+<g data-object="S02.2" >
+<rect x="1065" y="205" width="285" height="120" rx="14" fill="#DDEDE8" stroke="#176B63" stroke-width="1.4"/>
+<rect x="1065" y="205" width="7" height="120" rx="3" fill="#176B63" stroke="#176B63" stroke-width="0"/>
+<text x="1087" y="239" font-size="21" fill="#176B63" font-weight="700" text-anchor="start" >S02.2 → 03+04</text>
+<text x="1087" y="270" font-size="16" fill="#24312F" font-weight="400" text-anchor="start" >03a/03b与04a/04b</text>
+<text x="1087" y="297" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >合并为一键</text>
+</g>
+<rect x="760" y="350" width="590" height="178" rx="14" fill="#F3E1DE" stroke="#A34B43" stroke-width="1.4"/>
+<rect x="760" y="350" width="7" height="178" rx="3" fill="#A34B43" stroke="#A34B43" stroke-width="0"/>
+<text x="782" y="384" font-size="21" fill="#A34B43" font-weight="700" text-anchor="start" >定位纠偏</text>
+<text x="782" y="415" font-size="16" fill="#24312F" font-weight="400" text-anchor="start" >30=(4560,1150)*，为04a/04b的Y中点</text>
+<text x="782" y="442" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >盆中心推算=(4360,1425)*，不是(4560,1150)</text>
+<text x="782" y="469" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >30相对盆轴：X+200、Y-275</text>
+<text x="782" y="496" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >带*均为V3参数推算，不是现场实测</text>
+<rect x="760" y="550" width="590" height="142" rx="14" fill="#FFFFFF" stroke="#A76A22" stroke-width="1.4"/>
+<rect x="760" y="550" width="7" height="142" rx="3" fill="#A76A22" stroke="#A76A22" stroke-width="0"/>
+<text x="782" y="584" font-size="21" fill="#A76A22" font-weight="700" text-anchor="start" >尚需选样与现场核对</text>
+<text x="782" y="615" font-size="16" fill="#24312F" font-weight="400" text-anchor="start" >吊灯外径/重量/下缘/基层：待确认</text>
+<text x="782" y="642" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >龙头中心/高度/伸出及操作包络：待确认</text>
+<text x="782" y="669" font-size="16" fill="#64716C" font-weight="400" text-anchor="start" >站立与弯腰范围：待试站，不填模拟净宽</text>
+<text x="760" y="735" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >俯视只表达已知的平面关系；不可从图上量取吊灯直径。</text>
+<text x="760" y="762" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >04a/04b保留并与03组同键；30独立由S02.1控制。</text>
+<line x1="48" y1="868" x2="1352" y2="868" stroke="#C8CEC8" stroke-width="1.2"/>
+<text x="48" y="898" font-size="15" fill="#64716C" font-weight="400" text-anchor="start" >返修核对图，非施工放线图；正式V4、V7和三维模型未修改。未确认项不得据此下单或施工。</text>
+</svg>
