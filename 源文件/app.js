@@ -14,7 +14,7 @@ function say(t){$('hmtoast').textContent=t;clearTimeout(timer);timer=setTimeout(
 function openDoc(src,n=1){
  if(!windows.has(src)){const obj=JSON.parse($('booksData').textContent)[src],b=atob(obj.data),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);windows.set(src,{url:URL.createObjectURL(new Blob([u],{type:'application/pdf'})),count:obj.count,name:obj.name})}
  const obj=windows.get(src);docSource=src;docPage=Math.max(1,Math.min(obj.count,+n||1));
- pdf.hidden=false;pdf.innerHTML='<div class="hp">'+[['图纸','原设计'],['V7','水电 V7'],['V4','照明 V4']].map(([k,n])=>$bar('doc:'+k+':1',n,src===k)).join('')+'<span style="flex:1"></span>'+$bar('prev','上一页')+'<input id="pageNo" type="number" min="1" max="'+obj.count+'" value="'+docPage+'" aria-label="跳至页码"> / '+obj.count+$bar('next','下一页')+'<a href="'+obj.url+'" download="'+esc(obj.name)+'.pdf">保存 PDF</a>'+$bar('close','关闭')+'</div><iframe title="'+esc(obj.name)+'" src="'+obj.url+'#page='+docPage+'&view=Fit"></iframe>';
+ pdf.hidden=false;pdf.innerHTML='<div class="hp">'+[['图纸','原设计'],['V7','水电 V7'],['V5','照明施工'],['控制','开关控制']].map(([k,n])=>$bar('doc:'+k+':1',n,src===k)).join('')+'<span style="flex:1"></span>'+$bar('prev','上一页')+'<input id="pageNo" type="number" min="1" max="'+obj.count+'" value="'+docPage+'" aria-label="跳至页码"> / '+obj.count+$bar('next','下一页')+'<a href="'+obj.url+'" download="'+esc(obj.name)+'.pdf">保存 PDF</a>'+$bar('close','关闭')+'</div><iframe title="'+esc(obj.name)+'" src="'+obj.url+'#page='+docPage+'&view=Fit"></iframe>';
  $('pageNo').onchange=e=>openDoc(src,e.target.value)
 }
 function fit(){
@@ -90,21 +90,21 @@ bar.addEventListener('change',e=>{if(e.target.id==='close2103')near2103(e.target
 function topbar(){
  nav.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));
  const btn=(key,name)=>$bar('view:'+key,name,viewGoal===key);
- bar.innerHTML=btn('2d','2D 平面')+btn('split','分屏')+btn('3d','3D 鸟瞰')+'<i class="barsep"></i>'+$bar('fit','全屋')+(mode==='home'?nearOpts():'')+(['home','finishes'].includes(mode)?$bar('wood','木作配色',mode==='finishes'):'')+(mode==='home'||mode==='ref'?$bar('dims',showDims?'收起尺寸':'显示尺寸',showDims)+$bar('overlay','原图叠合',A.underlay?.visible):'')+(['electric','lights','sensors'].includes(mode)?$bar('names',showNames?'收起编号':'显示编号',showNames):'')+(mode==='lines'?$bar('perspective','3D 管线透视'):'')+'<div class="tail"><span class="sub">'+((mode==='home'||mode==='finishes')?'木地板通铺 · 胡桃木柜 · 绿箭头为正面':mode==='lines'?'图集预排路径 · 按分图复核':mode==='scene'?'灯效模拟 · 未连接实际设备':'点位以毫米存储 · 以图册标注为准')+'</span>'+$bar('doc:图纸:5','设计原图',false,'doc')+$bar('doc:V7:1','水电 95 页',false,'doc')+$bar('doc:V4:1','照明 38 页',false,'doc')+'</div>'
+ bar.innerHTML=btn('2d','2D 平面')+btn('split','分屏')+btn('3d','3D 鸟瞰')+'<i class="barsep"></i>'+$bar('fit','全屋')+(mode==='home'?nearOpts():'')+(['home','finishes'].includes(mode)?$bar('wood','木作配色',mode==='finishes'):'')+(mode==='home'||mode==='ref'?$bar('dims',showDims?'收起尺寸':'显示尺寸',showDims)+$bar('overlay','原图叠合',A.underlay?.visible):'')+(['electric','lights','sensors'].includes(mode)?$bar('names',showNames?'收起编号':'显示编号',showNames):'')+(mode==='lines'?$bar('perspective','3D 管线透视'):'')+'<div class="tail"><span class="sub">'+((mode==='home'||mode==='finishes')?'木地板通铺 · 胡桃木柜 · 绿箭头为正面':mode==='lines'?'图集预排路径 · 按分图复核':mode==='scene'?'灯效模拟 · 未连接实际设备':'点位以毫米存储 · 以图册标注为准')+'</span>'+$bar('doc:图纸:5','设计原图',false,'doc')+$bar('doc:V7:1','水电 95 页',false,'doc')+$bar('doc:V5:1','照明施工',false,'doc')+$bar('doc:控制:1','开关控制',false,'doc')+'</div>'
 }
 function head(k,t,x){return '<div class="head"><div class="kicker">'+k+'</div><h2>'+t+'</h2>'+(x?'<div class="desc">'+x+'</div>':'')}
 function body(h,b,f=''){document.body.classList.add('hmDocked');dock.hidden=false;dock.innerHTML=h+'</div><div class="body" id="list2103">'+b+'</div>'+(f?'<div class="foot">'+f+'</div>':'')}
 function options(rows,current){return [all,...new Set(rows)].map(t=>'<option '+(t===current?'selected':'')+'>'+esc(t)+'</option>').join('')}
 function inMode(r){
  if(mode==='electric')return r.source==='V7';
- if(mode==='lights')return r.source==='V4'&&['灯具','灯带','开关','无线键'].includes(r.category);
- if(mode==='sensors')return r.source==='V4'&&!['灯具','灯带','开关','无线键'].includes(r.category);
+ if(mode==='lights')return r.source==='V5'&&['灯具','灯带','开关','无线键','浴霸','预留'].includes(r.category);
+ if(mode==='sensors')return r.source==='V5'&&!['灯具','灯带','开关','无线键','浴霸','预留'].includes(r.category);
  return false
 }
 function rows(){return R.filter(r=>inMode(r)&&(typ===all||r.category===typ)&&(zone===all||r.zone===zone)&&(!search||[r.name,r.category,r.zone,r.id,r.detail].join(' ').toLowerCase().includes(search.toLowerCase())))}
 function pickList(){
  const rr=R.filter(inMode);
- const cfg=mode==='electric'?['POWER & WATER    /    V7','全屋水电','插座、给排水、网络与预留口。点编号看具体用途，柜内电源按检修位置预排。']:mode==='lights'?['LIGHTING    /    V4','照明与开关','35 套点灯与 9 组灯带。选开关看分键，选灯具查控制关系。']:['SMART HOME    /    V4','感应与窗帘','门磁判断开关门，传感器判断明暗和经过。感应点可单独编辑坐标。'];
+ const cfg=mode==='electric'?['POWER & WATER    /    V7','全屋水电','插座、给排水、网络与预留口。点编号看具体用途，柜内电源按检修位置预排。']:mode==='lights'?['LIGHTING    /    V5','照明与开关','32 套灯具、8 组灯带，另有两处浴霸。选开关可按键试灯。']:['SMART HOME    /    V5','感应与窗帘','门磁判断开关门，传感器判断明暗和经过。感应点可单独编辑坐标。'];
  body(head(...cfg)+'<input id="search2103" aria-label="搜索点位" placeholder="搜索编号、房间或用途" value="'+esc(search)+'"><div class="pair"><select id="zone2103" aria-label="分区">'+options(rr.map(r=>r.zone),zone)+'</select><select id="type2103" aria-label="类别">'+options(rr.map(r=>r.category),typ)+'</select></div>','','左上为入户方向 · X 向右，Y 向下 · H 为标高');
  $('search2103').oninput=e=>{search=e.target.value;chosen=null;drawList()};
  $('zone2103').onchange=e=>{zone=e.target.value;chosen=null;drawList();fit()};
@@ -115,12 +115,21 @@ function drawList(){
  const matches=rows(),r=chosen;
  let detail='';
  if(r){
-  const e=native(r),gone=!!r.nativeId&&!e,[x,y,z]=coords(r),autoH=(!z&&r.source==='V4')?r.heightLabel||(['灯带','灯具','感应'].includes(r.category)?'顶装':'待定'):(!z&&r.category==='待复核'?'待复测':''),h=autoH||(r.heightLabel&&r.z===z?r.heightLabel:z==null?'待量':('H '+z+' mm'));
+  const e=native(r),gone=!!r.nativeId&&!e,[x,y,z]=coords(r),autoH=(!z&&r.source==='V5')?r.heightLabel||(['灯带','灯具','感应'].includes(r.category)?'顶装':'待定'):(!z&&r.category==='待复核'?'待复测':''),h=autoH||(r.heightLabel&&r.z===z?r.heightLabel:z==null?'待量':('H '+z+' mm'));
   const control=[...(r.controls||[]),...(r.wirelessGroups||[])];
   const g=control.length?control:r.group?[r.group]:[];
-  detail='<div class="card '+(r.category==='待复核'?'warn':'')+'"><div class="kicker">'+esc(r.id)+' &nbsp;／&nbsp; '+esc(r.zone)+'</div><h3>'+esc(r.name)+'</h3><p>'+esc(r.detail)+'</p><div class="pair">'+$bar('doc:'+r.source+':'+r.page,r.source+' 第 '+r.page+' 页',1)+(r.locationPage?$bar('doc:V4:'+r.locationPage,'定位图'):'')+$bar('goto','定位')+'</div>';
+  detail='<div class="card '+(r.category==='待复核'?'warn':'')+'"><div class="kicker">'+esc(r.id)+' &nbsp;／&nbsp; '+esc(r.zone)+'</div><h3>'+esc(r.name)+'</h3><p>'+esc(r.detail)+'</p><div class="pair">'+$bar('doc:'+(r.book||r.source)+':'+r.page,'查图 · '+r.page+' 页',1)+$bar('goto','定位')+'</div>';
   if(r.id==='S01')detail+='<div class="pair">'+$bar('scene:1','左上 · 回家')+$bar('scene:11','右上 · 离家')+'</div>';
-  if(g.length)detail+='<div class="stack">'+g.map(t=>$bar('lamp:'+t,t+' '+(R.find(a=>a.group===t)?.name||'灯组').replace(/灯带$/,'')+(r.wirelessGroups?.includes(t)?' · 无线':''))).join('')+'</div>';
+  if(r.keys) {
+   const keys=r.keys.map((values,index)=>{
+    const label='第 '+(index+1)+' 键';
+    if(!values.length)return '<p>'+label+' · 空</p>';
+    const names=values.map(id=>R.find(v=>v.group===String(id).padStart(2,'0'))?.name||id);
+    const target=values.map(id=>String(id).padStart(2,'0')).join(',');
+    return $bar('key:'+target,label+' · '+names.join('＋')+(r.wirelessGroups?.includes(target)?' · 无线':''));
+   });
+   detail+='<div class="stack">'+keys.join('')+'</div>';
+  } else if(g.length)detail+='<div class="stack">'+g.map(t=>$bar('lamp:'+t,t+' '+(R.find(a=>a.group===t)?.name||'灯组').replace(/灯带$/,'')+(r.wirelessGroups?.includes(t)?' · 无线':''))).join('')+'</div>';
   detail+='<p>'+esc(h)+(e?.pts?' · 可在精细编辑中拖动折点':'')+'</p>';
   if(gone)detail+='<p>此点已在当前方案中删除，图集保留为历史基准。</p>';
   else if(Number.isFinite(x)&&Number.isFinite(y)){
@@ -146,20 +155,20 @@ function routes(){
  let lines=getLines();
  const seen=new Set();
  const list=lines.map((p,i)=>'<button class="item" data-a="route:'+i+'"><span class="tag" style="--ink:'+p.color+'">'+esc(p.short)+'</span><span><b>'+esc(p.title)+'</b><small>'+esc(p.meta)+'</small></span></button>').join('');
- body(head('REFERENCE LINES    /    2103','管线与控制关系','图集走向仅供协调，虚线含待核路线或信号。网线与强电、冷水与照明线两处并行段需现场复核。')+'<div class="stack">'+Object.keys(buttons).map(k=>$bar('system:'+k,buttons[k],activeLines===k)).join('')+'</div><div class="pair">'+$bar('doc:V7:2','V7 走线原图')+$bar('doc:V4:5','V4 照明原图')+'</div>','<div class="card warn">原图参考层保留图集折点。精细编辑里的管线可单独改，待测的主卫排水只作参考。电竞桌网线与强电、冷水与照明的部分平行段需分开复核，勿按示意折线开槽。</div>'+list,'选一条查看范围 · 3D 透视查看已建模的线路');
+ body(head('REFERENCE LINES    /    2103','管线与控制关系','图集走向仅供协调，虚线含待核路线或信号。网线与强电、冷水与照明线两处并行段需现场复核。')+'<div class="stack">'+Object.keys(buttons).map(k=>$bar('system:'+k,buttons[k],activeLines===k)).join('')+'</div><div class="pair">'+$bar('doc:V7:2','V7 走线原图')+$bar('doc:V5:5','V5 照明原图')+'</div>','<div class="card warn">原图参考层保留图集折点。精细编辑里的管线可单独改，待测的主卫排水只作参考。电竞桌网线与强电、冷水与照明的部分平行段需分开复核，勿按示意折线开槽。</div>'+list,'选一条查看范围 · 3D 透视查看已建模的线路');
  stamp=''
 }
 function getLines(){
  const arr=[];
  if(activeLines==='signal'){
-  for(const l of data.signals)arr.push({pts:l.pts,color:l.color,dash:l.signal,short:l.name,title:l.groups.map(g=>R.find(e=>e.group===g)?.name||g).join('、'),meta:'V4 · 第 '+l.page+' 页 · '+(l.signal?'信号':'灯控关系')});
+  for(const l of data.signals)arr.push({pts:l.pts,color:l.color,dash:l.signal,short:l.name,title:l.groups.map(g=>R.find(e=>e.group===g)?.name||g).join('、'),meta:'V5 · 第 '+l.page+' 页 · '+(l.signal?'信号':'灯控关系')});
   return arr
  }
  for(const r of data.routes){
   if(activeLines!=='all'&&activeLines!==r.sys&&!(activeLines==='water'&&['cold','hot'].includes(r.sys)))continue;
   arr.push({pts:r.pts,color:pathColor[r.key]||pathColor[r.sys],dash:r.dashed,short:r.circuit,title:r.label,meta:'V7 · 第 2 页 · '+(r.via==='ceil'?'走顶':'走地')+(r.dashed?' · 原图虚线':'')})
  }
- if(['light','all'].includes(activeLines))for(const p of data.paths)for(const [j,pts] of [p.pts,...p.branches].entries())arr.push({pts,color:p.color,short:p.id,title:p.name+(j?' 支线':''),meta:'V4 · 第 5 页 · 走顶'});
+ if(['light','all'].includes(activeLines))for(const p of data.paths)for(const [j,pts] of [p.pts,...p.branches].entries())arr.push({pts,color:p.color,short:p.id,title:p.name+(j?' 支线':''),meta:'控制 · 第 5 页 · 走顶'});
  return arr
 }
 let selectedLine=-1;
@@ -185,19 +194,21 @@ function lampPreview(index){
 }
 function scenes(){
  const sel=SS[scene],on=lightSet();
- body(head('MI HOME    /    12 SCENES','米家场景模拟','只在网页内试灯，不操作实际设备。首次从夜间熄灯开始，未指定灯组保留上一次状态。')+'<div class="pair">'+$bar('dark','夜间全熄')+$bar('day','白天')+$bar('doc:V4:29','看原表')+'</div>',
+ body(head('MI HOME    /    12 SCENES','米家场景模拟','只在网页内试灯，不操作实际设备。首次从夜间熄灯开始，未指定灯组保留上一次状态。')+'<div class="pair">'+$bar('dark','夜间全熄')+$bar('day','白天')+$bar('doc:控制:6','查场景表')+'</div>',
  (sel?'<div class="card"><b>'+esc(sel.name)+'</b><p>'+esc(sel.detail)+'</p><small>当前点亮　'+esc(on.join('、')||'无')+'</small></div>':'')+'<div class="stack">'+SS.map((v,i)=>$bar('scene:'+i,v.name,i===scene)).join('')+'</div><h3>逐组试灯</h3><div class="stack">'+[...new Set(R.map(r=>r.group).filter(Boolean))].sort().map(g=>$bar('lamp:'+g,g+' '+R.find(e=>e.group===g).name,false,on.includes(g)?'isOn':'')).join('')+'</div>',
- '本页按 V4 分组模拟 · 通用 3D 开关只演示整组')
+ '本页按 V5 分组模拟 · 通用 3D 开关只演示整组')
 }
 function lamp(g){
+ const targets=g.split(',');
  const go=()=>{if(!lightPreview){S.lighting.time=19.5;S.setLighting();S.setAllLamps(false);lightPreview=true}
-  groupLight(g,!lightSet().includes(g));D.markLights();S.renderNow();stamp='';if(mode==='scene'){scene=-1;scenes()}else say(g+' 组已'+(lightSet().includes(g)?'点亮':'关闭')+'，切到 3D 可查看灯效')
+  const lit=lightSet(),on=!targets.every(id=>lit.includes(id));
+  targets.forEach(id=>groupLight(id,on));D.markLights();S.renderNow();stamp='';if(mode==='scene'){scene=-1;scenes()}else say(targets.join('、')+' 组已'+(on?'点亮':'关闭')+'，切到 3D 可查看灯效')
  };
  if(!S.ready||A.view==='2d'||A.transitioning)changeView('split',go);else go()
 }
 function docs(){
- const index=[['原设计 · 9 页','图纸',[[1,'原始结构与尺寸'],[3,'原始吊顶'],[5,'家具布置与原始选型'],[9,'新建墙体']]],['全屋水电 · 95 页','V7',[[1,'点位平面'],[2,'走线与走水'],[3,'全册目录'],[4,'玄关'],[5,'岛台与烟灶'],[12,'水槽柜与设备'],[16,'厨下水路串联'],[27,'冰箱与洗烘'],[30,'次卫干区'],[35,'电竞房'],[42,'衣帽间'],[47,'主卧'],[61,'主卫外盆与马桶'],[64,'800 库与网络'],[67,'沙发墙茶吧'],[75,'电视墙'],[79,'阳台'],[85,'主卫排水待测'],[92,'备选存档 · 不计入本版']]],['米家照明 · 38 页','V4',[[1,'全册目录'],[2,'全屋灯位'],[3,'开关布局'],[4,'感应与窗帘'],[5,'照明走线'],[6,'公共区灯位'],[11,'家政与私区灯位'],[19,'立面定位'],[22,'按键分工'],[24,'点灯表'],[27,'灯带驱动'],[29,'米家场景'],[33,'按键连线'],[37,'玄关、餐区面板'],[38,'开关合并取舍']]]];
- body(head('DRAWINGS    /    142 PAGES','图纸与待核项','原设计用于对照。柜体、设备和开关有更新时，优先看水电 V7 与照明 V4。'),
+ const index=[['原设计 · 9 页','图纸',[[1,'原始结构与尺寸'],[3,'原始吊顶'],[5,'家具布置与原始选型'],[9,'新建墙体']]],['全屋水电 · 95 页','V7',[[1,'点位平面'],[2,'走线与走水'],[3,'全册目录'],[4,'玄关'],[5,'岛台与烟灶'],[12,'水槽柜与设备'],[16,'厨下水路串联'],[27,'冰箱与洗烘'],[30,'次卫干区'],[35,'电竞房'],[42,'衣帽间'],[47,'主卧'],[61,'主卫外盆与马桶'],[64,'800 库与网络'],[67,'沙发墙茶吧'],[75,'电视墙'],[79,'阳台'],[85,'主卫排水待测'],[92,'备选存档 · 不计入本版']]],['照明施工 · V5','V5',[[1,'全屋灯位'],[2,'厨房和玄关'],[3,'餐客厅'],[4,'阳台和洗烘'],[5,'电竞房和 800 库'],[6,'衣帽间和主卧'],[7,'两卫和外盆'],[8,'照明设备表']]],['开关控制 · V5','控制',[[1,'全屋开关'],[2,'厨餐客开关'],[3,'阳台、洗烘、电竞与 800 库'],[4,'卧室、两卫与 J3'],[5,'回路'],[6,'米家场景与感应']]]];
+ body(head('DRAWINGS    /    2103','图纸与待核项','原设计用于对照。柜体、设备和开关有更新时，水电、照明和开关分册查阅。'),
  '<div class="card warn"><b>本版是设计预览</b><p>主卫外盆排水、坑距及渗漏需现场复核。隐藏门朝内开，门轴和门套暂排。房间净面积由模型计算，不作为产权数据。</p>'+$bar('doc:V7:85','查看排水待核页')+'</div>'+
  index.map(([n,src,ls])=>'<h3>'+n+'</h3>'+ls.map(([p,n])=>'<button class="item" data-a="doc:'+src+':'+p+'"><span class="tag">'+String(p).padStart(2,'0')+'</span><b>'+n+'</b></button>').join('')).join('')+'<h3>建模说明</h3>'+[...P().comments.map(v=>v.text),...data.notes].map(t=>'<p>'+esc(t)+'</p>').join(''),
  '原图与图集已内置，可离线查看和保存')
@@ -215,7 +226,7 @@ function enter(m,cb){
  if(A.underlay){A.underlay.visible=false;D.emit('underlay')}
  if(m==='edit'){
    ++gen;viewGoal=A.view;topbar();D.requestDraw();
-   if(last&&native(last)){D.setLayer('mep');q('#leftPanel [data-tab="mep"]')?.click();D.mepState.on=false;D.select('elec',native(last).id);D.requestDraw();say(last.id+' · '+last.name+'　｜　符号为通用型，接线与分键查 '+last.source+' 第 '+last.page+' 页');changeView('2d',()=>focus(last))}
+   if(last&&native(last)){D.setLayer('mep');q('#leftPanel [data-tab="mep"]')?.click();D.mepState.on=false;D.select('elec',native(last).id);D.requestDraw();say(last.id+' · '+last.name+'　｜　符号为通用型，接线与分键查 '+(last.book||last.source)+' 第 '+last.page+' 页');changeView('2d',()=>focus(last))}
    else{setTimeout(fit,180);if(cb)cb()}
    return
  }
@@ -241,7 +252,7 @@ function render(){
   getLines().forEach((p,i)=>{const sel=selectedLine===i,op=selectedLine<0||sel?1:.16;html+=line(p.pts,'#fff',sel?6:4,p.dash,op*.88)+line(p.pts,p.color,sel?3.5:2.3,p.dash,op)});
  }else{
   const sceneOn=mode==='scene'?lightSet():null;
-  if(chosen){const groups=chosen.group?[chosen.group]:chosen.controls||[];for(const l of data.signals)if(l.groups.some(g=>groups.includes(g)))html+=line(l.pts,l.color,2,l.signal,.8)}
+  if(chosen){const groups=chosen.group?[chosen.group]:[...(chosen.controls||[]),...(chosen.wirelessGroups||[])];for(const l of data.signals)if(l.groups.some(g=>groups.includes(g)))html+=line(l.pts,l.color,2,l.signal,.8)}
   const occupied=[];
   const vis=sceneOn?R.filter(r=>r.group):rows();
   if(chosen){vis.sort((a,b)=>Number(b===chosen)-Number(a===chosen))}
@@ -289,7 +300,7 @@ function event(e){
  else if(k==='reset'){D.undo();drawList();stamp=''}
  else if(k==='inspect')enter('edit');
  else if(k==='scene')lampPreview(+a);
- else if(k==='lamp')lamp(a);
+ else if(k==='lamp'||k==='key')lamp(a);
  else if(k==='day'||k==='dark'){
   const go=()=>{scene=-1;lightPreview=k==='dark';S.lighting.time=lightPreview?20.5:14;S.setLighting();S.setAllLamps(false);D.markLights();scenes();stamp=''};
   if(A.view==='2d'||!S.ready)changeView('3d',go);else go()

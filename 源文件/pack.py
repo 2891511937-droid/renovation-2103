@@ -54,7 +54,7 @@ sub('function yU(t,e){',read('details.js')+'\n'+read('fixtures.js')+'\n'+read('m
 sub('if(t.type==="free"||c&&oO(n,t,c))return','if(newFurniture3(n,t))return n;if(t.type==="free"||c&&oO(n,t,c))return')
 assert html.count('walnut2103(u,t)')==2
 html=html.replace('walnut2103(u,t)','walnut2103(u,t);originalSurface3(u,t)')
-sub('const r=-.054,l=s.h/1e3;if(o.wall){','const r=["uE16F","uE16N"].includes(s.ref2103)?.046:s.ref2103?.startsWith("V4-S")?.006:-.054,l=s.h/1e3;if(o.wall){')
+sub('const r=-.054,l=s.h/1e3;if(o.wall){','const r=["uE16F","uE16N"].includes(s.ref2103)?.046:s.ref2103?.startsWith("V5-S")?.006:-.054,l=s.h/1e3;if(o.wall){')
 sub('const d=s.kind==="panel"||s.kind==="weak",p=bs.includes(s.kind);','const d=s.kind==="panel"||s.kind==="weak"&&s.ref2103!=="uE16F",p=bs.includes(s.kind);')
 sub('case"mobileDisplay":l(-o,-a,i,Math.min(100,s),4,"#293443"),c(0,-a+100,0,a),c(-o*.65,a-30,o*.65,a-30);break;', '''case"mobileDisplay":{const z=e.w>1400?-64:-33;l(-o,z-23,i,46,5,"#24282b");for(const x of [-i*.261,i*.261])l(x-19,-a,38,s,9,"#71777b");t.fillStyle="#147464";t.beginPath();t.moveTo(-60,z+60);t.lineTo(60,z+60);t.lineTo(0,z+125);t.closePath();t.fill();break}''')
 sub('case"washerTower":return c(-o,-a,i,s,20,r),u(0,s*.05,l*.3),u(0,s*.05,l*.18),f(-o,-a+60,o,-a+60),!0;','''case"washerTower":return c(-o,-a,i,s,20,r),u(0,s*.05,l*.3),u(0,s*.05,l*.18),f(-o,a-32,o,a-32),t.fillStyle="#147464",t.beginPath(),t.moveTo(-62,a-103),t.lineTo(62,a-103),t.lineTo(0,a-40),t.closePath(),t.fill(),!0;''')
@@ -67,7 +67,7 @@ sub('const d=le(a,.06,.28,.22,0,c-.92,0,C("#1f2226",.4,.6,{side:Gt}));d.castShad
 sub('O(t,n+.02,.04,i+.02,0,s-.04,0,C("#e9e6e1",.3))','O(t,n+.02,.04,i+.02,0,s-.04,0,C("#e6e6e3",.3))')
 sub('fabric:["#d9a441","#2f7470","#b8582f","#8c6f4e"]','fabric:["#e0dfdc","#52645e","#995245","#846c56"]')
 sub('<body>','<style>'+read('skin.css')+'</style><body>')
-nav="""<div id="hmnav"><div class="sig"><svg viewBox="0 0 32 32" fill="none" stroke-width="1.7"><path d="M2 29V11L16 3l14 8v18H2Zm6-1V13l8-5 8 5v15M8 17h9v12m0-8h7"/></svg><div><b><span class="long">万科金色梦想　</span>2103</b><small>RESIDENCE　/　03</small></div></div><nav>"""
+nav="""<div id="hmnav"><div class="sig"><svg viewBox="0 0 32 32" fill="none" stroke-width="1.7"><path d="M2 29V11L16 3l14 8v18H2Zm6-1V13l8-5 8 5v15M8 17h9v12m0-8h7"/></svg><div><b><span class="long">万科金色梦想　</span>2103</b><small>V3 / LIGHTING V5</small></div></div><nav>"""
 for mid,label in [('home','全屋预览'),('lights','灯位与开关'),('electric','水电点位'),('sensors','感应与窗帘'),('lines','管线'),('scene','试灯'),('ref','图集与说明')]:
     nav+='<button data-mode="'+mid+'">'+label+'</button>'
 nav+='</nav><div class="sep2103"></div><button data-a="save" class="hmSave">保存方案</button><button data-mode="edit" class="hmEdit">精细编辑</button></div><div id="hmbar"></div>'
@@ -78,7 +78,7 @@ def data(k,n):
     return '<script type="application/json" id="'+k+'">'+read(n).replace('<',r'\u003c')+'</script>'
 sub('</body>', '<div id="hmtoast"></div><div id="hmpdf" hidden></div>'+data('projectData','project.json')+data('booksData','docs.json')+'<script>window.addEventListener("DOMContentLoaded",function(){\n'+read('app.js')+'\n});</script></body>')
 html+='\n<!-- house-plan-designer · https://github.com/ZWD11/house-plan-designer\n'+read('house-plan-designer-LICENSE.txt')+'\n-->\n'
-out=here/'home.html'
+out=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else here/'home.html'
 out.write_text(html,encoding='utf8')
 print('2103',out.stat().st_size)
 

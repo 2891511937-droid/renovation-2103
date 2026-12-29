@@ -107,7 +107,7 @@ note(2730,3470,'电竞房东侧按业主确认保留梁下敞开，房门单独�
 note(4060,5200,'800 库以柜板围合，北口为柜门。白模只确认下方短段承重，薄板仅表达柜体边界。')
 note(3440,1940,'次卫西窗下端 Y1920 与相邻厨房南墙内面 Y1950 各有独立基准，差 30 mm，不合并刻度。')
 note(4215,855,'墙厚、窗高和设备进深取原图或既有白模。承重属性只作保护性显示，拆改须查结构图。')
-note(5860,2810,'主灯及灯槽按米家 V4，吊顶和风口结合原天花图估位。图内管线为协调示意，切勿据模型自动排布开槽。')
+note(5860,2810,'主灯及灯槽按米家 V5，吊顶和风口结合原天花图估位。图内管线为协调示意，切勿据模型自动排布开槽。')
 dims=[]
 def dim(name,line,at,start,segments):
     dims.append({'name':name,'line':line,'at':at,'from':start,'segs':segments,'ref':'face','tol':30})
@@ -132,7 +132,7 @@ l=part('lighting')
 elec=u.get('elec',[])+l.get('elec',[])
 recs=u.get('records',[])+l.get('records',[])
 for r in recs:
-    if r['source']=='V4':
+    if r['source']=='V5':
         v={'M1':'uE08M','M2':'uE09M','M3':'uE11M','M4':'uE19M','M5':'uE19N','G':'uE03D'}.get(r['id'])
         if v:r['nativeId']=v
 import lighting
@@ -156,13 +156,13 @@ for z in u.get('custom',[]):
 for trunk in l.get('paths',[]):
     for j,path in enumerate([trunk['pts']]+trunk.get('branches',[])):
         if j and trunk['id'] in ('L3','L4'):continue
-        custom.append(dict(pts=path,sys='light',via='ceil',label='V4 · '+trunk['id']+' '+trunk['name']+(' 支线' if j else ''),circuit=trunk['id']))
-spec=dict(name='万科金色梦想 2103 · 中古住宅 · 木作 V2',height=2700,phase='renovate',walls=walls,rooms=rooms,structs=structs,beams=beams,underlay=load('ref.json'),comments=comments,dims=dims,autoElec=False,furniture=arch+f.get('furniture',[]),elec=elec,look={'style':'real','palette':'midcentury','round':True,'labels':True},mep={'power':'floor','water':'floor','floorStyle':'ortho','custom':custom})
+        custom.append(dict(pts=path,sys='light',via='ceil',label='V5 · '+trunk['id']+' '+trunk['name']+(' 支线' if j else ''),circuit=trunk['id']))
+spec=dict(name='万科金色梦想 2103 · 中古住宅 V3 · 照明 V5',height=2700,phase='renovate',walls=walls,rooms=rooms,structs=structs,beams=beams,underlay=load('ref.json'),comments=comments,dims=dims,autoElec=False,furniture=arch+f.get('furniture',[]),elec=elec,look={'style':'real','palette':'midcentury','round':True,'labels':True},mep={'power':'floor','water':'floor','floorStyle':'ortho','custom':custom})
 for i,ident in enumerate(['','E05L','E05M','E15F1','E15F2','E15F3','E14D']):
     if ident:structs[i]['ref2103']=ident
 for r in recs:
     if r['id'] in ('E05L','E05M','E15F1','E15F2','E15F3','E14D'):r['structRef']=r['id']
-u.setdefault('notes',[]).append('管线页保留 V7 原图 66 条参考折线及 V4 四条主线、支线。3D 端点按洗烘、帘机、浓水分图校准，未把地台低压接入、四条设备短接、待核虚线和穿结构示意的两条支线直接当成管线。')
+u.setdefault('notes',[]).append('管线页保留 V7 原图 66 条参考折线及 V5 四条主线、支线。3D 端点按洗烘、帘机、浓水分图校准，未把地台低压接入、四条设备短接、待核虚线和穿结构示意的两条支线直接当成管线。')
 wood='#704b37'
 board='#cdb291'
 for el in spec['furniture']:
@@ -184,5 +184,5 @@ revise.apply(spec,recs,f['notes'])
 save('spec.json',spec)
 save('project.json',dict(views=load('views.json'),records=recs,signals=lighting.signal_lines(),routes=u.get('routes',[]),paths=l.get('paths',[]),notes=f.get('notes',[])+u.get('notes',[])+l.get('notes',[]),meta={k:v for k,v in l.items() if k not in ('notes','elec','records','paths')}))
 print('N furniture, elec, records',len(spec['furniture']),len(elec),len(recs))
-subprocess.run([sys.executable,'-X','utf8','-B',str(s/'scripts/build.py'),str(here/'spec.json'),'-o',str(here/'base.html')],check=True)
+subprocess.run([sys.executable,'-X','utf8','-B',str(s/'scripts/build.py'),str(here/'spec.json'),'--template',str(here/'base.html'),'-o',str(here/'base.html')],check=True)
 
