@@ -20,14 +20,21 @@ const deviceSheets={
  S01:37,S02:22,S03:37,S04:37,S05:40,S06:19,S07:12,S08:13,S09:14,S10:14,S11:20,
  S12:18,S13:40,S14:37,K:7,T:8,BH01:18,BH02:12,'27':18,'31':39,'32':40,J3:26,R23:26,HUB:30,
 };
+// Original V7 record anchors are retained in the model data.
+function waterPage(page) {
+ if(page>=67&&page<=74)return page-37;
+ if(page>=30&&page<=66)return page+8;
+ return page;
+}
 function recordSheet(record) {
+ if(record.source==='V7')return ['V7',waterPage(record.page)];
  if(record.source!=='V5')return [record.source,record.page];
  return ['详照',deviceSheets[record.id]??lightingSheets[record.group]??4];
 }
 function openDoc(src,n=1){
  if(!windows.has(src)){const obj=JSON.parse($('booksData').textContent)[src],b=atob(obj.data),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);windows.set(src,{url:URL.createObjectURL(new Blob([u],{type:'application/pdf'})),count:obj.count,name:obj.name})}
  const obj=windows.get(src);docSource=src;docPage=Math.max(1,Math.min(obj.count,+n||1));
- pdf.hidden=false;pdf.innerHTML='<div class="hp">'+[['图纸','原设计'],['V7','水电 V7'],['详照','照明详细']].map(([k,n])=>$bar('doc:'+k+':1',n,src===k)).join('')+'<span style="flex:1"></span>'+$bar('prev','上一页')+'<input id="pageNo" type="number" min="1" max="'+obj.count+'" value="'+docPage+'" aria-label="跳至页码"> / '+obj.count+$bar('next','下一页')+'<a href="'+obj.url+'" download="'+esc(obj.name)+'.pdf">保存 PDF</a>'+$bar('close','关闭')+'</div><iframe title="'+esc(obj.name)+'" src="'+obj.url+'#page='+docPage+'&view=Fit"></iframe>';
+ pdf.hidden=false;pdf.innerHTML='<div class="hp">'+[['图纸','原设计'],['V7','水电 V7.1'],['详照','照明详细']].map(([k,n])=>$bar('doc:'+k+':1',n,src===k)).join('')+'<span style="flex:1"></span>'+$bar('prev','上一页')+'<input id="pageNo" type="number" min="1" max="'+obj.count+'" value="'+docPage+'" aria-label="跳至页码"> / '+obj.count+$bar('next','下一页')+'<a href="'+obj.url+'" download="'+esc(obj.name)+'.pdf">保存 PDF</a>'+$bar('close','关闭')+'</div><iframe title="'+esc(obj.name)+'" src="'+obj.url+'#page='+docPage+'&view=Fit"></iframe>';
  $('pageNo').onchange=e=>openDoc(src,e.target.value)
 }
 function fit(){
@@ -169,7 +176,7 @@ function routes(){
  let lines=getLines();
  const seen=new Set();
  const list=lines.map((p,i)=>'<button class="item" data-a="route:'+i+'"><span class="tag" style="--ink:'+p.color+'">'+esc(p.short)+'</span><span><b>'+esc(p.title)+'</b><small>'+esc(p.meta)+'</small></span></button>').join('');
- body(head('REFERENCE LINES    /    2103','管线与控制关系','图集走向仅供协调，虚线含待核路线或信号。网线与强电、冷水与照明线两处并行段需现场复核。')+'<div class="stack">'+Object.keys(buttons).map(k=>$bar('system:'+k,buttons[k],activeLines===k)).join('')+'</div><div class="pair">'+$bar('doc:V7:2','V7 走线原图')+$bar('doc:详照:5','照明回路')+'</div>','<div class="card warn">原图参考层保留图集折点。精细编辑里的管线可单独改，待测的主卫排水只作参考。电竞桌网线与强电、冷水与照明的部分平行段需分开复核，勿按示意折线开槽。</div>'+list,'选一条查看范围 · 3D 透视查看已建模的线路');
+ body(head('REFERENCE LINES    /    2103','管线与控制关系','图集走向仅供协调，虚线含待核路线或信号。网线与强电、冷水与照明线两处并行段需现场复核。')+'<div class="stack">'+Object.keys(buttons).map(k=>$bar('system:'+k,buttons[k],activeLines===k)).join('')+'</div><div class="pair">'+$bar('doc:V7:2','V7.1 走线总图')+$bar('doc:详照:5','照明回路')+'</div>','<div class="card warn">原图参考层保留图集折点。精细编辑里的管线可单独改，待测的主卫排水只作参考。电竞桌网线与强电、冷水与照明的部分平行段需分开复核，勿按示意折线开槽。</div>'+list,'选一条查看范围 · 3D 透视查看已建模的线路');
  stamp=''
 }
 function getLines(){
@@ -221,7 +228,7 @@ function lamp(g){
  if(!S.ready||A.view==='2d'||A.transitioning)changeView('split',go);else go()
 }
 function docs(){
- const index=[['原设计 · 9 页','图纸',[[1,'原始结构与尺寸'],[3,'原始吊顶'],[5,'家具布置与原始选型'],[9,'新建墙体']]],['全屋水电 · 95 页','V7',[[1,'点位平面'],[2,'走线与走水'],[3,'全册目录'],[4,'玄关'],[5,'岛台与烟灶'],[12,'水槽柜与设备'],[16,'厨下水路串联'],[27,'冰箱与洗烘'],[30,'次卫干区'],[35,'电竞房'],[42,'衣帽间'],[47,'主卧'],[61,'主卫外盆与马桶'],[64,'800 库与网络'],[67,'沙发墙茶吧'],[75,'电视墙'],[79,'阳台'],[85,'主卫排水待测'],[92,'备选存档 · 不计入本版']]],['全屋照明详图 · 40 页','详照',[[1,'施工目录'],[2,'全屋灯位'],[3,'开关动线'],[4,'感应与窗帘'],[5,'分路走向'],[6,'玄关'],[7,'厨房'],[8,'餐厅茶吧'],[9,'客厅灯槽'],[10,'阳台'],[11,'洗烘与次卫干区'],[12,'次卫湿区'],[13,'电竞房'],[14,'衣帽间'],[15,'800 库'],[16,'主卧'],[17,'主卫外盆'],[18,'主卫淋浴'],[19,'立面定位'],[22,'面板定位'],[26,'餐吊双控与 J3'],[27,'灯带与驱动'],[28,'设备清单'],[29,'米家场景'],[31,'验收'],[32,'复尺填写'],[33,'分区控制大样'],[37,'面板按键详图'],[38,'V5 增补复尺'],[39,'水槽吊灯与岛台留线'],[40,'阳台、800 库与主卫隔墙']]]];
+ const index=[['原设计 · 9 页','图纸',[[1,'原始结构与尺寸'],[3,'原始吊顶'],[5,'家具布置与原始选型'],[9,'新建墙体']]],['全屋水电 V7.1 · 95 页','V7',[[1,'点位平面'],[2,'走线与走水'],[3,'全册目录'],[4,'玄关'],[5,'岛台与烟灶'],[12,'水槽柜与设备'],[16,'厨下水路串联'],[27,'洗烘一体柜与茶吧 RO 联查'],[28,'中柜电源与冷水墙口'],[31,'茶吧 RO 位与接口'],[32,'冷水去、浓水回俯视'],[33,'地面走管剖面'],[34,'中柜双排定位'],[35,'RO 排水节点'],[37,'取水回排放样与验收'],[38,'次卫干区'],[43,'电竞房'],[50,'衣帽间'],[55,'主卧'],[69,'主卫外盆与马桶'],[72,'800 库'],[75,'电视墙'],[79,'阳台'],[85,'主卫排水待测'],[92,'备选存档 · 不计入本版']]],['全屋照明详图 · 40 页','详照',[[1,'施工目录'],[2,'全屋灯位'],[3,'开关动线'],[4,'感应与窗帘'],[5,'分路走向'],[6,'玄关'],[7,'厨房'],[8,'餐厅茶吧'],[9,'客厅灯槽'],[10,'阳台'],[11,'洗烘与次卫干区'],[12,'次卫湿区'],[13,'电竞房'],[14,'衣帽间'],[15,'800 库'],[16,'主卧'],[17,'主卫外盆'],[18,'主卫淋浴'],[19,'立面定位'],[22,'面板定位'],[26,'餐吊双控与 J3'],[27,'灯带与驱动'],[28,'设备清单'],[29,'米家场景'],[31,'验收'],[32,'复尺填写'],[33,'分区控制大样'],[37,'面板按键详图'],[38,'V5 增补复尺'],[39,'水槽吊灯与岛台留线'],[40,'阳台、800 库与主卫隔墙']]]];
  body(head('DRAWINGS    /    2103','图纸与待核项','原设计用于对照。全屋照明和全屋水电分别按专业查阅。'),
  '<div class="card warn"><b>本版是设计预览</b><p>主卫外盆排水、坑距及渗漏需现场复核。隐藏门朝内开，门轴和门套暂排。房间净面积由模型计算，不作为产权数据。</p>'+$bar('doc:V7:85','查看排水待核页')+'</div>'+
  index.map(([n,src,ls])=>'<h3>'+n+'</h3>'+ls.map(([p,n])=>'<button class="item" data-a="doc:'+src+':'+p+'"><span class="tag">'+String(p).padStart(2,'0')+'</span><b>'+n+'</b></button>').join('')).join('')+'<h3>建模说明</h3>'+[...P().comments.map(v=>v.text),...data.notes].map(t=>'<p>'+esc(t)+'</p>').join(''),
