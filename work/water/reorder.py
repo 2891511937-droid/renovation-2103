@@ -7,7 +7,7 @@ import pymupdf as fitz
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / '图纸' / '全屋水电图集-V7-含厨下串联详图.pdf'
-DEST = ROOT / '图纸' / '全屋水电图集-V7.1-洗烘与茶吧RO联查.pdf'
+DEST = ROOT / '图纸' / '全屋水电图集-V7.2-沙发墙插座调整.pdf'
 
 # Original book page numbers (one-based). The sheet numbers within E05/E17 stay unchanged.
 ORDER = [*range(1, 30), *range(67, 75), *range(30, 67), *range(75, 96)]
@@ -60,12 +60,12 @@ def toc_for(original):
     return toc
 
 def index_page(page):
-    text(page,40,39,'万科金色梦想 2103    /    全屋水电  V7.1',17,TEAL)
+    text(page,40,39,'万科金色梦想 2103    /    全屋水电  V7.2',17,TEAL)
     button(page,(1175,20,1290,51),'点位总图',1)
     button(page,(1303,20,1440,51),'走线走水图',2)
     text(page,1643,42,'03  /  95',17,BLUE,right=True)
     text(page,40,93,'按区域查图与现场定位',31)
-    text(page,40,126,'点击分区或定位项跳转。尺寸与接管方案沿用原分图，顶部页码为 V7.1 合册页码。',19,MUTED)
+    text(page,40,126,'点击分区或定位项跳转。沙发墙洞洞板高位 A 已撤销，保留低位 B。顶部页码为 V7.2 合册页码。',19,MUTED)
     page.draw_line((40,147),(1644,147),color=BLUE,width=1)
     chapter_lists = [
         [(4,4,'01','玄关'),(5,26,'02','厨房  /  岛台、烟灶、水槽与厨下串联'),
@@ -106,7 +106,48 @@ def index_page(page):
         text(page,40,yy,label,18,TEAL if j<2 else AMBER)
         text(page,175,yy,detail,18,MUTED)
     page.draw_line((40,1135),(1644,1135),color=(.78,.84,.86),width=1)
-    text(page,40,1168,'V7.1 联查重排    /    各页沿用原标注单位，定位以完成面复尺为准',15,MUTED)
+    text(page,40,1168,'V7.2 水电定位    /    各页沿用原标注单位，定位以完成面复尺为准',15,MUTED)
+
+def revise_overview(page, old):
+    # Original navigation links are reinserted after updating their displayed numbers.
+    edits = []
+    for block in page.get_text('dict')['blocks']:
+        for line in block.get('lines', []):
+            for span in line['spans']:
+                value = span['text'].strip()
+                if value.startswith('详图'):
+                    digits = next(x for x in value.split() if x.isdigit())
+                    if PAGE[int(digits)] != int(digits):
+                        edits.append((span, f'详图  {PAGE[int(digits)]:02}  ›', None))
+                elif old==1 and value=='17 AB':
+                    edits.append((span, '17 B', None))
+                elif old==1 and value.startswith('A / B 高 120、30'):
+                    edits.append((span, 'B 高 30，C 高 30。E / F 高 100，G 高 30。', WHITE))
+    for span, _, fill in edits:
+        page.add_redact_annot(fitz.Rect(span['bbox']),fill=fill or False)
+    page.apply_redactions(images=0,graphics=0,text=0)
+    for span,new,_ in edits:
+        x,y=span['origin']
+        rgb=tuple(((span['color']>>shift)&255)/255 for shift in (16,8,0))
+        if new.startswith('详图'):
+            text(page,span['bbox'][2],y,new,span['size'],rgb,right=True)
+        else:
+            text(page,x,y,new,span['size'],rgb)
+
+def cancel_e17a(page):
+    # Remove the active marker and dimensions while retaining the withdrawal in the schedule.
+    edits = [
+        ((105,264,173,316), (0.9804,0.9647,0.9412)),
+        ((44,521,1146,546), (0.9412,0.9647,0.9686)),
+        ((818,551,964,570), (0.9804,0.9843,0.9882)),
+    ]
+    for region,fill in edits:
+        page.add_redact_annot(fitz.Rect(region),fill=fill)
+    page.apply_redactions(images=0,graphics=0,text=0)
+    text(page,62,539,'A',14,AMBER)
+    text(page,157,539,'洞洞板高位插座已取消',14,AMBER)
+    text(page,820,539,'撤销该点位，不预留底盒',13,AMBER)
+    text(page,820,566,'保留低位五孔插座',13,BLUE)
 
 def band(page, old, new):
     if old<=2:
@@ -114,7 +155,7 @@ def band(page, old, new):
         zone=fitz.Rect(39,22,465,44)
         page.add_redact_annot(zone,fill=WHITE)
         page.apply_redactions(images=0,graphics=0,text=0)
-        text(page,40,38,'全屋水电  /  '+('点位总览' if old==1 else '管线总览')+'    •    V7.1',16,TEAL)
+        text(page,40,38,'全屋水电  /  '+('点位总览' if old==1 else '管线总览')+'    •    V7.2',16,TEAL)
         button(page,(1040,20,1242,48),'洗烘与茶吧 RO 联查',27,size=15)
         return
     if old==3:
@@ -158,6 +199,10 @@ def build():
             out.insert_pdf(original,from_page=old-1,to_page=old-1,links=False,widgets=True,final=0)
             page=out[-1]
             band(page,old,PAGE[old])
+            if old in (1,2):
+                revise_overview(page,old)
+            if old==67:
+                cancel_e17a(page)
             for previous in original[old-1].get_links():
                 data={k:v for k,v in previous.items() if k not in ('xref','id')}
                 if data['kind']==fitz.LINK_GOTO:
@@ -168,8 +213,8 @@ def build():
         for page,data in pending:
             out[page].insert_link(data)
         out.set_toc(toc_for(original))
-        out.set_metadata({'title':'2103 全屋水电图集 V7.1 · 洗烘与茶吧 RO 联查',
-                          'subject':'整合 E05 和 E17 的查图顺序，沿用 V7 技术图页'})
+        out.set_metadata({'title':'2103 全屋水电图集 V7.2 · 洗烘与茶吧 RO 联查',
+                          'subject':'取消沙发墙 E17-A 高位插座，保留 E17-B 低位插座'})
         out.subset_fonts()
         out.save(DEST,garbage=4,deflate=True,use_objstms=1)
         out.close()
@@ -178,7 +223,7 @@ def verify():
     with fitz.open(SOURCE) as before, fitz.open(DEST) as after:
         assert len(after)==95
         for old,new in PAGE.items():
-            if old!=3:
+            if old not in (1,2,3,67):
                 # Compare the plan area independent of the editorial top banner.
                 source=before[old-1]
                 box=fitz.Rect(0,60 if old<=2 else 21,source.rect.width,source.rect.height)
@@ -187,6 +232,11 @@ def verify():
             for link in after[new-1].get_links():
                 if link['kind']==fitz.LINK_GOTO:
                     assert 0<=link['page']<95,(new,link)
+        assert '17 AB' not in after[0].get_text()
+        assert '17 B' in after[0].get_text()
+        body=after[29].get_text()
+        assert '50 · H120' not in body and '与 A 同轴' not in body
+        assert '50 · H30' in body and '洞洞板高位插座已取消' in body
         assert all(PAGE[i]==i for i in (27,28,29,75,79,85))
         for new,expected in {27:'洗烘、窄柜与冰箱',31:'柜内 RO',32:'地面走管俯视图',35:'排水节点',37:'放样与验收'}.items():
             assert expected in after[new-1].get_text(),new
