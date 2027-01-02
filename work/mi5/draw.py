@@ -29,25 +29,26 @@ def color(hexadecimal):
     return tuple(int(hexadecimal[i:i+2], 16) / 255 for i in (0, 2, 4))
 
 class Book:
-    def __init__(self, title, count, pages):
+    def __init__(self, title, count, pages, version='V5'):
         self.doc = pdf.open()
         self.title = title
         self.count = count
         self.pages = pages
+        self.version = version
         self.links = []
 
     def page(self, title, subtitle):
         self.p = self.doc.new_page(width=WIDTH, height=HEIGHT)
         self.p.insert_font(fontname='cn', fontbuffer=FONT.buffer)
         self.box(0, 0, WIDTH, 7, TEAL)
-        self.t(38, 44, '万科金色梦想 2103   /   '+self.title+' V5', 16, TEAL)
+        self.t(38, 44, '万科金色梦想 2103   /   '+self.title+' '+self.version, 16, TEAL)
         self.t(1151, 44, '点位按完成面  ·  尺寸 mm', 13, TEXT, 'right')
         self.t(38, 92, title, 32)
         self.t(38, 122, subtitle, 15, TEXT)
         self.line((38, 141), (1153, 141), RULE)
         self.line((38, 781), (1153, 781), RULE)
-        self.t(38, 814, self.title+' V5  /  '+str(self.p.number+1).zfill(2)+' / '+str(self.count), 14, TEAL)
-        self.t(1152, 814, '以标注尺寸为准  ·  点此回总图', 13, TEXT, 'right')
+        self.t(38, 814, self.title+' '+self.version+'  /  '+str(self.p.number+1).zfill(2)+' / '+str(self.count), 14, TEAL)
+        self.t(1152, 814, '以标注尺寸为准  ·  点此回目录', 13, TEXT, 'right')
         self.links.append((self.p.number, pdf.Rect(918,787,1160,827), 1))
 
     def t(self, x, y, text, size=13, ink=INK, align='left'):
@@ -96,7 +97,8 @@ class Book:
                 x += width
             y += step
 
-    def plan(self, bounds, frame, records, signals=(), routes=(), furniture=False, zoom=False):
+    def plan(self, bounds, frame, records, signals=(), routes=(), furniture=False, zoom=False,
+             draft=False, landmarks=()):
         left, top, right, bottom = bounds
         xx, yy, ww, hh = frame
         scale = min(ww/(right-left),hh/(bottom-top))
@@ -128,7 +130,9 @@ class Book:
         self.box(xx,yy,ww,hh,'FBFCFD',RULE)
         for wall in SPEC['walls']:
             a,b = wall['a'],wall['b']
-            poly_line([a,b],'A4B4BD' if wall.get('bearing') else 'CBD6DD', max(1.1,wall['t']*scale))
+            wall_color = ('505D61' if wall.get('bearing') else '9EAEB3') if draft else (
+                'A4B4BD' if wall.get('bearing') else 'CBD6DD')
+            poly_line([a,b],wall_color,max(1.1,wall['t']*scale))
             for op in wall['openings']:
                 if a[0]==b[0]:
                     endpoints=[(a[0],op[k]) for k in ('from','to')]
@@ -140,7 +144,12 @@ class Book:
                 poly_line(endpoints,'B5CAD7',.7,op['type']!='window')
         if furniture:
             for item in SPEC['furniture']:
-                if item['key'] not in {'kitchenIsland','counter','vanity','roundTable','washerTower','mobileDisplay','cabTall','bed18','sofa'}:
+                standard = {'kitchenIsland','counter','vanity','roundTable','washerTower',
+                            'mobileDisplay','cabTall','bed18','sofa'}
+                additional = {'dishwasher','fridgeFrench','showerScreen','squatToilet','smartToilet',
+                              'bathtub','mirrorCabinet','armchair','chest','cabWardrobe',
+                              'deskBench2','blinds','curtain','roundCoffee'}
+                if item['key'] not in standard and not (draft and item['key'] in additional):
                     continue
                 x,y=item['at']; w0,d0=item['w'],item['d']
                 if item.get('rot',0)%180==90:
@@ -153,12 +162,16 @@ class Book:
                     else:
                         ux,uy=point(a); vx,vy=point(b)
                         self.box(ux,uy,vx-ux,vy-uy,'F5EFE7','E1D6C7')
+        room_names=[]
         for room in SPEC['rooms']:
             x,y = room['at']
             if not inside(x,y):
                 continue
             px,py = point((x,y))
-            self.t(px,py-12,room['name'],10,'587181','center')
+            if draft:
+                room_names.append((px,py,room['name']))
+            else:
+                self.t(px,py-12,room['name'],10,'587181','center')
         for route in routes:
             for branch in [route['pts']]+route['branches']:
                 poly_line(branch,route['color'][1:],2.0)
@@ -169,17 +182,17 @@ class Book:
             if r.get('pts'):
                 poly_line(r['pts'],AMBER,2.2)
         located=[(r,point((r['x'],r['y']))) for r in shown]
-        occupied = [pdf.Rect(x-6,y-6,x+6,y+6) for _,(x,y) in located]
+        occupied = [pdf.Rect(x-7,y-7,x+7,y+7) for _,(x,y) in located]
         for r,(x,y) in located:
             cat=r['category']
-            ink=BLUE if cat in ('开关','无线键','浴霸') else AMBER if cat in ('预留','灯带') else TEAL
-            if cat in ('浴霸','开关','无线键','预留'):
+            ink=BLUE if cat in ('开关','无线键','浴霸') else AMBER if cat in ('预留','灯带','窗帘') else TEAL
+            if cat in ('浴霸','开关','无线键','预留','窗帘'):
                 self.box(x-4,y-4,8,8,'FFFFFF',ink)
                 if cat=='预留':
                     self.line((x-3,y-3),(x+3,y+3),ink,.8)
             else:
                 self.circle((x,y),3.5,ink)
-            size=11 if zoom else 9
+            size=(12 if zoom else 10) if draft else (11 if zoom else 9)
             label=r['id'].upper()
             width=FONT.text_length(label,fontsize=size)
             chosen = None
@@ -196,9 +209,28 @@ class Book:
                 self.line((x,y),(x+dx+(width if dx<0 else 0),y+dy-3),ink,.45)
                 self.box(box.x0,box.y0,box.width,box.height,'FFFFFF')
                 self.t(x+dx,y+dy,label,size,ink)
+        for mx,my,label in landmarks:
+            assert inside(mx,my),label
+            px,py=point((mx,my))
+            w=FONT.text_length(label,fontsize=11)
+            label_rect=pdf.Rect(px-w/2-2,py-10,px+w/2+2,py+3)
+            if not any(label_rect.intersects(r) for r in occupied):
+                self.box(label_rect.x0,label_rect.y0,label_rect.width,label_rect.height,'F7F2EB')
+                self.t(px,py,label,11,TEXT,'center')
+                occupied.append(label_rect)
+        for x,y,name in room_names:
+            half=FONT.text_length(name,fontsize=10)/2
+            for dy in (-12,14,-24,26):
+                base=y+dy
+                rect=pdf.Rect(x-half-2,base-10,x+half+2,base+2)
+                if xx<rect.x0<rect.x1<xx+ww and yy<rect.y0<rect.y1<yy+hh and not any(rect.intersects(r) for r in occupied):
+                    self.t(x,base,name,10,'587181','center')
+                    occupied.append(rect)
+                    break
         bar=1000*scale
         self.line((xx+15,yy+hh-25),(xx+15+bar,yy+hh-25),TEAL,1.5)
         self.t(xx+15,yy+hh-9,'1 m',10,TEAL)
+        return point
 
     def directory(self, x, y, entries):
         for n, name in entries:
@@ -213,7 +245,7 @@ class Book:
         for pg,rect,link in self.links:
             self.doc[pg].insert_link(dict(kind=pdf.LINK_GOTO, **{'from':rect}, page=link-1,to=pdf.Point(0,0)))
         self.doc.set_toc([[1,name,n] for n,name in self.pages])
-        self.doc.set_metadata({'title':self.title+' V5  /  万科金色梦想 2103'})
+        self.doc.set_metadata({'title':self.title+' '+self.version+'  /  万科金色梦想 2103'})
         self.doc.subset_fonts()
         self.doc.save(dest,garbage=4,deflate=True,use_objstms=1)
 
