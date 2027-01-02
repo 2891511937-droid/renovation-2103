@@ -5,17 +5,19 @@ import json
 import pymupdf as pdf
 
 import detail
+import front
+from style import StudioBook, LIGHT_NAMES, DEVICE_NAMES
 
 from draw import (ALL, AMBER, BLUE, BY_ID, FONT, INDEX, INK, PALE, POINTS, RECORDS,
-                  ROOT, RULE, SOURCE, SWITCHES, TEAL, TEXT, Book, color,
-                  controls_at, draw_controls, draw_lights, light, members, switch_table)
+                  ROOT, RULE, SOURCE, TEAL, TEXT, color,
+                  controls_at, light, members)
 
 TITLE = '照明详细图集'
-VERSION = 'V6'
+VERSION = 'V6.1'
 DEST = ROOT / '图纸' / f'2103-全屋照明与智能控制详细图集-{VERSION}.pdf'
 ORIGINAL = ROOT / '图纸' / '2103-米家智能照明施工图集-V4-开关优化版.pdf'
 NAMES = [
-    '施工读图目录', '全屋灯位总图', '全屋开关定位总图', '感应、窗帘与安全', '照明分路与主干',
+    '全屋智能照明施工图集  /  定位与控制', '全屋灯位总图', '全屋开关定位总图', '感应、窗帘与安全', '照明分路与主干',
     '玄关与展示柜', '厨房、水槽与岛台', '餐桌、过渡区与茶吧', '客厅与原有灯槽', '阳台与地台',
     '洗烘与次卫干区', '次卫湿区', '双人电竞房', '衣帽间与梳妆台', '800 库与网络层板',
     '主卧与床下', '主卫外盆与隔墙', '主卫淋浴与浴缸', '玄关、茶吧与洗烘立面', '床头与投影光路',
@@ -32,51 +34,36 @@ TOC = list(enumerate(NAMES, 1))
 BY_NUMBER = dict(TOC)
 COUNT = len(NAMES)
 
-def pages_table(book, x, y, numbers, spacing=49):
-    for n in numbers:
-        book.box(x,y,340,spacing-5,PALE,RULE)
-        book.t(x+12,y+spacing*.59,BY_NUMBER[n],15,TEAL)
-        book.t(x+323,y+spacing*.59,str(n)+' ›',15,TEAL,'right')
-        book.links.append((book.p.number,pdf.Rect(x,y,x+340,y+spacing-5),n))
-        y += spacing
-
 def open_chapter(book, n, subtitle):
     assert len(book.doc) == n - 1, (n,len(book.doc))
     book.page(BY_NUMBER[n], subtitle)
-    if n != 1:
-        book.links.append((n-1,pdf.Rect(760,785,915,828),2))
-        book.t(908,814,'全屋灯位总图',12,TEAL,'right')
 
 def copy_old(book, original, n, pending):
     assert len(book.doc)==n-1
-    source = original[n-1]
+    source=original[n-1]
     book.doc.insert_pdf(original,from_page=n-1,to_page=n-1,links=False,widgets=True,final=0)
-    page=book.doc[-1]
-    # Replace the short version labels in the margin; retain the detailed drawings and live form.
-    flag=pdf.Rect(33,18,426,33)
-    page.add_redact_annot(flag,fill=(1,1,1))
-    # Text only: neither the top rule/geometry nor widgets are affected.
-    page.apply_redactions(images=0,graphics=0,text=0)
-    page.insert_font(fontname='cn',fontbuffer=FONT.buffer)
-    page.insert_text((35,30),f'万科金色梦想 2103  /  照明 {VERSION}  /  保留原详图，尺寸 cm',fontname='cn',fontsize=10,color=color(TEAL))
-    # The old navigation rectangles are re-anchored after all pages exist.
+    book.p=page=book.doc[-1]
+    # Keep the room detail, internal links, and live form from the reference edition.
+    # Refresh both page margins so every section uses the same navigation.
+    page.add_redact_annot(pdf.Rect(0,7,1190,107),fill=(1,1,1))
+    page.add_redact_annot(pdf.Rect(858,799,1190,842),fill=(1,1,1))
+    page.apply_redactions(images=0,graphics=2,text=0)
+    book.install_fonts()
+    book.chrome(BY_NUMBER[n],
+                '原详图沿用，尺寸为 cm。H 从该处完成面量，点位与方案按现行照明册核对。',
+                legacy=True)
+    book.t(1156,821,f'{VERSION}  施工协调图    {n:02d} / {COUNT:02d}',10.4,'9E4B26','right',bold=True)
+    for label,x,target in (('上一页',887,max(n-1,1)),('下一页',944,min(n+1,COUNT))):
+        book.t(x,821,label,10.1,TEAL,bold=True)
+        pending.append((n-1,pdf.Rect(x-4,803,x+45,829),target))
     for link in source.get_links():
-        if link['kind'] == pdf.LINK_GOTO and 0<=link['page']<38:
-            pending.append((n-1,link['from'],link['page']+1))
-        elif link['kind'] == pdf.LINK_URI:
-            page.insert_link(dict(kind=pdf.LINK_URI,**{'from':link['from']},uri=link['uri']))
-    old_footer=[r for r in page.search_for(f'{n:02d} / 38') if r.y0>795]
-    for hit in old_footer:
-        zone=pdf.Rect(hit.x0-2, hit.y0-.5,hit.x1+4,hit.y1+.6)
-        page.add_redact_annot(zone,fill=(1,1,1))
-        page.apply_redactions(images=0,graphics=0,text=0)
-        page.insert_text((hit.x0,hit.y1-1.5),f'{n:02d} / {COUNT:02d}',fontname='cn',fontsize=9,color=color(INK))
-
-def copy_new(book, source, source_n, n, subtitle):
-    open_chapter(book,n,subtitle)
-    # Reuse the verified V5 layout body while replacing its header and navigation.
-    body=pdf.Rect(31,149,1163,778)
-    book.p.show_pdf_page(body,source,source_n-1,clip=body)
+        rect=link['from']
+        if rect.y0<110 or rect.y0>797:
+            continue
+        if link['kind']==pdf.LINK_GOTO and 0<=link['page']<COUNT:
+            pending.append((n-1,rect,link['page']+1))
+        elif link['kind']==pdf.LINK_URI:
+            page.insert_link(dict(kind=pdf.LINK_URI,**{'from':rect},uri=link['uri']))
 
 REGIONS = {
 7: ((3830,-330,6940,2410),'03 04 05 06 30 31','S02 S14 K',[
@@ -86,7 +73,7 @@ REGIONS = {
     ('三个实体键','① 30；② 03＋04；③ 05。厨房内 S14 专控餐桌 07，底盒定位与燃气检修空间同验。')]),
 8: ((4270,2110,8050,5650),'07 09','S03 S04 S14 T',[
     ('07 圆桌与吊盘同轴','圆桌直径 900，灯心 X6035、Y2900，较厨房南分界向客厅 700。桌高试取 750，灯罩下缘高出台面 700-800。'),
-    ('吊点固定与走道','门厅、岛台与餐桌协调时先放桌边。岛台和圆桌之间的窄缝保留，主通道从东侧走。吊盘与吊点固定按实物。'),
+    ('吊点固定与走道','门厅、岛台与餐桌协调时先放桌边。按现有桌径及岛台边线，桌沿距岛台南端试算约 100，主通道从东侧走。吊盘与吊点固定按实物。'),
     ('过渡灯取消','撤销 08 四头灯；S03 第 1、2 键为空位，第 3 键环槽 28、第 4 键客厅主灯副控。'),
     ('茶吧层板灯','09 发光净长 1200，柜段 1400 两端各退 100。电源暂按柜左起 1200、H1800，驱动设干格，T 键依层板立面复核。')]),
 9: ((4125,2150,7930,9300),'10 11 12 28','S03 S04 F01',[
@@ -133,37 +120,61 @@ def height(record):
         return 'H'+str(record['z'])
     return '待复尺'
 
+REGION_ACTION = {
+    7:('S02 厨房三键','左键水槽吊灯，中键通道与水槽筒灯，右键岛台顶灯。切配柜底由 K 单控。',
+       '31 岛台下只留线','柜内检修侧 H820 试位。台面尺寸、灯下净高与吊灯节点见第 39 页。'),
+    8:('07 餐吊双控','厨房 S14 主控，客厅 S04.4 副控。S03.3 管环槽，S03.4 管客厅主灯。',
+       '茶吧灯带独立','09 走 T 键，灯口高度随层板。与 RO 和管线机的立面接口见第 19 页。'),
+    9:('10、11、12 分别点亮','从沙发、电视与通道边看反射。S04 前三键分别开这三组。',
+       '旧灯孔优先复尺','第 21 页查原孔取舍，第 27 页查 28 四角驱动与更换空间。'),
+    10:('S05 左墙，两种起尺面','距地台前沿 205，地台上 1300。量客厅地面时，中心标高是 1420。',
+        '14、M4 和 M5 分开','踏步带右端能检修。客厅电帘和外窗百叶各有电源端，详见第 40、43 页。'),
+    11:('S06 与 S04 相邻','面对洗烘柜南端，左起 120 是干区开关，左起 240 是客厅开关。',
+        '机门朝西','干区开关分别控制 15A/B 与 16。餐厅侧封板及两个底盒见第 19 页。'),
+    12:('厕位灯和浴霸分别操作','S07 第一键控制 18B，第二键留空。次卫浴霸 BH02 用设备原厂面板。',
+        '确认成品顶后再放样','机型外框、吊顶龙骨、排风和检修走向一起复核。第 38 页记录实测。'),
+    15:('S13 在洞洞板侧','靠入口内侧固定安装面试位，门磁与手动键都只控制库灯 21。',
+        '设备照常供电','光猫、路由器和中枢取自常电。洞洞板、层板、门扇碰撞见第 40 页。'),
+    17:('外盆灯分两组','S10.2 管 24A/B，S12.2 管柜下 25。A6 只联动 25。',
+        '32 隔墙出线','随镜柜与灯槽复尺，当前只留线。既有给排水、检修格位置一起复核。'),
+    18:('内卫照明','S12.1 管 26A 厕位灯，淋浴由 BH01 照亮。浴霸使用原厂面板。',
+        '浴缸与管井','27 仅干侧空管。主卫排水和渗漏待核记录在水电册第 85–91 页。'),
+}
+
 def region(book,n):
     bounds,codes,switches,notes=REGIONS[n]
     inventory=members(codes)+[BY_ID[s] for s in switches.split()]
-    overlay=[]
-    if n in (10,11,12,15,17,18):
-        overlay=[r for r in RECORDS if r['id'] in {
-            10:('M4','M5'), 11:('A3',), 12:(),15:('A4','HUB'),17:('A6',),18:()
-        }[n]]
-    origin, datum = detail.DATUM[n]
-    open_chapter(book,n,'局部放线原点 O：'+datum+'。尺寸 mm，H 自对应完成面量。')
+    extras={7:('G',),10:('M4','M5'),11:('A3',),15:('A4','HUB'),17:('A6',)}
+    overlay=[BY_ID[s] for s in extras.get(n,())]
+    origin,datum=detail.DATUM[n]
+    open_chapter(book,n,'局部原点 O：'+datum+'。尺寸 mm，H 自对应完成面量。')
+    front.section(book,39,132,'平面放大','顺着尺寸线量到灯心或面板中心',689)
+    front.section(book,712,132,'放线坐标','X 向东 · Y 向南',1154)
     detail.plan_detail(book,n,bounds,inventory+overlay)
-    y=174
-    for title,content in notes:
-        book.heading(724,y,title)
-        y=book.paragraph(724,y+21,content,422,12.5,17)+16
-    y+=2
-    widths=[57,62,65,240]
     def position_info(record):
         if record['category']=='灯具':
-            return f'{record["cct"]} K · {record["control"]}'
+            return f'{record["control"]} · {record["cct"]} K'
         if record['category']=='灯带':
-            return f'{record["length"]:g} 长 · {record["control"]}'
+            return f'净长 {record["length"]:g} · {record["control"]}'
         if record['id']=='S05':
             return '地台 H1300 / 客厅 H1420'
         if record['category']=='浴霸':
-            return '成品顶 · 厂家开孔'
+            return '顶装 · 实物开孔'
         return height(record)
-    rows=[(r['id'].upper(),f'{r["x"]-origin[0]:g}',f'{r["y"]-origin[1]:g}',position_info(r))
-          for r in inventory]
-    assert y+19*(len(rows)+1)<778,(n,y,len(rows))
-    book.table(724,y,widths,('编号','局部 X','局部 Y','色温、控制或标高'),rows,step=19,size=11)
+    rows=[]
+    for r in inventory+overlay:
+        name=LIGHT_NAMES.get(r.get('group',r['id'])) or DEVICE_NAMES.get(r['id'],r['name'])
+        rows.append((r['id'].upper(),name,f'{r["x"]-origin[0]:g}',f'{r["y"]-origin[1]:g}',position_info(r)))
+    step=20
+    book.table(712,149,[53,111,62,65,151],('点号','用途','X','Y','按键、色温或标高'),rows,step=step,size=10.45)
+    y=149+step*(len(rows)+1)+26
+    for title,content in notes:
+        book.t(712,y,title,13,TEAL,bold=True)
+        y=book.paragraph(712,y+19,content,442,11.5,16.5)+12
+    h1,t1,h2,t2=REGION_ACTION[n]
+    book.band(39,716,650,62,h1,t1)
+    book.band(712,716,442,62,h2,t2,amber=True)
+    assert y-12<716,(n,y)
 
 def switch_rows(book,n,ids):
     records=controls_at(ids)
@@ -314,10 +325,8 @@ def supplement_checks(book):
     book.block(40,y,'签认','电工、木作和吊顶依据同一套完成面确认底盒、开孔及检修条件。旧价格表留在 V4 档案，采购以实际型号报价。',1107)
 
 def full_book():
-    short_light=draw_lights().doc
-    short_control=draw_controls().doc
     original=pdf.open(ORIGINAL)
-    book=Book(TITLE,COUNT,TOC,VERSION)
+    book=StudioBook(TITLE,COUNT,TOC,VERSION)
     pending=[]
     for n in range(1,COUNT+1):
         if n in KEPT:
@@ -327,61 +336,20 @@ def full_book():
             region(book,n)
             continue
         if n==1:
-            open_chapter(book,n,f'照明安装、开关控制和全屋智能共 {COUNT} 页  ·  与水电 V7.2 分册查阅')
-            book.heading(40,185,'总图与专业节点')
-            pages_table(book,40,207,[2,3,4,5,19,20,21,24,25,26,27,28,39,40],37)
-            book.heading(426,185,'按空间核对')
-            pages_table(book,426,207,[6,7,8,9,10,11,12,13,14,15,16,17,18],37)
-            book.heading(812,185,'面板、智能与验收')
-            pages_table(book,812,207,[22,23,29,30,31,32,33,34,35,36,37,38,41,42,43,44],34)
-            book.t(40,769,'新绘图以 mm 为单位。保留原详图按页内 cm 读数。',12,TEXT)
+            open_chapter(book,n,f'长沙  /  万科金色梦想 2103  ·  中古风住宅  ·  米家控制  ·  A3 横向  ·  共 {COUNT} 页')
+            front.cover(book)
         elif n==2:
-            open_chapter(book,n,'青圈为灯具，赭线为灯带，蓝框为浴霸，带斜线方框为留线或空管。')
-            book.plan(ALL,(40,157,672,604),POINTS,furniture=True,draft=True)
-            book.heading(738,183,'按空间读灯位与控制')
-            for row,(title,groups,pages) in enumerate([
-                ('玄关','01 · 02',(6,)), ('厨房','03–06 · 30 · 31',(7,39)),
-                ('餐桌和茶吧','07 · 09',(8,)), ('客厅','10–12 · 28',(9,)),
-                ('阳台','13 · 14',(10,40)), ('洗烘和次卫','15 · 16 · 18B · BH02',(11,12)),
-                ('电竞和衣帽','19 · 20 · 29',(13,14)), ('800 库','21',(15,)),
-                ('主卧','22 · 23',(16,)), ('主卫','24–27 · 32 · BH01',(17,18)),
-            ]):
-                y=211+42*row
-                book.box(738,y,412,36,PALE)
-                book.t(747,y+23,title,12,TEAL)
-                book.t(872,y+23,groups,11,TEXT)
-                for index,target in enumerate(pages):
-                    bx=1075+37*index
-                    book.t(bx+5,y+23,f'{target} ›',11,BLUE)
-                    book.links.append((n-1,pdf.Rect(bx,y,bx+34,y+36),target))
-            book.block(738,669,'32 套灯具 · 8 组灯带 · 2 台浴霸',
-                       '31、32 是灯线预留，27 为干侧空管。灯具、驱动和采购条件见第 27–28 页。',409)
+            open_chapter(book,n,'编号对应灯组。筒灯为绿圆点，主灯和吊灯为叉圆，灯带为橙线。')
+            front.lights(book)
         elif n==3:
-            open_chapter(book,n,'在同一页找到面板、房间及按键顺序。面板图样见 37、41 页。')
-            book.plan(ALL,(39,158,676,592),SWITCHES,furniture=True,draft=True)
-            rows=[(s,wh,keys.replace(' / ',' · ')) for s,wh,_,keys,_,_ in light.swlist]
-            book.table(732,161,[43,137,238],('编号','安装侧','按键用途'),rows,step=29,size=10.6)
-            y=book.block(732,634,'开关定位和验样','坐标及标高见第 22–23 页。餐吊 07 是厨房 S14 主控、客厅 S04 第 4 键副控。',418)
-            book.block(732,y,'先走一遍动线','入户 S01、进厨房 S02；阳台 S05 和库内 S13 按固定安装面复尺。',418)
+            open_chapter(book,n,'按图找固定墙键与无线键，再到右侧查各键对应的灯组。')
+            front.switches(book)
         elif n==4:
-            open_chapter(book,n,'A 感应、M 窗帘、W 水浸分别编号。A3 原灯控动作撤销。')
-            rs=[r for r in RECORDS if r['id'] in ('G','HUB','J3') or r['category'] in ('感应','窗帘','水浸')]
-            book.plan(ALL,(40,160,647,589),rs)
-            book.table(705,164,[75,176,195],('编号','安装区域','动作或状态'),[
-              ('A1/A2','入户门框 / 玄关顶','入户、展示分别触发'),
-              ('A3','次卫干区','取消原 17 场景动作'),
-              ('A4','800 库门框','21 库灯，检修暂停'),
-              ('A5/A9','主卧床两侧','23 低位灯'),
-              ('A6','主卫外盆前','25 柜下灯'),
-              ('A7/A8','衣帽间两端','29 夜路'),
-              ('M1-M5','电竞、衣帽、主卧、双帘','供电及窗侧详见水电册'),
-              ('W1-W5','厨下、洗烘、茶吧、两盆','水浸报警和通知'),
-              ('G','厨房','原燃气报警独立'),
-              ('HUB','800 库','常电网关'),
-            ],step=33)
-            book.block(705,565,'家电、窗帘和安全设备','供电端位见水电 V7.2 的 E08、E09、E11、E19。水浸探头放可取出的低点。浴霸、燃气设备保留原厂及专业验收。',443)
+            open_chapter(book,n,'A 是感应器，M 是窗帘电源，W 是水浸探头。各点包含安装侧和测试动作。')
+            front.sensors(book)
         elif n==5:
-            copy_new(book,short_control,5,n,'灯控分路按 L1-L4 划分。走向与设备安装边界以现场交接为准。')
+            open_chapter(book,n,'从玄关与厨房交界的配电箱看四条照明分路。路径用于协调走向。')
+            front.circuits(book)
         elif n==19:
             open_chapter(book,n,'墙角、柜端和完成面为起尺位置。沙发墙高位 A 撤销，低位 B 见水电 V7.2 第 30 页。')
             detail.elevations(book)
@@ -396,19 +364,14 @@ def full_book():
         elif n==27:
             drivers(book)
         elif n==28:
-            copy_new(book,short_light,8,n,'32 套灯具、8 组灯带另加两处浴霸。几何规格与实际设备确认后才作为采购数量。')
+            open_chapter(book,n,'32 套灯具、8 组灯带另加两处浴霸。几何规格与所选设备同验。')
+            front.inventory(book)
         elif n==29:
             open_chapter(book,n,'与 Demo 的 12 个场景逐项对应。表中编号为灯组，触发条件另看第 42 页。')
             detail.scenes(book)
         elif n==30:
-            paired_sections(book,n,'先保留本地和原厂操作，再按实际型号接入米家。网络和水电详图在独立水电册。',[
-                ('800 库网络中心','F 为入户光纤终端，P 为常电，N 为两根六类网线穿出点。光猫、主路由、中枢都使用常电，灯控只管 21。'),
-                ('入户与照明','A1、A2 管入户与展示。先试玄关 S01，厨房 S14 和客厅 S04.4 的手动与联动，再配置语音。'),
-                ('两组客厅、阳台窗帘','M4 内帘、M5 外百叶分别测试开、合、停及限位。其他窗帘端按 V7，保留本地手动优先。'),
-                ('两卫浴霸','BH02 与 BH01 按实际型号验样。取暖、排风、照明和故障操作查原厂说明；不纳入离家自动关灯。'),
-                ('净水与安全设备','漏水探头低点可取换，独立报警及通知。燃气报警与阀按原系统，净水、洗烘与排风额外动作逐项验样。'),
-                ('影音与生活设备','电视、投影、主机和喂食器保持常供电。观影场景优先只调灯和帘。家庭账户权限交付时核对。'),
-            ])
+            open_chapter(book,n,'光纤、路由器与中枢集中在 800 库。网络和照明各按对应图纸验收。')
+            front.network(book)
         elif n==31:
             paired_sections(book,n,'按区试灯与通行，记录安装方、电工、吊顶、定制和用户的交接结果。',[
                 ('玄关和厨房试光','关门、开门、站镜前各试一次。厨房分别点亮 30、03＋04、05 和 06，核工作台影子、吊灯灯罩、龙头及风管。'),
@@ -495,6 +458,6 @@ if __name__=='__main__':
             for link in page.get_links():
                 if link['kind']==pdf.LINK_GOTO:
                     assert 0<=link['page']<COUNT
-        whole=''.join(page.get_text() for page in document)
+        whole=' '.join(''.join(page.get_text() for page in document).split())
         assert 'S14' in whole and 'BH01' in whole and '26.97 m' in whole
         print(DEST,len(document),sum(len(p.get_links()) for p in document),'links and 21 fillable fields')

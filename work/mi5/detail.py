@@ -80,38 +80,41 @@ def chain(book, point, feature, marks, level, axis):
 
 
 def plan_detail(book,n,bounds,records):
-    book.t(43,168,'放线俯视  /  图边尺寸为相邻点距',12,TEAL)
-    point=book.plan(bounds,(100,205,591,510),records,furniture=True,zoom=True,
+    point=book.plan(bounds,(101,181,588,489),records,furniture=True,zoom=True,
                     draft=True,landmarks=LANDMARKS.get(n,()))
     origin,_=DATUM[n]
     xp,yp=point(origin)
     book.circle((xp,yp),4,TEAL)
     book.t(xp-8,yp+14,'O',11,TEAL,'right')
     horizontal,vertical=CHAINS[n]
-    chain(book,point,*horizontal,195,'x')
+    chain(book,point,*horizontal,172,'x')
     chain(book,point,*vertical,80,'y')
-    book.t(43,737,'↑ 北 / 入户方向    ○ 灯位    ▭ 面板、浴霸或留线',11,TEXT)
-    book.t(43,757,'O 为本图局部基准。局部 X 向东、Y 向南，负数表示在 O 的西侧或北侧。',11,TEXT)
+    book.t(42,692,'↑ 入户方向    ○ 灯位    ▭ 面板、浴霸或留线',10.5,TEAL,bold=True)
+    book.t(321,692,'坐标负值在 O 的西侧或北侧。',10.5,TEXT)
 
 
 def panel(book,x,y,w,h,title,anchor,buttons,columns=1):
-    book.box(x,y,w,h,'FBFCFD',RULE)
-    book.heading(x+13,y+25,title)
-    book.t(x+13,y+46,anchor,11,TEXT)
-    left, top = x+13,y+58
+    book.box(x,y,w,h,'FBFCFD',RULE,radius=3)
+    book.heading(x+14,y+25,title)
+    book.t(x+14,y+46,anchor,11,TEXT)
+    left,top=x+15,y+58
     gap=4
-    width=(w-26-(columns-1)*gap)/columns
+    full=w-30
+    width=(full-(columns-1)*gap)/columns
     rows=(len(buttons)+columns-1)//columns
-    height=min(36,(h-70-(rows-1)*gap)/rows)
+    height=min(44,(h-75-(rows-1)*gap)/rows)
+    socket_width=min(full,len(buttons)*(width+gap)-gap)
+    book.box(left-5,top-5,socket_width+10,rows*(height+gap)-gap+10,'F0EBE2','D9CFC1',radius=3.7)
     for i,(name,action,kind) in enumerate(buttons):
-        pos_x=left+(i%columns)*(width+gap)
-        pos_y=top+(i//columns)*(height+gap)
+        px=left+i%columns*(width+gap)
+        py=top+i//columns*(height+gap)
         fill,ink={
             'wired':('E7F0F8',BLUE),'smart':('F0EDF7','665285'),
-            'empty':('F1F3F4','60717A'),'pulse':('E4F2ED',TEAL),
+            'empty':('F7F4ED','70695E'),'pulse':('E4F2ED',TEAL),
         }[kind]
-        book.box(pos_x,pos_y,width,height,fill)
-        book.t(pos_x+7,pos_y+height*.66,name+'  '+action,12,ink)
+        book.box(px,py,width,height,fill,'E6DDD0',radius=2.3)
+        book.t(px+width/2,py+height*.37,name,10.2,ink,'center',bold=True)
+        book.t(px+width/2,py+height*.76,action,11.3,ink,'center',bold=True)
 
 
 def switch_faces(book):
@@ -119,15 +122,15 @@ def switch_faces(book):
           [('左上','回家 01＋10','smart'),('右上','长按离家','smart'),
            ('左下','01 入户','wired'),('右下','02 展示','wired')],2)
     panel(book,607,162,543,171,'S02 厨房三键','厨房原固定端 · 中心 H1300 · 功能顺序',
-          [('1','30 水槽吊灯','wired'),('2','03＋04 通道和水槽','wired'),('3','05 岛台顶灯','wired')])
-    panel(book,40,347,544,201,'S03 餐区东墙','厨房南分界南移 300 · 中心 H1300',
-          [('1','空','empty'),('2','空','empty'),('3','28 原环槽','wired'),('4','10 客厅主灯副控','smart')])
-    panel(book,607,347,543,201,'S04 客厅四键','洗烘柜南端，面对北方由左量 240 · 中心 H1300',
-          [('1','10 客厅主灯','wired'),('2','11 电视侧','wired'),
-           ('3','12 沙发侧','wired'),('4','07 餐吊智能副控','smart')])
-    panel(book,40,563,544,118,'S14 厨房餐吊主控','厨房内固定返墙，距东端 80 · 中心 H1450 预排',
+          [('1 左键','30 水槽吊灯','wired'),('2 中键','03＋04 通道和水槽','wired'),('3 右键','05 岛台顶灯','wired')],3)
+    panel(book,40,347,544,153,'S03 餐区东墙','厨房南分界南移 300 · 中心 H1300',
+          [('第 1 键','空','empty'),('第 2 键','空','empty'),('第 3 键','28 原环槽','wired'),('第 4 键','10 客厅主灯副控','smart')],4)
+    panel(book,607,347,543,153,'S04 客厅四键','洗烘柜南端，面对北方由左量 240 · 中心 H1300',
+          [('第 1 键','10 客厅主灯','wired'),('第 2 键','11 电视侧','wired'),
+           ('第 3 键','12 沙发侧','wired'),('第 4 键','07 餐吊智能副控','smart')],4)
+    panel(book,40,521,544,124,'S14 厨房餐吊主控','厨房内固定返墙，距东端 80 · 中心 H1450 预排',
           [('1','07 餐桌吊灯有线主控','wired')])
-    book.block(607,594,'同一组灯，两处操作',
+    book.block(607,555,'同一组灯，两处操作',
                '07 由 S14 输出，S04 第 4 键发联动指令。10 在 S04 上就地控制，在 S03 上副控。配对、按键顺序和状态反馈用选定面板验样。',535)
     book.t(40,735,'图例   蓝：有线负载键    紫：智能场景 / 副控    灰：留空    绿：J3 或 R23 脉冲输入（见第 41 页）',12,TEXT)
 
@@ -154,9 +157,9 @@ def other_switch_faces(book):
          [('1','21 库灯','wired')]),
     ]
     for i,(title,anchor,buttons) in enumerate(cards):
-        panel(book,40+i%3*374,162+i//3*163,357,148,title,anchor,buttons)
-    book.t(40,680,'柜下独立键   K → 06 切配灯 / R06      T → 09 茶吧灯 / R09',15,TEAL)
-    book.paragraph(40,710,'无线键按第 42 页验样。F01 沙发、F02 床头首装，F03 电竞桌选配。湿区浴霸和空调面板按各自设备图纸定位。',1104,13,19)
+        panel(book,40+i%3*374,162+i//3*156,357,136,title,anchor,buttons,len(buttons))
+    book.t(40,670,'柜下独立键   K → 06 切配灯 / R06      T → 09 茶吧灯 / R09',15,TEAL)
+    book.paragraph(40,701,'无线键按第 42 页验样。F01 沙发、F02 床头首装，F03 电竞桌选配。湿区浴霸和空调面板按各自设备图纸定位。',1104,13,19)
 
 
 def scenes(book):

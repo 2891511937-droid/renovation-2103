@@ -67,7 +67,7 @@ sub('const d=le(a,.06,.28,.22,0,c-.92,0,C("#1f2226",.4,.6,{side:Gt}));d.castShad
 sub('O(t,n+.02,.04,i+.02,0,s-.04,0,C("#e9e6e1",.3))','O(t,n+.02,.04,i+.02,0,s-.04,0,C("#e6e6e3",.3))')
 sub('fabric:["#d9a441","#2f7470","#b8582f","#8c6f4e"]','fabric:["#e0dfdc","#52645e","#995245","#846c56"]')
 sub('<body>','<style>'+read('skin.css')+'</style><body>')
-nav="""<div id="hmnav"><div class="sig"><svg viewBox="0 0 32 32" fill="none" stroke-width="1.7"><path d="M2 29V11L16 3l14 8v18H2Zm6-1V13l8-5 8 5v15M8 17h9v12m0-8h7"/></svg><div><b><span class="long">万科金色梦想　</span>2103</b><small>V3 / LIGHTING V6</small></div></div><nav>"""
+nav="""<div id="hmnav"><div class="sig"><svg viewBox="0 0 32 32" fill="none" stroke-width="1.7"><path d="M2 29V11L16 3l14 8v18H2Zm6-1V13l8-5 8 5v15M8 17h9v12m0-8h7"/></svg><div><b><span class="long">万科金色梦想　</span>2103</b><small>V3 / LIGHTING V6.1</small></div></div><nav>"""
 for mid,label in [('home','全屋预览'),('lights','灯位与开关'),('electric','水电点位'),('sensors','感应与窗帘'),('lines','管线'),('scene','试灯'),('ref','图集与说明')]:
     nav+='<button data-mode="'+mid+'">'+label+'</button>'
 nav+='</nav><div class="sep2103"></div><button data-a="save" class="hmSave">保存方案</button><button data-mode="edit" class="hmEdit">精细编辑</button></div><div id="hmbar"></div>'

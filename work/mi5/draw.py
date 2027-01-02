@@ -240,13 +240,14 @@ class Book:
             self.links.append((self.p.number,pdf.Rect(x,y,x+340,y+42),n))
             y += 49
 
-    def finish(self, dest):
+    def finish(self, dest, subset_fonts=True):
         assert len(self.doc)==self.count
         for pg,rect,link in self.links:
             self.doc[pg].insert_link(dict(kind=pdf.LINK_GOTO, **{'from':rect}, page=link-1,to=pdf.Point(0,0)))
         self.doc.set_toc([[1,name,n] for n,name in self.pages])
         self.doc.set_metadata({'title':self.title+' '+self.version+'  /  万科金色梦想 2103'})
-        self.doc.subset_fonts()
+        if subset_fonts:
+            self.doc.subset_fonts()
         self.doc.save(dest,garbage=4,deflate=True,use_objstms=1)
 
 ALL=(-445,-460,8625,12550)
